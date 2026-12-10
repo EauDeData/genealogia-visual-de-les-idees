@@ -23,8 +23,8 @@ Tot és HTML + CSS + JS sense dependències; es pot obrir directament des del di
 
 Cada producte té el seu editor: `p1/editor.html`, `p2/editor.html`, `p3/editor.html` (també enllaçats des de la portada).
 
-- Mostren tots els textos com a camps (cercables) i una vista prèvia en directe; amb «Clica un text de la vista prèvia»
-  es pot clicar qualsevol text de la pàgina per anar al seu camp.
+- Mostren tots els textos com a camps (cercables) i una vista prèvia en directe; per defecte, clicar un text de la vista prèvia
+  obre el seu camp (desactiveu «Clicar un text obre el seu camp» per navegar per la pàgina).
 - Les imatges es canvien enganxant un enllaç (es comprova que és una imatge carregant-la; els enllaços de pàgina
   «File:» de Wikimedia Commons es converteixen sols). Al P1 també es poden afegir imatges noves a un concepte i una època.
 - «Guardar» descarrega un fitxer `edicions-pN-nom-data.html` amb la llista de canvis (llegible) i les dades. Aquest és

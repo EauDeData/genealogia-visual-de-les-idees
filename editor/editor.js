@@ -297,7 +297,7 @@
   }
 
   /* ---------------- preview ---------------- */
-  let hash = S.startHash || "", scrollY = 0, pick = false, pt;
+  let hash = S.startHash || "", scrollY = 0, pick = true, pt;  // click-to-edit is on by default
   // live preview: redrawn shortly after each change (double-buffered: the old view stays until the new one is ready)
   function schedulePreview() { clearTimeout(pt); pt = setTimeout(reloadPreview, 450); }
   function reloadPreview() {
@@ -456,7 +456,7 @@ td code{font-size:11px;color:#A9B7C6}td img{max-width:220px;max-height:160px;mar
   </aside>
   <section class="view">
     <div class="bar"><span class="kicker">Vista prèvia</span>
-      <label id="pickl" title="Amb aquesta opció activada, clicar un text de la vista prèvia obre el seu camp. Desactiveu-la per navegar per la pàgina (canviar de concepte, d’època…)."><input type="checkbox" id="pick"> Clicar un text obre el seu camp</label>
+      <label id="pickl" class="on" title="Amb aquesta opció activada, clicar un text de la vista prèvia obre el seu camp. Desactiveu-la per navegar per la pàgina (canviar de concepte, d’època…)."><input type="checkbox" id="pick" checked> Clicar un text obre el seu camp</label>
       <button class="small" id="open" type="button">Obrir en una pestanya</button></div>
     <div class="frame" id="frame"><div class="note" id="note"></div></div>
   </section>
