@@ -1,0 +1,85 @@
+"""Build p1/data.js from ../data/artworks.csv.
+
+Keeps only pictorial works (painting, fresco, mosaic, drawing, print, ...)
+belonging to the six concepts of the project, merges duplicated rows
+(one row per source citation) into a single record per artwork and
+writes a plain JS file so the page also works when opened from file://.
+
+Usage:  python3 p1/build_data.py
+"""
+import csv
+import json
+import os
+from collections import defaultdict
+from urllib.parse import unquote
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+SRC = os.path.join(ROOT, "data", "artworks.csv")
+THUMBS = os.path.join(ROOT, "data", "thumbs")
+OUT = os.path.join(HERE, "data.js")
+
+CONCEPTS = ["art", "bellesa", "estil", "geni", "gust", "novetat"]
+
+PICTORIAL = (
+    "pintura", "fresc", "mosaic", "manuscrit il·luminat", "icona", "políptic",
+    "retaule", "tríptic", "díptic", "sèrie pictòrica", "dibuix", "gravat",
+    "sostre pintat", "grup de pintures", "sèrie de pintures", "vitrall",
+)
+MIN_YEAR = -800  # earlier works fall outside the first era (Antiguitat Clàssica)
+
+
+def is_pictorial(types):
+    parts = [t.strip() for t in types.split(";")]
+    return any(p.startswith(k) or k in p for p in parts for k in PICTORIAL)
+
+
+def main():
+    works = {}
+    cites = defaultdict(set)
+    with open(SRC, encoding="utf-8-sig") as fh:
+        for r in csv.DictReader(fh):
+            if r["concept"] not in CONCEPTS or not r["sort_year"]:
+                continue
+            if not is_pictorial(r["types"]):
+                continue
+            year = float(r["sort_year"])
+            if year < MIN_YEAR:
+                continue
+            qid = r["qid"]
+            if not os.path.exists(os.path.join(THUMBS, qid + ".jpg")):
+                continue
+            w = works.setdefault(qid, {
+                "id": qid,
+                "t": r["label"] or r["label_en"],
+                "y": round(year),
+                "d": r["date_label"],
+                "a": r["creators"],
+                "w": r["wikipedia"] or r["wikidata"],
+                # Commons file name: the page loads a larger version from there
+                "f": unquote(r["image_page"].split("/File:", 1)[1]) if "/File:" in r["image_page"] else "",
+                "c": [],
+            })
+            if r["concept"] not in w["c"]:
+                w["c"].append(r["concept"])
+            cites[(qid, r["concept"])].add(r["source"])
+
+    out = []
+    for w in sorted(works.values(), key=lambda w: w["y"]):
+        # number of distinct Wikipedia pages citing the work, per concept
+        w["n"] = {c: len(cites[(w["id"], c)]) for c in w["c"]}
+        out.append(w)
+
+    with open(OUT, "w", encoding="utf-8") as fh:
+        fh.write("// Generat per build_data.py a partir de data/artworks.csv. No editar a mà.\n")
+        fh.write("window.ARTWORKS = ")
+        json.dump(out, fh, ensure_ascii=False, separators=(",", ":"))
+        fh.write(";\n")
+
+    per = {c: sum(c in w["c"] for w in out) for c in CONCEPTS}
+    print(f"{len(out)} obres pictòriques -> {OUT}")
+    print(per)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,10 @@
+# Windows download metadata
+*:Zone.Identifier
+*Zone.Identifier
+
+# Course material and internal working files (not published)
+.idea.html
+documentació/
+enunciat/
+wireframes/
+style/

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Línia del temps interactiva · Genealogia visual de les idees artístiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div>
+    <p class="kicker">Producte digital 1 · Línia del temps interactiva</p>
+    <h1>Genealogia visual de les idees artístiques</h1>
+  </div>
+  <p class="meta">Teoria de l’Art<br>UAB · 2026–2027</p>
+</header>
+
+<main>
+  <section class="stage" id="stage">
+    <svg class="lline" id="lline" aria-hidden="true"></svg>
+    <nav class="concepts" id="concepts" aria-label="Conceptes"></nav>
+
+    <div class="timeline" id="timeline">
+      <div class="tl-eras" id="eras" role="group" aria-label="Èpoques"></div>
+    </div>
+    <p class="tl-note" id="tl-note"></p>
+  </section>
+
+  <section class="lower" id="lower" data-open="false">
+    <article class="window" id="window" aria-live="polite">
+      <div class="empty">
+        <p class="kicker">Instruccions</p>
+        <p>Seleccioneu una època de la línia del temps per consultar com s’ha concebut el concepte en aquell període.</p>
+      </div>
+    </article>
+
+    <button class="drawer-tab" id="drawer-tab" aria-expanded="false" aria-controls="relations" hidden>
+      <span class="drawer-label">Explora la seva relació amb altres conceptes</span>
+      <span class="drawer-arrow" aria-hidden="true">›</span>
+    </button>
+
+    <aside class="relations" id="relations" hidden></aside>
+  </section>
+</main>
+
+<div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

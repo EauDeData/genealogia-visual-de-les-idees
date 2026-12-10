@@ -1,0 +1,3090 @@
+{
+ "en:Art": {
+  "lang": "en",
+  "title": "Art",
+  "pageid": 752,
+  "revid": 1384205451,
+  "qid": "Q735",
+  "categories": [
+   "Category:Art",
+   "Category:Concepts in aesthetics",
+   "Category:The arts"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Art",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Theory of art": {
+  "lang": "en",
+  "title": "Theory of art",
+  "pageid": 38977142,
+  "revid": 1370058612,
+  "qid": "Q7782414",
+  "categories": [
+   "Category:Art",
+   "Category:Concepts in aesthetics",
+   "Category:Concepts in epistemology",
+   "Category:Concepts in metaphysics",
+   "Category:Theories of aesthetics"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Theory_of_art",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Work of art": {
+  "lang": "en",
+  "title": "Work of art",
+  "pageid": 2583747,
+  "revid": 1367647823,
+  "qid": "Q838948",
+  "categories": [
+   "Category:Art",
+   "Category:Concepts in aesthetics",
+   "Category:Design",
+   "Category:Visual arts",
+   "Category:Visual arts media",
+   "Category:Works of art"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Work_of_art",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Fine art": {
+  "lang": "en",
+  "title": "Fine art",
+  "pageid": 90317,
+  "revid": 1378253999,
+  "qid": "Q219625",
+  "categories": [
+   "Category:Concepts in aesthetics",
+   "Category:The arts"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Fine_art",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Craft": {
+  "lang": "en",
+  "title": "Craft",
+  "pageid": 261177,
+  "revid": 1366655230,
+  "qid": "Q2207288",
+  "categories": [
+   "Category:Concepts in aesthetics",
+   "Category:Crafts",
+   "Category:Medieval economic history",
+   "Category:Skills"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Craft",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Arts and Crafts movement": {
+  "lang": "en",
+  "title": "Arts and Crafts movement",
+  "pageid": 48991,
+  "revid": 1384622297,
+  "qid": "Q330369",
+  "categories": [
+   "Category:19th-century architecture",
+   "Category:19th-century art movements",
+   "Category:20th-century architecture",
+   "Category:20th-century art movements",
+   "Category:American art movements",
+   "Category:Architectural styles",
+   "Category:Art movements",
+   "Category:Arts and Crafts movement",
+   "Category:Arts in the United Kingdom",
+   "Category:British art",
+   "Category:British art movements",
+   "Category:Crafts",
+   "Category:Decorative arts",
+   "Category:Edwardian architecture",
+   "Category:Hammersmith",
+   "Category:History of furniture",
+   "Category:History of the London Borough of Hammersmith and Fulham",
+   "Category:Modern art"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Arts_and_Crafts_movement",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Prehistoric art": {
+  "lang": "en",
+  "title": "Prehistoric art",
+  "pageid": 334819,
+  "revid": 1383469346,
+  "qid": "Q1842924",
+  "categories": [
+   "Category:Prehistoric art"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Prehistoric_art",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Artist": {
+  "lang": "en",
+  "title": "Artist",
+  "pageid": 1212,
+  "revid": 1381152728,
+  "qid": "Q483501",
+  "categories": [
+   "Category:Art occupations",
+   "Category:Artisans",
+   "Category:Artists",
+   "Category:Arts-related lists",
+   "Category:Concepts in aesthetics",
+   "Category:Humanities occupations"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Artist",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Renaissance art": {
+  "lang": "en",
+  "title": "Renaissance art",
+  "pageid": 311401,
+  "revid": 1381738250,
+  "qid": "Q1133779",
+  "categories": [
+   "Category:Catholic art by period",
+   "Category:Renaissance",
+   "Category:Renaissance art"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Renaissance_art",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Pictorialism": {
+  "lang": "en",
+  "title": "Pictorialism",
+  "pageid": 203505,
+  "revid": 1383931163,
+  "qid": "Q851869",
+  "categories": [
+   "Category:19th-century photography",
+   "Category:Art movements",
+   "Category:History of photography",
+   "Category:Photography by genre",
+   "Category:Pictorialism"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Pictorialism",
+  "concepts": [
+   "art",
+   "gust"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Avant-garde": {
+  "lang": "en",
+  "title": "Avant-garde",
+  "pageid": 76095,
+  "revid": 1373320465,
+  "qid": "Q102932",
+  "categories": [
+   "Category:Avant-garde",
+   "Category:Concepts in aesthetics",
+   "Category:Modern art",
+   "Category:Modernism",
+   "Category:Postmodernism"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Avant-garde",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Readymades of Marcel Duchamp": {
+  "lang": "en",
+  "title": "Readymades of Marcel Duchamp",
+  "pageid": 6916214,
+  "revid": 1378678501,
+  "qid": "Q17000713",
+  "categories": [
+   "Category:Found object",
+   "Category:Lists of works of art",
+   "Category:Works by Marcel Duchamp"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Readymades_of_Marcel_Duchamp",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Fountain (Duchamp)": {
+  "lang": "en",
+  "title": "Fountain (Duchamp)",
+  "pageid": 2098151,
+  "revid": 1383143699,
+  "qid": "Q1206847",
+  "categories": [
+   "Category:1910s photographs",
+   "Category:1917 sculptures",
+   "Category:Conceptual art",
+   "Category:Found object",
+   "Category:Lost sculptures",
+   "Category:Modernist sculpture",
+   "Category:Photographs by Alfred Stieglitz",
+   "Category:Sculpture controversies",
+   "Category:Toilets in art",
+   "Category:Urinals",
+   "Category:Vandalized works of art",
+   "Category:Works by Marcel Duchamp"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Fountain_(Duchamp)",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Art for art's sake": {
+  "lang": "en",
+  "title": "Art for art's sake",
+  "pageid": 584809,
+  "revid": 1369027866,
+  "qid": "Q772046",
+  "categories": [
+   "Category:1830s neologisms",
+   "Category:Avant-garde art",
+   "Category:Concepts in aesthetics",
+   "Category:Concepts in epistemology",
+   "Category:English phrases",
+   "Category:History of art",
+   "Category:Metro-Goldwyn-Mayer",
+   "Category:Mottos",
+   "Category:Phrases",
+   "Category:Slogans",
+   "Category:Théophile Gautier"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Art_for_art%27s_sake",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "ca:Art": {
+  "lang": "ca",
+  "title": "Art",
+  "pageid": 30,
+  "revid": 38244825,
+  "qid": "Q735",
+  "categories": [
+   "Categoria:Art"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Art",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": "en:Art"
+ },
+ "ca:Obra d'art": {
+  "lang": "ca",
+  "title": "Obra d'art",
+  "pageid": 145495,
+  "revid": 37791128,
+  "qid": "Q838948",
+  "categories": [
+   "Categoria:Obres artístiques"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Obra_d%27art",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": "en:Work of art"
+ },
+ "ca:Belles arts": {
+  "lang": "ca",
+  "title": "Belles arts",
+  "pageid": 314,
+  "revid": 37866203,
+  "qid": "Q219625",
+  "categories": [
+   "Categoria:Arts"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Belles_arts",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": "en:Fine art"
+ },
+ "ca:Arts and Crafts": {
+  "lang": "ca",
+  "title": "Arts and Crafts",
+  "pageid": 609660,
+  "revid": 39060021,
+  "qid": "Q330369",
+  "categories": [
+   "Categoria:Història de l'art"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Arts_and_Crafts",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": "en:Arts and Crafts movement"
+ },
+ "ca:Art prehistòric": {
+  "lang": "ca",
+  "title": "Art prehistòric",
+  "pageid": 116903,
+  "revid": 37468839,
+  "qid": "Q1842924",
+  "categories": [
+   "Categoria:Art de la prehistòria"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Art_prehist%C3%B2ric",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": "en:Prehistoric art"
+ },
+ "ca:Artista": {
+  "lang": "ca",
+  "title": "Artista",
+  "pageid": 105,
+  "revid": 33314627,
+  "qid": "Q483501",
+  "categories": [
+   "Categoria:Artistes"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Artista",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": "en:Artist"
+ },
+ "ca:Art del Renaixement": {
+  "lang": "ca",
+  "title": "Art del Renaixement",
+  "pageid": 1848589,
+  "revid": 38899536,
+  "qid": "Q1133779",
+  "categories": [
+   "Categoria:Art del Renaixement",
+   "Categoria:Renaixement"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Art_del_Renaixement",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": "en:Renaissance art"
+ },
+ "ca:Pictorialisme": {
+  "lang": "ca",
+  "title": "Pictorialisme",
+  "pageid": 557097,
+  "revid": 35979620,
+  "qid": "Q851869",
+  "categories": [
+   "Categoria:Gèneres fotogràfics"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Pictorialisme",
+  "concepts": [
+   "art",
+   "gust"
+  ],
+  "kind": "article",
+  "derived_from": "en:Pictorialism"
+ },
+ "ca:Avantguardisme": {
+  "lang": "ca",
+  "title": "Avantguardisme",
+  "pageid": 121234,
+  "revid": 36589601,
+  "qid": "Q102932",
+  "categories": [
+   "Categoria:Avantguardes"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Avantguardisme",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": "en:Avant-garde"
+ },
+ "ca:Font (Duchamp)": {
+  "lang": "ca",
+  "title": "Font (Duchamp)",
+  "pageid": 1542861,
+  "revid": 35131445,
+  "qid": "Q1206847",
+  "categories": [
+   "Categoria:Obres artístiques del segle XX",
+   "Categoria:Obres del 1917"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Font_(Duchamp)",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": "en:Fountain (Duchamp)"
+ },
+ "ca:Art per l'art": {
+  "lang": "ca",
+  "title": "Art per l'art",
+  "pageid": 1066074,
+  "revid": 34886623,
+  "qid": "Q772046",
+  "categories": [
+   "Categoria:Estètica",
+   "Categoria:Filosofia",
+   "Categoria:Història de l'art",
+   "Categoria:Romanticisme",
+   "Categoria:Ètica"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Art_per_l%27art",
+  "concepts": [
+   "art"
+  ],
+  "kind": "article",
+  "derived_from": "en:Art for art's sake"
+ },
+ "en:Genius": {
+  "lang": "en",
+  "title": "Genius",
+  "pageid": 12432,
+  "revid": 1383018327,
+  "qid": "Q185030",
+  "categories": [
+   "Category:Giftedness",
+   "Category:Intelligence"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Genius",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Genius (mythology)": {
+  "lang": "en",
+  "title": "Genius (mythology)",
+  "pageid": 85362,
+  "revid": 1384896561,
+  "qid": "Q654361",
+  "categories": [
+   "Category:Ancient Roman religion",
+   "Category:Roman deities",
+   "Category:Tutelary deities",
+   "Category:Types of deities"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Genius_(mythology)",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Lives of the Most Excellent Painters, Sculptors, and Architects": {
+  "lang": "en",
+  "title": "Lives of the Most Excellent Painters, Sculptors, and Architects",
+  "pageid": 13125731,
+  "revid": 1384294530,
+  "qid": "Q1645493",
+  "categories": [
+   "Category:1550 books",
+   "Category:1568 books",
+   "Category:Architecture books",
+   "Category:Art history books",
+   "Category:Biographical dictionaries of artists",
+   "Category:Biographies about artists",
+   "Category:Giorgio Vasari",
+   "Category:Italian books"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Lives_of_the_Most_Excellent_Painters,_Sculptors,_and_Architects",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Romanticism": {
+  "lang": "en",
+  "title": "Romanticism",
+  "pageid": 26094,
+  "revid": 1382562461,
+  "qid": "Q37068",
+  "categories": [
+   "Category:18th-century literature",
+   "Category:18th century in art",
+   "Category:18th century in the arts",
+   "Category:19th-century literature",
+   "Category:19th century in art",
+   "Category:19th century in the arts",
+   "Category:Art movements",
+   "Category:Art of Europe",
+   "Category:European literature",
+   "Category:German idealism",
+   "Category:Literary genres",
+   "Category:Literary movements",
+   "Category:Music of Europe",
+   "Category:Romanticism",
+   "Category:Theories of aesthetics"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Romanticism",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Masterpiece": {
+  "lang": "en",
+  "title": "Masterpiece",
+  "pageid": 285554,
+  "revid": 1383741714,
+  "qid": "Q938926",
+  "categories": [
+   "Category:Aesthetics",
+   "Category:Guilds",
+   "Category:Semiotics",
+   "Category:Visual arts",
+   "Category:Visual arts terminology",
+   "Category:Western art",
+   "Category:Works of art"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Masterpiece",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Originality": {
+  "lang": "en",
+  "title": "Originality",
+  "pageid": 1127541,
+  "revid": 1380782308,
+  "qid": "Q2914681",
+  "categories": [
+   "Category:Creativity",
+   "Category:Intellectual property law"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Originality",
+  "concepts": [
+   "geni",
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Marcel Duchamp": {
+  "lang": "en",
+  "title": "Marcel Duchamp",
+  "pageid": 42650,
+  "revid": 1382013739,
+  "qid": "Q5912",
+  "categories": [
+   "Category:1887 births",
+   "Category:1968 deaths",
+   "Category:20th-century American librarians",
+   "Category:20th-century French artists",
+   "Category:20th-century French chess players",
+   "Category:20th-century French male artists",
+   "Category:20th-century French male writers",
+   "Category:20th-century French non-fiction writers",
+   "Category:20th-century French painters",
+   "Category:20th-century French sculptors",
+   "Category:20th-century French sportsmen",
+   "Category:Académie Julian alumni",
+   "Category:Artists from New York City",
+   "Category:Artists from Normandy",
+   "Category:Chess Olympiad competitors",
+   "Category:Dada",
+   "Category:Dadaists",
+   "Category:French atheists",
+   "Category:French chess writers",
+   "Category:French conceptual artists",
+   "Category:French cubist artists",
+   "Category:French emigrants to the United States",
+   "Category:French experimental filmmakers",
+   "Category:French librarians",
+   "Category:French male painters",
+   "Category:French male sculptors",
+   "Category:French mixed-media artists",
+   "Category:French modern artists",
+   "Category:French parodists",
+   "Category:French surrealist artists",
+   "Category:Lycée Pierre-Corneille alumni",
+   "Category:Members of the American Academy of Arts and Letters",
+   "Category:Naturalized citizens of the United States",
+   "Category:Oulipo members",
+   "Category:Pataphysicians",
+   "Category:People from Greenwich Village",
+   "Category:People from Ridgefield, New Jersey",
+   "Category:People from Seine-Maritime",
+   "Category:Recycled art artists",
+   "Category:Sportspeople from Seine-Maritime",
+   "Category:Works by Marcel Duchamp",
+   "Category:Writers from Bergen County, New Jersey"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Marcel_Duchamp",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Piero Manzoni": {
+  "lang": "en",
+  "title": "Piero Manzoni",
+  "pageid": 1347302,
+  "revid": 1383554815,
+  "qid": "Q472756",
+  "categories": [
+   "Category:1933 births",
+   "Category:1963 deaths",
+   "Category:Artists from the Province of Cremona",
+   "Category:Italian conceptual artists",
+   "Category:Italian contemporary artists",
+   "Category:Italian modern artists",
+   "Category:Italian nobility",
+   "Category:People from Soncino"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Piero_Manzoni",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Artist's Shit": {
+  "lang": "en",
+  "title": "Artist's Shit",
+  "pageid": 6942284,
+  "revid": 1375394141,
+  "qid": "Q1757822",
+  "categories": [
+   "Category:1961 works",
+   "Category:Conceptual art",
+   "Category:Works about feces",
+   "Category:Works by Piero Manzoni"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Artist%27s_Shit",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:The Death of the Author": {
+  "lang": "en",
+  "title": "The Death of the Author",
+  "pageid": 1124857,
+  "revid": 1374617767,
+  "qid": "Q2166649",
+  "categories": [
+   "Category:1967 essays",
+   "Category:Deconstruction",
+   "Category:Essays about literature",
+   "Category:Essays in literary theory",
+   "Category:Works about postmodernism",
+   "Category:Works originally published in French magazines"
+  ],
+  "url": "https://en.wikipedia.org/wiki/The_Death_of_the_Author",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:What Is an Author?": {
+  "lang": "en",
+  "title": "What Is an Author?",
+  "pageid": 26326469,
+  "revid": 1363495175,
+  "qid": "Q183138",
+  "categories": [
+   "Category:1969 speeches",
+   "Category:Essays in literary theory",
+   "Category:Literary essay stubs",
+   "Category:Michel Foucault"
+  ],
+  "url": "https://en.wikipedia.org/wiki/What_Is_an_Author%3F",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "ca:Genialitat": {
+  "lang": "ca",
+  "title": "Genialitat",
+  "pageid": 1048041,
+  "revid": 39060880,
+  "qid": "Q185030",
+  "categories": [
+   "Categoria:Autodidactes",
+   "Categoria:Intel·ligència"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Genialitat",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": "en:Genius"
+ },
+ "ca:Genius": {
+  "lang": "ca",
+  "title": "Genius",
+  "pageid": 192256,
+  "revid": 38172991,
+  "qid": "Q654361",
+  "categories": [
+   "Categoria:Genis i esperits mitològics",
+   "Categoria:Personatges de la mitologia romana"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Genius",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": "en:Genius (mythology)"
+ },
+ "ca:Le Vite": {
+  "lang": "ca",
+  "title": "Le Vite",
+  "pageid": 275251,
+  "revid": 35495002,
+  "qid": "Q1645493",
+  "categories": [
+   "Categoria:Obres literàries del Renaixement",
+   "Categoria:Obres literàries en italià"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Le_Vite",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": "en:Lives of the Most Excellent Painters, Sculptors, and Architects"
+ },
+ "ca:Romanticisme": {
+  "lang": "ca",
+  "title": "Romanticisme",
+  "pageid": 2529,
+  "revid": 38954295,
+  "qid": "Q37068",
+  "categories": [
+   "Categoria:Romanticisme"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Romanticisme",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": "en:Romanticism"
+ },
+ "ca:Obra mestra (art)": {
+  "lang": "ca",
+  "title": "Obra mestra (art)",
+  "pageid": 1380108,
+  "revid": 34708861,
+  "qid": "Q938926",
+  "categories": [
+   "Categoria:Art"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Obra_mestra_(art)",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": "en:Masterpiece"
+ },
+ "ca:Originalitat": {
+  "lang": "ca",
+  "title": "Originalitat",
+  "pageid": 912195,
+  "revid": 34706477,
+  "qid": "Q2914681",
+  "categories": [
+   "Categoria:Drets d'autor",
+   "Categoria:Estètica"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Originalitat",
+  "concepts": [
+   "geni",
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": "en:Originality"
+ },
+ "ca:Marcel Duchamp": {
+  "lang": "ca",
+  "title": "Marcel Duchamp",
+  "pageid": 64424,
+  "revid": 39104439,
+  "qid": "Q5912",
+  "categories": [
+   "Categoria:Alumnes de l'Académie Julian",
+   "Categoria:Alumnes de l'École des Chartes",
+   "Categoria:Alumnes del Lycée Corneille",
+   "Categoria:Competidors en les olimpíades d'escacs representant França",
+   "Categoria:Dadaistes",
+   "Categoria:Directors de cinema estatunidencs",
+   "Categoria:Directors de cinema experimental",
+   "Categoria:Directors de cinema francesos",
+   "Categoria:Escriptors d'escacs estatunidencs",
+   "Categoria:Escriptors d'escacs francesos",
+   "Categoria:Escriptors de Normandia",
+   "Categoria:Escriptors estatunidencs morts al segle XX",
+   "Categoria:Escriptors estatunidencs nascuts al segle XIX",
+   "Categoria:Escriptors francesos morts al segle XX",
+   "Categoria:Escriptors francesos nascuts al segle XIX",
+   "Categoria:Escultors del contemporani",
+   "Categoria:Escultors estatunidencs",
+   "Categoria:Escultors francesos",
+   "Categoria:Esportistes de Normandia",
+   "Categoria:Jugadors d'escacs estatunidencs",
+   "Categoria:Jugadors d'escacs francesos de la dècada del 1920",
+   "Categoria:Jugadors d'escacs francesos de la dècada del 1930",
+   "Categoria:Morts a Neuilly-sur-Seine",
+   "Categoria:Morts el 1968",
+   "Categoria:Nascuts el 1887",
+   "Categoria:Persones del Sena Marítim",
+   "Categoria:Pintors del contemporani",
+   "Categoria:Pintors estatunidencs morts al segle XX",
+   "Categoria:Pintors estatunidencs nascuts al segle XIX",
+   "Categoria:Pintors francesos del Cubisme",
+   "Categoria:Pintors francesos morts al segle XX",
+   "Categoria:Pintors francesos nascuts al segle XIX"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Marcel_Duchamp",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": "en:Marcel Duchamp"
+ },
+ "ca:Piero Manzoni": {
+  "lang": "ca",
+  "title": "Piero Manzoni",
+  "pageid": 1582364,
+  "revid": 38812420,
+  "qid": "Q472756",
+  "categories": [
+   "Categoria:Alumnes de la Universitat Catòlica del Sagrat Cor",
+   "Categoria:Artistes llombards",
+   "Categoria:Morts a Milà",
+   "Categoria:Morts el 1963",
+   "Categoria:Nascuts el 1933",
+   "Categoria:Persones de la província de Cremona"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Piero_Manzoni",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": "en:Piero Manzoni"
+ },
+ "ca:Merda d'artista": {
+  "lang": "ca",
+  "title": "Merda d'artista",
+  "pageid": 1494000,
+  "revid": 36460350,
+  "qid": "Q1757822",
+  "categories": [
+   "Categoria:Art d'Itàlia",
+   "Categoria:Escatologia",
+   "Categoria:Obres artístiques del segle XX",
+   "Categoria:Obres del 1961"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Merda_d%27artista",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": "en:Artist's Shit"
+ },
+ "ca:La mort de l'autor": {
+  "lang": "ca",
+  "title": "La mort de l'autor",
+  "pageid": 719793,
+  "revid": 39006671,
+  "qid": "Q2166649",
+  "categories": [
+   "Categoria:Assaigs en francès",
+   "Categoria:Obres del 1968",
+   "Categoria:Teoria de la literatura"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/La_mort_de_l%27autor",
+  "concepts": [
+   "geni"
+  ],
+  "kind": "article",
+  "derived_from": "en:The Death of the Author"
+ },
+ "en:Style (visual arts)": {
+  "lang": "en",
+  "title": "Style (visual arts)",
+  "pageid": 147860,
+  "revid": 1382581225,
+  "qid": "Q1792644",
+  "categories": [
+   "Category:Concepts in aesthetics",
+   "Category:History of art",
+   "Category:Painting",
+   "Category:Style",
+   "Category:Visual arts theory"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Style_(visual_arts)",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Giorgio Vasari": {
+  "lang": "en",
+  "title": "Giorgio Vasari",
+  "pageid": 102036,
+  "revid": 1373385809,
+  "qid": "Q128027",
+  "categories": [
+   "Category:1511 births",
+   "Category:1574 deaths",
+   "Category:16th-century Italian architects",
+   "Category:16th-century Italian historians",
+   "Category:16th-century Italian male painters",
+   "Category:16th-century Italian male writers",
+   "Category:16th-century Italian painters",
+   "Category:16th-century Italian writers",
+   "Category:16th-century biographers",
+   "Category:Architects of Roman Catholic churches",
+   "Category:Art technological sources",
+   "Category:Artist authors",
+   "Category:Biographers of artists",
+   "Category:Catholic painters",
+   "Category:Giorgio Vasari",
+   "Category:Italian Mannerist architects",
+   "Category:Italian Mannerist painters",
+   "Category:Italian Roman Catholics",
+   "Category:Italian art critics",
+   "Category:Italian art historians",
+   "Category:Italian biographers",
+   "Category:Italian male biographers",
+   "Category:Painters from Tuscany",
+   "Category:People from Arezzo",
+   "Category:Uffizi"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Giorgio_Vasari",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Mannerism": {
+  "lang": "en",
+  "title": "Mannerism",
+  "pageid": 19947,
+  "revid": 1381688025,
+  "qid": "Q131808",
+  "categories": [
+   "Category:16th century in art",
+   "Category:17th century in art",
+   "Category:Architectural styles",
+   "Category:Art movements in Europe",
+   "Category:Mannerism",
+   "Category:Mannerist architecture",
+   "Category:Renaissance art",
+   "Category:Western art"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Mannerism",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Baroque": {
+  "lang": "en",
+  "title": "Baroque",
+  "pageid": 3957,
+  "revid": 1383757719,
+  "qid": "Q37853",
+  "categories": [
+   "Category:17th century in art",
+   "Category:17th century in the arts",
+   "Category:18th century in art",
+   "Category:18th century in the arts",
+   "Category:Art movements",
+   "Category:Art movements in Europe",
+   "Category:Baroque",
+   "Category:Catholic art",
+   "Category:Catholic art by period",
+   "Category:Decorative arts",
+   "Category:Early modern period",
+   "Category:Lutheran art"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Baroque",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Heinrich Wölfflin": {
+  "lang": "en",
+  "title": "Heinrich Wölfflin",
+  "pageid": 1078057,
+  "revid": 1382095668,
+  "qid": "Q123466",
+  "categories": [
+   "Category:1864 births",
+   "Category:1945 deaths",
+   "Category:20th-century Swiss historians",
+   "Category:Recipients of the Pour le Mérite (civil class)",
+   "Category:Swiss architectural historians",
+   "Category:Swiss art critics",
+   "Category:Swiss art historians"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Heinrich_W%C3%B6lfflin",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Meyer Schapiro": {
+  "lang": "en",
+  "title": "Meyer Schapiro",
+  "pageid": 414707,
+  "revid": 1383899105,
+  "qid": "Q533444",
+  "categories": [
+   "Category:1904 births",
+   "Category:1996 deaths",
+   "Category:20th-century American Jews",
+   "Category:20th-century American historians",
+   "Category:20th-century American male non-fiction writers",
+   "Category:20th-century American non-fiction writers",
+   "Category:American art historians",
+   "Category:American people of Lithuanian-Jewish descent",
+   "Category:Columbia College, Columbia University alumni",
+   "Category:Columbia University faculty",
+   "Category:Emigrants from the Russian Empire to the United States",
+   "Category:Fellows of the Medieval Academy of America",
+   "Category:Harvard University people",
+   "Category:Historians from New York (state)",
+   "Category:Jewish American historians",
+   "Category:Jewish socialists",
+   "Category:Jews from New York (state)",
+   "Category:Lithuanian Jews",
+   "Category:MacArthur Fellows",
+   "Category:Marxist theorists",
+   "Category:Members of the American Philosophical Society",
+   "Category:National Book Critics Circle Award winners",
+   "Category:New York Studio School of Drawing, Painting and Sculpture faculty",
+   "Category:People from Brownsville, Brooklyn",
+   "Category:People from Šiauliai",
+   "Category:Slade Professors of Fine Art (University of Oxford)",
+   "Category:The New School faculty",
+   "Category:Yiddish-speaking people"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Meyer_Schapiro",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Ernst Gombrich": {
+  "lang": "en",
+  "title": "Ernst Gombrich",
+  "pageid": 1126726,
+  "revid": 1382625358,
+  "qid": "Q78504",
+  "categories": [
+   "Category:1909 births",
+   "Category:2001 deaths",
+   "Category:20th-century German male non-fiction writers",
+   "Category:Academics of the Warburg Institute",
+   "Category:Austrian emigrants to the United Kingdom",
+   "Category:Austrian people of Jewish descent",
+   "Category:British art historians",
+   "Category:British people of Austrian-Jewish descent",
+   "Category:Commanders of the Order of the British Empire",
+   "Category:Critical rationalists",
+   "Category:Directors of the Warburg Institute",
+   "Category:Fellows of the British Academy",
+   "Category:German art historians",
+   "Category:Jewish emigrants from Austria after the Anschluss to the United Kingdom",
+   "Category:Knights Bachelor",
+   "Category:Members of the American Philosophical Society",
+   "Category:Members of the Order of Merit",
+   "Category:Members of the Royal Swedish Academy of Sciences",
+   "Category:People associated with University College London",
+   "Category:Philosophers of art",
+   "Category:Recipients of the Austrian Cross of Honour for Science and Art, 1st class",
+   "Category:Recipients of the Pour le Mérite (civil class)",
+   "Category:World historians",
+   "Category:Writers from Vienna"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Ernst_Gombrich",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Art and Illusion": {
+  "lang": "en",
+  "title": "Art and Illusion",
+  "pageid": 13805167,
+  "revid": 1384296832,
+  "qid": "Q4797164",
+  "categories": [
+   "Category:1960 non-fiction books",
+   "Category:Art history books",
+   "Category:Visual art book stubs"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Art_and_Illusion",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Nelson Goodman": {
+  "lang": "en",
+  "title": "Nelson Goodman",
+  "pageid": 1179596,
+  "revid": 1383893932,
+  "qid": "Q318048",
+  "categories": [
+   "Category:1906 births",
+   "Category:1998 deaths",
+   "Category:20th-century American Jews",
+   "Category:20th-century American essayists",
+   "Category:20th-century American male writers",
+   "Category:20th-century American philosophers",
+   "Category:American epistemologists",
+   "Category:American male essayists",
+   "Category:American philosophers of art",
+   "Category:American philosophers of language",
+   "Category:American philosophers of logic",
+   "Category:American philosophers of mathematics",
+   "Category:American philosophers of mind",
+   "Category:American philosophers of social science",
+   "Category:American philosophy academics",
+   "Category:Analytic philosophers",
+   "Category:Corresponding fellows of the British Academy",
+   "Category:Harvard Graduate School of Arts and Sciences alumni",
+   "Category:Harvard University Department of Philosophy faculty",
+   "Category:Jewish American military personnel",
+   "Category:Jewish American philosophers",
+   "Category:Ontologists",
+   "Category:People from Needham, Massachusetts",
+   "Category:People from Somerville, Massachusetts",
+   "Category:University of Pennsylvania faculty"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Nelson_Goodman",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Languages of Art": {
+  "lang": "en",
+  "title": "Languages of Art",
+  "pageid": 17742666,
+  "revid": 1384310990,
+  "qid": "Q1701144",
+  "categories": [
+   "Category:1968 non-fiction books",
+   "Category:Aesthetics books",
+   "Category:Cognitive science literature"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Languages_of_Art",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Formalism (art)": {
+  "lang": "en",
+  "title": "Formalism (art)",
+  "pageid": 773685,
+  "revid": 1346976486,
+  "qid": "Q3363772",
+  "categories": [
+   "Category:Aesthetics",
+   "Category:Art history",
+   "Category:Formalism (aesthetics)",
+   "Category:Modern art",
+   "Category:Visual arts theory"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Formalism_(art)",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Art movement": {
+  "lang": "en",
+  "title": "Art movement",
+  "pageid": 228568,
+  "revid": 1383126135,
+  "qid": "Q968159",
+  "categories": [
+   "Category:Art movements",
+   "Category:History of art",
+   "Category:Style",
+   "Category:Visual arts"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Art_movement",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "ca:Estil artístic": {
+  "lang": "ca",
+  "title": "Estil artístic",
+  "pageid": 424867,
+  "revid": 34824357,
+  "qid": "Q1792644",
+  "categories": [
+   "Categoria:Art"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Estil_art%C3%ADstic",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": "en:Style (visual arts)"
+ },
+ "ca:Giorgio Vasari": {
+  "lang": "ca",
+  "title": "Giorgio Vasari",
+  "pageid": 274748,
+  "revid": 38668250,
+  "qid": "Q128027",
+  "categories": [
+   "Categoria:Arquitectes italians del Renaixement",
+   "Categoria:Arquitectes italians del manierisme",
+   "Categoria:Arquitectes toscans",
+   "Categoria:Col·leccionistes",
+   "Categoria:Crítics d'art italians",
+   "Categoria:Escriptors italians morts al segle XVI",
+   "Categoria:Escriptors italians nascuts al segle XVI",
+   "Categoria:Escriptors toscans",
+   "Categoria:Galleria degli Uffizi",
+   "Categoria:Historiadors de l'art italians",
+   "Categoria:Historiadors toscans",
+   "Categoria:Morts a Florència",
+   "Categoria:Morts el 1574",
+   "Categoria:Nascuts el 1511",
+   "Categoria:Persones d'Arezzo",
+   "Categoria:Pintors italians del Renaixement",
+   "Categoria:Pintors italians del manierisme",
+   "Categoria:Pintors morts al segle XVI",
+   "Categoria:Pintors nascuts al segle XVI",
+   "Categoria:Pintors toscans"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Giorgio_Vasari",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": "en:Giorgio Vasari"
+ },
+ "ca:Manierisme": {
+  "lang": "ca",
+  "title": "Manierisme",
+  "pageid": 120036,
+  "revid": 38832501,
+  "qid": "Q131808",
+  "categories": [
+   "Categoria:Manierisme"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Manierisme",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": "en:Mannerism"
+ },
+ "ca:Barroc": {
+  "lang": "ca",
+  "title": "Barroc",
+  "pageid": 11252,
+  "revid": 38699044,
+  "qid": "Q37853",
+  "categories": [
+   "Categoria:Barroc"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Barroc",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": "en:Baroque"
+ },
+ "ca:Heinrich Wölfflin": {
+  "lang": "ca",
+  "title": "Heinrich Wölfflin",
+  "pageid": 134395,
+  "revid": 38671111,
+  "qid": "Q123466",
+  "categories": [
+   "Categoria:Alumnes de la Universitat de Múnic",
+   "Categoria:Artistes del cantó de Zúric",
+   "Categoria:Assagistes del segle XIX",
+   "Categoria:Assagistes suïssos del segle XX",
+   "Categoria:Crítics d'art suïssos",
+   "Categoria:Distingits amb el Pour le Mérite (classe civil)",
+   "Categoria:Doctors honoris causa per la Universitat Humboldt de Berlín",
+   "Categoria:Doctors honoris causa per la Universitat de Zúric",
+   "Categoria:Escriptors morts al segle XX",
+   "Categoria:Escriptors nascuts al segle XIX",
+   "Categoria:Escriptors suïssos del segle XIX",
+   "Categoria:Historiadors de l'arquitectura",
+   "Categoria:Historiadors de l'art europeus",
+   "Categoria:Historiadors suïssos",
+   "Categoria:Morts a Zúric",
+   "Categoria:Morts el 1945",
+   "Categoria:Nascuts el 1864",
+   "Categoria:Persones de Winterthur",
+   "Categoria:Professors d'història de l'art",
+   "Categoria:Professors de la Universitat Humboldt de Berlín",
+   "Categoria:Professors de la Universitat de Basilea",
+   "Categoria:Professors de la Universitat de Múnic",
+   "Categoria:Professors de la Universitat de Zúric",
+   "Categoria:Teòrics de l'art"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Heinrich_W%C3%B6lfflin",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": "en:Heinrich Wölfflin"
+ },
+ "ca:Meyer Schapiro": {
+  "lang": "ca",
+  "title": "Meyer Schapiro",
+  "pageid": 826898,
+  "revid": 38691816,
+  "qid": "Q533444",
+  "categories": [
+   "Categoria:Alumnes de la Universitat de Colúmbia",
+   "Categoria:Assagistes estatunidencs del segle XX",
+   "Categoria:Assagistes europeus",
+   "Categoria:Escriptors estatunidencs morts al segle XX",
+   "Categoria:Escriptors estatunidencs nascuts al segle XX",
+   "Categoria:Escriptors jueus estatunidencs",
+   "Categoria:Escriptors lituans",
+   "Categoria:Historiadors de l'art estatunidencs",
+   "Categoria:Historiadors de l'art europeus",
+   "Categoria:Historiadors lituans",
+   "Categoria:Jueus lituans",
+   "Categoria:Morts a Nova York",
+   "Categoria:Morts el 1996",
+   "Categoria:Nascuts el 1904",
+   "Categoria:Persones de Šiauliai",
+   "Categoria:Teòrics de l'art"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Meyer_Schapiro",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": "en:Meyer Schapiro"
+ },
+ "ca:Ernst Gombrich": {
+  "lang": "ca",
+  "title": "Ernst Gombrich",
+  "pageid": 166293,
+  "revid": 38662703,
+  "qid": "Q78504",
+  "categories": [
+   "Categoria:Alumnes de la Universitat de Viena",
+   "Categoria:Comandants de l'Orde de l'Imperi Britànic",
+   "Categoria:Distingits amb el Pour le Mérite (classe civil)",
+   "Categoria:Doctors honoris causa per la Universitat Complutense de Madrid",
+   "Categoria:Doctors honoris causa per la Universitat de Viena",
+   "Categoria:Escriptors austríacs del segle XXI",
+   "Categoria:Escriptors austríacs nascuts al segle XX",
+   "Categoria:Escriptors britànics morts al segle XXI",
+   "Categoria:Escriptors britànics nascuts al segle XX",
+   "Categoria:Escriptors vienesos",
+   "Categoria:Guanyadors del Premi Erasmus",
+   "Categoria:Historiadors de l'arquitectura",
+   "Categoria:Historiadors de l'art austríacs",
+   "Categoria:Historiadors de l'art britànics",
+   "Categoria:Historiadors vienesos",
+   "Categoria:Knights Bachelor",
+   "Categoria:Medalla Goethe",
+   "Categoria:Membres de l'Acadèmia Britànica",
+   "Categoria:Membres de l'Orde del Mèrit",
+   "Categoria:Morts a Londres",
+   "Categoria:Morts el 2001",
+   "Categoria:Nascuts el 1909"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Ernst_Gombrich",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": "en:Ernst Gombrich"
+ },
+ "ca:Nelson Goodman": {
+  "lang": "ca",
+  "title": "Nelson Goodman",
+  "pageid": 619080,
+  "revid": 38693249,
+  "qid": "Q318048",
+  "categories": [
+   "Categoria:Alumnes de la Universitat Harvard",
+   "Categoria:Filòsofs de Massachusetts",
+   "Categoria:Filòsofs de la ciència",
+   "Categoria:Filòsofs morts al segle XX",
+   "Categoria:Filòsofs nascuts al segle XX",
+   "Categoria:Membres corresponents de l'Acadèmia Britànica",
+   "Categoria:Morts a Massachusetts",
+   "Categoria:Morts el 1998",
+   "Categoria:Nascuts el 1906",
+   "Categoria:Persones de Somerville (Massachusetts)",
+   "Categoria:Professors de la Universitat Harvard",
+   "Categoria:Professors de la Universitat Tufts",
+   "Categoria:Professors de la Universitat de Pennsilvània"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Nelson_Goodman",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": "en:Nelson Goodman"
+ },
+ "ca:Formalisme (art)": {
+  "lang": "ca",
+  "title": "Formalisme (art)",
+  "pageid": 151622,
+  "revid": 28738096,
+  "qid": "Q3363772",
+  "categories": [
+   "Categoria:Moviments artístics"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Formalisme_(art)",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": "en:Formalism (art)"
+ },
+ "ca:Moviment artístic": {
+  "lang": "ca",
+  "title": "Moviment artístic",
+  "pageid": 101067,
+  "revid": 37183848,
+  "qid": "Q968159",
+  "categories": [
+   "Categoria:Moviments artístics"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Moviment_art%C3%ADstic",
+  "concepts": [
+   "estil"
+  ],
+  "kind": "article",
+  "derived_from": "en:Art movement"
+ },
+ "en:Aesthetic taste": {
+  "lang": "en",
+  "title": "Aesthetic taste",
+  "pageid": 1974810,
+  "revid": 1345685659,
+  "qid": "Q1143012",
+  "categories": [
+   "Category:Concepts in aesthetics",
+   "Category:Sociological terminology"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Aesthetic_taste",
+  "concepts": [
+   "gust"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Aesthetics": {
+  "lang": "en",
+  "title": "Aesthetics",
+  "pageid": 2130,
+  "revid": 1382491128,
+  "qid": "Q35986",
+  "categories": [
+   "Category:Aesthetics"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Aesthetics",
+  "concepts": [
+   "gust"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Francis Hutcheson": {
+  "lang": "en",
+  "title": "Francis Hutcheson",
+  "pageid": 354457,
+  "revid": 1059950355,
+  "qid": "Q3081499",
+  "categories": [
+   "Category:Human name disambiguation pages"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Francis_Hutcheson",
+  "concepts": [
+   "gust"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Four Dissertations": {
+  "lang": "en",
+  "title": "Four Dissertations",
+  "pageid": 8321281,
+  "revid": 1332542638,
+  "qid": "Q2015376",
+  "categories": [
+   "Category:1757 essays",
+   "Category:1757 non-fiction books",
+   "Category:Aesthetics books",
+   "Category:Books by David Hume",
+   "Category:British essay collections",
+   "Category:Hypocrisy",
+   "Category:Philosophy essays",
+   "Category:Philosophy of religion literature"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Four_Dissertations",
+  "concepts": [
+   "gust"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Critique of Judgment": {
+  "lang": "en",
+  "title": "Critique of Judgment",
+  "pageid": 549047,
+  "revid": 1384799773,
+  "qid": "Q1056332",
+  "categories": [
+   "Category:1790 non-fiction books",
+   "Category:Aesthetics books",
+   "Category:Books by Immanuel Kant",
+   "Category:German-language non-fiction books",
+   "Category:German non-fiction books"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Critique_of_Judgment",
+  "concepts": [
+   "gust",
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Pierre Bourdieu": {
+  "lang": "en",
+  "title": "Pierre Bourdieu",
+  "pageid": 109275,
+  "revid": 1379803524,
+  "qid": "Q156268",
+  "categories": [
+   "Category:1930 births",
+   "Category:2002 deaths",
+   "Category:20th-century French anthropologists",
+   "Category:20th-century French essayists",
+   "Category:20th-century French male non-fiction writers",
+   "Category:20th-century French philosophers",
+   "Category:Academic staff of the Collège de France",
+   "Category:Academic staff of the Lille University of Science and Technology",
+   "Category:Academic staff of the School for Advanced Studies in the Social Sciences",
+   "Category:Academic staff of the University of Paris",
+   "Category:Anti-globalization writers",
+   "Category:Burials at Père Lachaise Cemetery",
+   "Category:Continental philosophers",
+   "Category:Critical theorists",
+   "Category:Cultural anthropologists",
+   "Category:Economic sociologists",
+   "Category:French male essayists",
+   "Category:French military personnel of the Algerian War",
+   "Category:French sociologists",
+   "Category:Lycée Louis-le-Grand alumni",
+   "Category:Members of the European Academy of Sciences and Arts",
+   "Category:People from Béarn",
+   "Category:Philosophers of social science",
+   "Category:Photography critics",
+   "Category:Pierre Bourdieu",
+   "Category:Social anthropologists",
+   "Category:Sociologists of art",
+   "Category:Sociologists of education",
+   "Category:Sociologists of science",
+   "Category:Symbolic anthropologists",
+   "Category:Writers from Nouvelle-Aquitaine",
+   "Category:École normale supérieure (Paris) alumni"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Pierre_Bourdieu",
+  "concepts": [
+   "gust"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Distinction (book)": {
+  "lang": "en",
+  "title": "Distinction (book)",
+  "pageid": 1721704,
+  "revid": 1384797640,
+  "qid": "Q846730",
+  "categories": [
+   "Category:1979 non-fiction books",
+   "Category:French-language non-fiction books",
+   "Category:French non-fiction books",
+   "Category:Non-fiction books about social class",
+   "Category:Pierre Bourdieu",
+   "Category:Sociology books"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Distinction_(book)",
+  "concepts": [
+   "gust"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Japonisme": {
+  "lang": "en",
+  "title": "Japonisme",
+  "pageid": 1794655,
+  "revid": 1382167750,
+  "qid": "Q751880",
+  "categories": [
+   "Category:French art",
+   "Category:French words and phrases",
+   "Category:Impressionism",
+   "Category:Japan in non-Japanese culture",
+   "Category:Japanophilia",
+   "Category:Japonisme",
+   "Category:Modern art",
+   "Category:Printmaking"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Japonisme",
+  "concepts": [
+   "gust"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Chinoiserie": {
+  "lang": "en",
+  "title": "Chinoiserie",
+  "pageid": 1063807,
+  "revid": 1369827995,
+  "qid": "Q863679",
+  "categories": [
+   "Category:Art of Europe",
+   "Category:Arts and culture in the ancien régime",
+   "Category:Chinese art",
+   "Category:Chinoiserie",
+   "Category:Decorative arts",
+   "Category:East Asian art",
+   "Category:Orientalism by type",
+   "Category:Rococo architecture",
+   "Category:Rococo art"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Chinoiserie",
+  "concepts": [
+   "gust"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Kitsch": {
+  "lang": "en",
+  "title": "Kitsch",
+  "pageid": 98141,
+  "revid": 1368352205,
+  "qid": "Q131711",
+  "categories": [
+   "Category:Concepts in aesthetics",
+   "Category:German words and phrases",
+   "Category:Social class subcultures",
+   "Category:Visual arts genres"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Kitsch",
+  "concepts": [
+   "gust"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "ca:Gust estètic": {
+  "lang": "ca",
+  "title": "Gust estètic",
+  "pageid": 1397172,
+  "revid": 38922341,
+  "qid": "Q1143012",
+  "categories": [
+   "Categoria:Estètica",
+   "Categoria:Gust"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Gust_est%C3%A8tic",
+  "concepts": [
+   "gust"
+  ],
+  "kind": "article",
+  "derived_from": "en:Aesthetic taste"
+ },
+ "ca:Estètica": {
+  "lang": "ca",
+  "title": "Estètica",
+  "pageid": 80884,
+  "revid": 38304457,
+  "qid": "Q35986",
+  "categories": [
+   "Categoria:Estètica"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Est%C3%A8tica",
+  "concepts": [
+   "gust"
+  ],
+  "kind": "article",
+  "derived_from": "en:Aesthetics"
+ },
+ "ca:Crítica del judici": {
+  "lang": "ca",
+  "title": "Crítica del judici",
+  "pageid": 907933,
+  "revid": 38930714,
+  "qid": "Q1056332",
+  "categories": [
+   "Categoria:Obres d'Immanuel Kant",
+   "Categoria:Obres del 1790",
+   "Categoria:Obres literàries del segle XVIII"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Cr%C3%ADtica_del_judici",
+  "concepts": [
+   "gust",
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": "en:Critique of Judgment"
+ },
+ "ca:Pierre Bourdieu": {
+  "lang": "ca",
+  "title": "Pierre Bourdieu",
+  "pageid": 291883,
+  "revid": 38351450,
+  "qid": "Q156268",
+  "categories": [
+   "Categoria:Morts el 2002",
+   "Categoria:Nascuts el 1930",
+   "Categoria:Pierre Bourdieu"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Pierre_Bourdieu",
+  "concepts": [
+   "gust"
+  ],
+  "kind": "article",
+  "derived_from": "en:Pierre Bourdieu"
+ },
+ "ca:La Distinció": {
+  "lang": "ca",
+  "title": "La Distinció",
+  "pageid": 1816296,
+  "revid": 38029518,
+  "qid": "Q846730",
+  "categories": [
+   "Categoria:Obres literàries del 1979",
+   "Categoria:Pierre Bourdieu"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/La_Distinci%C3%B3",
+  "concepts": [
+   "gust"
+  ],
+  "kind": "article",
+  "derived_from": "en:Distinction (book)"
+ },
+ "ca:Japonisme": {
+  "lang": "ca",
+  "title": "Japonisme",
+  "pageid": 1122163,
+  "revid": 36566920,
+  "qid": "Q751880",
+  "categories": [
+   "Categoria:Arts gràfiques",
+   "Categoria:Impressionisme"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Japonisme",
+  "concepts": [
+   "gust"
+  ],
+  "kind": "article",
+  "derived_from": "en:Japonisme"
+ },
+ "ca:Chinoiserie": {
+  "lang": "ca",
+  "title": "Chinoiserie",
+  "pageid": 481776,
+  "revid": 35081546,
+  "qid": "Q863679",
+  "categories": [
+   "Categoria:Cultura de la Xina",
+   "Categoria:Estils arquitectònics"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Chinoiserie",
+  "concepts": [
+   "gust"
+  ],
+  "kind": "article",
+  "derived_from": "en:Chinoiserie"
+ },
+ "ca:Kitsch": {
+  "lang": "ca",
+  "title": "Kitsch",
+  "pageid": 120403,
+  "revid": 37015199,
+  "qid": "Q131711",
+  "categories": [
+   "Categoria:Kitsch"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Kitsch",
+  "concepts": [
+   "gust"
+  ],
+  "kind": "article",
+  "derived_from": "en:Kitsch"
+ },
+ "en:Beauty": {
+  "lang": "en",
+  "title": "Beauty",
+  "pageid": 4431,
+  "revid": 1383977839,
+  "qid": "Q7242",
+  "categories": [
+   "Category:Aesthetic beauty",
+   "Category:Beauty",
+   "Category:Concepts in aesthetics",
+   "Category:Fashion",
+   "Category:Metaphysical properties",
+   "Category:Physical attractiveness"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Beauty",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Pythagoreanism": {
+  "lang": "en",
+  "title": "Pythagoreanism",
+  "pageid": 291170,
+  "revid": 1383498684,
+  "qid": "Q191359",
+  "categories": [
+   "Category:Asceticism",
+   "Category:Intentional communities",
+   "Category:Presocratic philosophy",
+   "Category:Pythagoreanism",
+   "Category:Religions that require vegetarianism",
+   "Category:Western esotericism"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Pythagoreanism",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Golden ratio": {
+  "lang": "en",
+  "title": "Golden ratio",
+  "pageid": 12386,
+  "revid": 1383178188,
+  "qid": "Q41690",
+  "categories": [
+   "Category:Ancient Greek mathematics",
+   "Category:Composition in visual art",
+   "Category:Euclidean plane geometry",
+   "Category:Golden ratio",
+   "Category:History of geometry",
+   "Category:Mathematical constants",
+   "Category:Mathematics and art",
+   "Category:Metallic means",
+   "Category:Metaphors referring to gemstones and metals",
+   "Category:Numerology",
+   "Category:Quadratic irrational numbers",
+   "Category:Visual arts theory"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Golden_ratio",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Theory of forms": {
+  "lang": "en",
+  "title": "Theory of forms",
+  "pageid": 25754129,
+  "revid": 1384715069,
+  "qid": "Q1068658",
+  "categories": [
+   "Category:Ancient Greek logic",
+   "Category:Idealism",
+   "Category:Platonism",
+   "Category:Theories in ancient Greek philosophy"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Theory_of_forms",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Hippias Major": {
+  "lang": "en",
+  "title": "Hippias Major",
+  "pageid": 5804554,
+  "revid": 1383238397,
+  "qid": "Q634846",
+  "categories": [
+   "Category:Aesthetics literature",
+   "Category:Dialogues of Plato"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Hippias_Major",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Symposium (Plato)": {
+  "lang": "en",
+  "title": "Symposium (Plato)",
+  "pageid": 246725,
+  "revid": 1371763777,
+  "qid": "Q486727",
+  "categories": [
+   "Category:Ancient LGBTQ history",
+   "Category:Books about the philosophy of love",
+   "Category:Dialogues of Plato",
+   "Category:Gay male literature",
+   "Category:LGBTQ history in Greece",
+   "Category:LGBTQ literature in Greece",
+   "Category:Social philosophy literature",
+   "Category:Symposium",
+   "Category:Works set in the 5th century BC"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Symposium_(Plato)",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Kalos kagathos": {
+  "lang": "en",
+  "title": "Kalos kagathos",
+  "pageid": 580206,
+  "revid": 1357544587,
+  "qid": "Q1414901",
+  "categories": [
+   "Category:Concepts in ancient Greek ethics",
+   "Category:Culture of ancient Greece",
+   "Category:Greek words and phrases"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Kalos_kagathos",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Polykleitos": {
+  "lang": "en",
+  "title": "Polykleitos",
+  "pageid": 186948,
+  "revid": 1370893817,
+  "qid": "Q193422",
+  "categories": [
+   "Category:5th-century BC Greek sculptors",
+   "Category:Ancient Argives",
+   "Category:Ancient Greek athletic art"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Polykleitos",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Christian art": {
+  "lang": "en",
+  "title": "Christian art",
+  "pageid": 167021,
+  "revid": 1359669510,
+  "qid": "Q645717",
+  "categories": [
+   "Category:Christian art",
+   "Category:Religious art"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Christian_art",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Leon Battista Alberti": {
+  "lang": "en",
+  "title": "Leon Battista Alberti",
+  "pageid": 18031,
+  "revid": 1381838092,
+  "qid": "Q182046",
+  "categories": [
+   "Category:1404 births",
+   "Category:1472 deaths",
+   "Category:15th-century Genoese people",
+   "Category:15th-century Italian Roman Catholic priests",
+   "Category:15th-century Italian architects",
+   "Category:15th-century Italian mathematicians",
+   "Category:15th-century Italian painters",
+   "Category:15th-century Italian philosophers",
+   "Category:15th-century Italian poets",
+   "Category:15th-century Italian sculptors",
+   "Category:15th-century antiquarians",
+   "Category:15th-century writers in Latin",
+   "Category:Architectural theoreticians",
+   "Category:Artist authors",
+   "Category:Catholic philosophers",
+   "Category:Christian humanists",
+   "Category:Italian Catholic poets",
+   "Category:Italian Renaissance architects",
+   "Category:Italian Renaissance humanists",
+   "Category:Italian Renaissance painters",
+   "Category:Italian Renaissance writers",
+   "Category:Italian architecture writers",
+   "Category:Italian cryptographers",
+   "Category:Italian male non-fiction writers",
+   "Category:Italian male painters",
+   "Category:Italian male poets",
+   "Category:Italian male sculptors",
+   "Category:Italian medallists",
+   "Category:Italian philosophers of art",
+   "Category:Leon Battista Alberti",
+   "Category:Linguists from Italy",
+   "Category:Medieval cryptographers"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Leon_Battista_Alberti",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:De re aedificatoria": {
+  "lang": "en",
+  "title": "De re aedificatoria",
+  "pageid": 4228527,
+  "revid": 1384902847,
+  "qid": "Q1077624",
+  "categories": [
+   "Category:1485 books",
+   "Category:15th-century Latin-language books",
+   "Category:Architectural treatises",
+   "Category:Renaissance architecture",
+   "Category:Works by Leon Battista Alberti"
+  ],
+  "url": "https://en.wikipedia.org/wiki/De_re_aedificatoria",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Vitruvian Man": {
+  "lang": "en",
+  "title": "Vitruvian Man",
+  "pageid": 444673,
+  "revid": 1381198616,
+  "qid": "Q215486",
+  "categories": [
+   "Category:1480s drawings",
+   "Category:Collection of the Gallerie dell'Accademia",
+   "Category:Diagrams",
+   "Category:Drawings by Leonardo da Vinci",
+   "Category:Drawings of people",
+   "Category:Golden ratio",
+   "Category:Human body",
+   "Category:Nude drawings of men",
+   "Category:Renaissance art"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Vitruvian_Man",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Sublime (philosophy)": {
+  "lang": "en",
+  "title": "Sublime (philosophy)",
+  "pageid": 744036,
+  "revid": 1384480408,
+  "qid": "Q999803",
+  "categories": [
+   "Category:Abstraction",
+   "Category:Concepts in aesthetics",
+   "Category:Themes of the Romantic Movement"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Sublime_(philosophy)",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Ugliness": {
+  "lang": "en",
+  "title": "Ugliness",
+  "pageid": 52604861,
+  "revid": 1383188220,
+  "qid": "Q1415055",
+  "categories": [
+   "Category:Concepts in aesthetics",
+   "Category:Ugliness"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Ugliness",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Grotesque": {
+  "lang": "en",
+  "title": "Grotesque",
+  "pageid": 486086,
+  "revid": 1384054131,
+  "qid": "Q218248",
+  "categories": [
+   "Category:Folklore",
+   "Category:Grotesque",
+   "Category:Grotesques",
+   "Category:Literary genres",
+   "Category:Stock characters",
+   "Category:Visual arts genres"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Grotesque",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Everyday Aesthetics": {
+  "lang": "en",
+  "title": "Everyday Aesthetics",
+  "pageid": 38558185,
+  "revid": 1368254345,
+  "qid": "Q17012760",
+  "categories": [
+   "Category:Everyday life",
+   "Category:Movements in aesthetics"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Everyday_Aesthetics",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "ca:Bellesa": {
+  "lang": "ca",
+  "title": "Bellesa",
+  "pageid": 34488,
+  "revid": 39020704,
+  "qid": "Q7242",
+  "categories": [
+   "Categoria:Estètica"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Bellesa",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": "en:Beauty"
+ },
+ "ca:Pitagòrics": {
+  "lang": "ca",
+  "title": "Pitagòrics",
+  "pageid": 423464,
+  "revid": 33799517,
+  "qid": "Q191359",
+  "categories": [
+   "Categoria:Escoles i corrents filosòfics",
+   "Categoria:Esoterisme",
+   "Categoria:Filosofia de l'edat antiga"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Pitag%C3%B2rics",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": "en:Pythagoreanism"
+ },
+ "ca:Secció àuria": {
+  "lang": "ca",
+  "title": "Secció àuria",
+  "pageid": 39973,
+  "revid": 39021913,
+  "qid": "Q41690",
+  "categories": [
+   "Categoria:Constants matemàtiques",
+   "Categoria:Geometria"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Secci%C3%B3_%C3%A0uria",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": "en:Golden ratio"
+ },
+ "ca:Hípias major": {
+  "lang": "ca",
+  "title": "Hípias major",
+  "pageid": 406354,
+  "revid": 36457965,
+  "qid": "Q634846",
+  "categories": [
+   "Categoria:Diàlegs de Plató"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/H%C3%ADpias_major",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": "en:Hippias Major"
+ },
+ "ca:El convit": {
+  "lang": "ca",
+  "title": "El convit",
+  "pageid": 626578,
+  "revid": 36694494,
+  "qid": "Q486727",
+  "categories": [
+   "Categoria:Diàlegs de Plató",
+   "Categoria:LGBT a Grècia"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/El_convit",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": "en:Symposium (Plato)"
+ },
+ "ca:Policlit": {
+  "lang": "ca",
+  "title": "Policlit",
+  "pageid": 141264,
+  "revid": 38909386,
+  "qid": "Q193422",
+  "categories": [
+   "Categoria:Argius",
+   "Categoria:Escultors de la Grècia clàssica",
+   "Categoria:Grecs del segle V aC",
+   "Categoria:Sicionis"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Policlit",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": "en:Polykleitos"
+ },
+ "ca:Art cristià": {
+  "lang": "ca",
+  "title": "Art cristià",
+  "pageid": 1071827,
+  "revid": 38175205,
+  "qid": "Q645717",
+  "categories": [
+   "Categoria:Art cristià"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Art_cristi%C3%A0",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": "en:Christian art"
+ },
+ "ca:Leon Battista Alberti": {
+  "lang": "ca",
+  "title": "Leon Battista Alberti",
+  "pageid": 150088,
+  "revid": 38684106,
+  "qid": "Q182046",
+  "categories": [
+   "Categoria:Alumnes de la Universitat de Bolonya",
+   "Categoria:Alumnes de la Universitat de Pàdua",
+   "Categoria:Arquitectes italians del Renaixement",
+   "Categoria:Artistes genovesos",
+   "Categoria:Assagistes italians",
+   "Categoria:Científics genovesos",
+   "Categoria:Criptògrafs",
+   "Categoria:Escriptors italians del segle XV",
+   "Categoria:Escriptors italians en llatí",
+   "Categoria:Escriptors ligurs",
+   "Categoria:Escriptors morts al segle XV",
+   "Categoria:Filòsofs italians",
+   "Categoria:Filòsofs morts al segle XV",
+   "Categoria:Humanistes italians",
+   "Categoria:Matemàtics italians",
+   "Categoria:Morts a Roma",
+   "Categoria:Morts el 1472",
+   "Categoria:Nascuts el 1404",
+   "Categoria:Poetes del segle XV",
+   "Categoria:Poetes italians",
+   "Categoria:Teòrics de l'art"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Leon_Battista_Alberti",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": "en:Leon Battista Alberti"
+ },
+ "ca:De Re aedificatoria": {
+  "lang": "ca",
+  "title": "De Re aedificatoria",
+  "pageid": 2145874,
+  "revid": 35183868,
+  "qid": "Q1077624",
+  "categories": [
+   "Categoria:Arquitectura del Renaixement",
+   "Categoria:Assaigs",
+   "Categoria:Obres del segle XV",
+   "Categoria:Obres en llatí"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/De_Re_aedificatoria",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": "en:De re aedificatoria"
+ },
+ "ca:Home de Vitruvi": {
+  "lang": "ca",
+  "title": "Home de Vitruvi",
+  "pageid": 416719,
+  "revid": 38615197,
+  "qid": "Q215486",
+  "categories": [
+   "Categoria:Dibuixos de Leonardo da Vinci",
+   "Categoria:Galeria de l'Acadèmia de Venècia"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Home_de_Vitruvi",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": "en:Vitruvian Man"
+ },
+ "ca:Sublim": {
+  "lang": "ca",
+  "title": "Sublim",
+  "pageid": 485927,
+  "revid": 37911283,
+  "qid": "Q999803",
+  "categories": [
+   "Categoria:Estètica"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Sublim",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": "en:Sublime (philosophy)"
+ },
+ "ca:Lletjor": {
+  "lang": "ca",
+  "title": "Lletjor",
+  "pageid": 350341,
+  "revid": 34187594,
+  "qid": "Q1415055",
+  "categories": [
+   "Categoria:Estètica"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Lletjor",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": "en:Ugliness"
+ },
+ "ca:Teatre grotesc": {
+  "lang": "ca",
+  "title": "Teatre grotesc",
+  "pageid": 242297,
+  "revid": 34652732,
+  "qid": "Q218248",
+  "categories": [
+   "Categoria:Gèneres teatrals"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Teatre_grotesc",
+  "concepts": [
+   "bellesa"
+  ],
+  "kind": "article",
+  "derived_from": "en:Grotesque"
+ },
+ "en:Novelty": {
+  "lang": "en",
+  "title": "Novelty",
+  "pageid": 654128,
+  "revid": 1354594597,
+  "qid": "Q12544101",
+  "categories": [
+   "Category:Innovation",
+   "Category:Novelty style",
+   "Category:Technology stubs"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Novelty",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Creativity": {
+  "lang": "en",
+  "title": "Creativity",
+  "pageid": 142910,
+  "revid": 1382159271,
+  "qid": "Q170658",
+  "categories": [
+   "Category:Aptitude",
+   "Category:Concepts in aesthetics",
+   "Category:Creativity",
+   "Category:Critical thinking skills",
+   "Category:Design",
+   "Category:Imagination",
+   "Category:Innovation economics",
+   "Category:Mental processes",
+   "Category:Metaphysics of mind",
+   "Category:Problem solving skills",
+   "Category:Product management",
+   "Category:Science and technology studies",
+   "Category:Thought"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Creativity",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Mimesis": {
+  "lang": "en",
+  "title": "Mimesis",
+  "pageid": 329625,
+  "revid": 1379945903,
+  "qid": "Q468427",
+  "categories": [
+   "Category:Ancient Greek theatre",
+   "Category:Aristotelianism",
+   "Category:Concepts in ancient Greek aesthetics",
+   "Category:Film theory",
+   "Category:Muses (mythology)",
+   "Category:Narratology",
+   "Category:Platonism",
+   "Category:Play (activity)",
+   "Category:Plot (narrative)",
+   "Category:Poetics",
+   "Category:Theatre",
+   "Category:Visual arts",
+   "Category:Visual arts theory"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Mimesis",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Creatio ex nihilo": {
+  "lang": "en",
+  "title": "Creatio ex nihilo",
+  "pageid": 1813173,
+  "revid": 1367827394,
+  "qid": "Q1139338",
+  "categories": [
+   "Category:Christian cosmology",
+   "Category:Creation myths",
+   "Category:Latin legal terminology",
+   "Category:Latin words and phrases",
+   "Category:Physical cosmology"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Creatio_ex_nihilo",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Appropriation (art)": {
+  "lang": "en",
+  "title": "Appropriation (art)",
+  "pageid": 18935020,
+  "revid": 1384697625,
+  "qid": "Q123305",
+  "categories": [
+   "Category:Art and culture law",
+   "Category:Artistic techniques",
+   "Category:Concepts in aesthetics",
+   "Category:Contemporary art",
+   "Category:Dada",
+   "Category:Mashup",
+   "Category:Modern art",
+   "Category:Repurposing",
+   "Category:Reuse",
+   "Category:Social concepts"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Appropriation_(art)",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Found object": {
+  "lang": "en",
+  "title": "Found object",
+  "pageid": 99071,
+  "revid": 1369474966,
+  "qid": "Q572916",
+  "categories": [
+   "Category:Contemporary art",
+   "Category:Found object",
+   "Category:Modern art",
+   "Category:Repurposing",
+   "Category:Types of sculpture",
+   "Category:Visual arts media"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Found_object",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Las Meninas": {
+  "lang": "en",
+  "title": "Las Meninas",
+  "pageid": 222127,
+  "revid": 1384372018,
+  "qid": "Q208758",
+  "categories": [
+   "Category:1656 paintings",
+   "Category:Group portraits by Spanish artists",
+   "Category:Mirrors in art",
+   "Category:Oil paintings on canvas",
+   "Category:Paintings about painting",
+   "Category:Paintings of children",
+   "Category:Paintings of dogs",
+   "Category:Portraits by Diego Velázquez in the Museo del Prado",
+   "Category:Portraits of Margaret Theresa of Spain",
+   "Category:Portraits of Philip IV of Spain by Diego Velázquez",
+   "Category:Self-portraits",
+   "Category:Works about dwarfism"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Las_Meninas",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Las Meninas (Picasso)": {
+  "lang": "en",
+  "title": "Las Meninas (Picasso)",
+  "pageid": 32230050,
+  "revid": 1361278777,
+  "qid": "Q283822",
+  "categories": [
+   "Category:1957 paintings",
+   "Category:Paintings by Pablo Picasso"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Las_Meninas_(Picasso)",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Primitivism": {
+  "lang": "en",
+  "title": "Primitivism",
+  "pageid": 2169442,
+  "revid": 1380942774,
+  "qid": "Q848365",
+  "categories": [
+   "Category:Anthropology",
+   "Category:Art movements",
+   "Category:Criticism of rationalism",
+   "Category:Folk art",
+   "Category:Modern art"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Primitivism",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Les Demoiselles d'Avignon": {
+  "lang": "en",
+  "title": "Les Demoiselles d'Avignon",
+  "pageid": 1820361,
+  "revid": 1384373478,
+  "qid": "Q910199",
+  "categories": [
+   "Category:1907 paintings",
+   "Category:Nude paintings of women",
+   "Category:Oil paintings on canvas",
+   "Category:Painting controversies",
+   "Category:Paintings by Pablo Picasso",
+   "Category:Paintings in the Museum of Modern Art (New York City)",
+   "Category:Paintings of Montmartre",
+   "Category:Paintings of fruit",
+   "Category:Paintings of women",
+   "Category:Prostitution in paintings",
+   "Category:Proto-Cubist paintings"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Les_Demoiselles_d%27Avignon",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Ai Weiwei": {
+  "lang": "en",
+  "title": "Ai Weiwei",
+  "pageid": 8572928,
+  "revid": 1384118764,
+  "qid": "Q160115",
+  "categories": [
+   "Category:1957 births",
+   "Category:21st-century Chinese writers",
+   "Category:Academic staff of the Berlin University of the Arts",
+   "Category:Activists for Palestinian solidarity",
+   "Category:Ai Weiwei",
+   "Category:Art Students League of New York alumni",
+   "Category:Artists from Beijing",
+   "Category:Beijing Film Academy alumni",
+   "Category:Chinese architects",
+   "Category:Chinese art critics",
+   "Category:Chinese artists",
+   "Category:Chinese bloggers",
+   "Category:Chinese contemporary artists",
+   "Category:Chinese curators",
+   "Category:Chinese dissidents",
+   "Category:Chinese documentary film directors",
+   "Category:Chinese emigrants to England",
+   "Category:Chinese emigrants to Germany",
+   "Category:Chinese human rights activists",
+   "Category:Chinese male bloggers",
+   "Category:Chinese performance artists",
+   "Category:Chinese political artists",
+   "Category:Enforced disappearances in China",
+   "Category:Film directors from Beijing",
+   "Category:Honorary members of the Royal Academy",
+   "Category:Living people",
+   "Category:Members of the Royal Swedish Academy of Arts",
+   "Category:Parsons School of Design alumni",
+   "Category:People from the East Village, Manhattan",
+   "Category:Prisoners and detainees of China",
+   "Category:Sports venue architects",
+   "Category:Victims of human rights abuses",
+   "Category:Weiquan movement",
+   "Category:Writers from Beijing"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Ai_Weiwei",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Copyright": {
+  "lang": "en",
+  "title": "Copyright",
+  "pageid": 5278,
+  "revid": 1380660283,
+  "qid": "Q1297822",
+  "categories": [
+   "Category:Copyright law",
+   "Category:Data management",
+   "Category:Intangible assets",
+   "Category:Intellectual property law",
+   "Category:Monopoly (economics)",
+   "Category:Product management",
+   "Category:Public records"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Copyright",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Six principles of Chinese painting": {
+  "lang": "en",
+  "title": "Six principles of Chinese painting",
+  "pageid": 3144493,
+  "revid": 1332019008,
+  "qid": "Q2560529",
+  "categories": [
+   "Category:Chinese painting"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Six_principles_of_Chinese_painting",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Chinese painting": {
+  "lang": "en",
+  "title": "Chinese painting",
+  "pageid": 277584,
+  "revid": 1384044081,
+  "qid": "Q919348",
+  "categories": [
+   "Category:Arts in China",
+   "Category:Chinese art",
+   "Category:Chinese painting"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Chinese_painting",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "en:Tian": {
+  "lang": "en",
+  "title": "Tian",
+  "pageid": 476248,
+  "revid": 1371065183,
+  "qid": "Q1364799",
+  "categories": [
+   "Category:Chinese gods",
+   "Category:Conceptions of God",
+   "Category:Concepts in Chinese philosophy",
+   "Category:Deities in Chinese folk religion",
+   "Category:East Asian traditional religion",
+   "Category:Heaven",
+   "Category:Kyōiku kanji",
+   "Category:Names of God",
+   "Category:Places in Chinese mythology",
+   "Category:Relationship between Heaven and Mankind",
+   "Category:Religious Confucianism",
+   "Category:Sky and weather gods",
+   "Category:Taoist cosmology"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Tian",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": null
+ },
+ "ca:Creativitat": {
+  "lang": "ca",
+  "title": "Creativitat",
+  "pageid": 189534,
+  "revid": 39105236,
+  "qid": "Q170658",
+  "categories": [
+   "Categoria:Psicologia",
+   "Categoria:Virtut"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Creativitat",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": "en:Creativity"
+ },
+ "ca:Mimesi": {
+  "lang": "ca",
+  "title": "Mimesi",
+  "pageid": 326706,
+  "revid": 38387754,
+  "qid": "Q468427",
+  "categories": [
+   "Categoria:Aristotelisme",
+   "Categoria:Art",
+   "Categoria:Arts visuals",
+   "Categoria:Muses de la mitologia grega",
+   "Categoria:Platonisme",
+   "Categoria:Teatre",
+   "Categoria:Teatre a l'antiga Grècia"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Mimesi",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": "en:Mimesis"
+ },
+ "ca:Ex nihilo": {
+  "lang": "ca",
+  "title": "Ex nihilo",
+  "pageid": 481643,
+  "revid": 34817777,
+  "qid": "Q1139338",
+  "categories": [
+   "Categoria:Frases en llatí",
+   "Categoria:Mites de la creació",
+   "Categoria:No-res"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Ex_nihilo",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": "en:Creatio ex nihilo"
+ },
+ "ca:Apropiacionisme": {
+  "lang": "ca",
+  "title": "Apropiacionisme",
+  "pageid": 240471,
+  "revid": 39022156,
+  "qid": "Q123305",
+  "categories": [
+   "Categoria:Art contemporani",
+   "Categoria:Dadaisme",
+   "Categoria:Moviments artístics",
+   "Categoria:Tècniques artístiques"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Apropiacionisme",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": "en:Appropriation (art)"
+ },
+ "ca:Art trobat": {
+  "lang": "ca",
+  "title": "Art trobat",
+  "pageid": 92260,
+  "revid": 37468848,
+  "qid": "Q572916",
+  "categories": [
+   "Categoria:Dadaisme",
+   "Categoria:Instal·lacions"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Art_trobat",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": "en:Found object"
+ },
+ "ca:Las Meninas": {
+  "lang": "ca",
+  "title": "Las Meninas",
+  "pageid": 330945,
+  "revid": 38005159,
+  "qid": "Q208758",
+  "categories": [
+   "Categoria:Animals en l'art",
+   "Categoria:Obres pictòriques del segle XVII",
+   "Categoria:Quadres al Museu del Prado",
+   "Categoria:Quadres de Diego Velázquez"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Las_Meninas",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": "en:Las Meninas"
+ },
+ "ca:Las Meninas (Picasso)": {
+  "lang": "ca",
+  "title": "Las Meninas (Picasso)",
+  "pageid": 873829,
+  "revid": 38005160,
+  "qid": "Q283822",
+  "categories": [
+   "Categoria:Diego Velázquez",
+   "Categoria:Obres pictòriques del 1957",
+   "Categoria:Quadres al Museu Picasso",
+   "Categoria:Quadres de Pablo Picasso"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Las_Meninas_(Picasso)",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": "en:Las Meninas (Picasso)"
+ },
+ "ca:Primitivisme": {
+  "lang": "ca",
+  "title": "Primitivisme",
+  "pageid": 1430153,
+  "revid": 38426973,
+  "qid": "Q848365",
+  "categories": [
+   "Categoria:Antropologia",
+   "Categoria:Moviments artístics"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Primitivisme",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": "en:Primitivism"
+ },
+ "ca:Les senyoretes del carrer d'Avinyó": {
+  "lang": "ca",
+  "title": "Les senyoretes del carrer d'Avinyó",
+  "pageid": 564006,
+  "revid": 32282502,
+  "qid": "Q910199",
+  "categories": [
+   "Categoria:Cubisme",
+   "Categoria:Obres pictòriques del 1907",
+   "Categoria:Quadres de Pablo Picasso",
+   "Categoria:Quadres del Museu d'Art Modern de Nova York"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Les_senyoretes_del_carrer_d%27Aviny%C3%B3",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": "en:Les Demoiselles d'Avignon"
+ },
+ "ca:Ai Weiwei": {
+  "lang": "ca",
+  "title": "Ai Weiwei",
+  "pageid": 909991,
+  "revid": 39035882,
+  "qid": "Q160115",
+  "categories": [
+   "Categoria:Activistes del segle XX",
+   "Categoria:Alumnes de l'Acadèmia de Cinema de Pequín",
+   "Categoria:Alumnes de l'Art Students League of New York",
+   "Categoria:Alumnes de la Parsons The New School for Design",
+   "Categoria:Alumnes de la Universitat de Califòrnia a Berkeley",
+   "Categoria:Alumnes de la Universitat de Pennsilvània",
+   "Categoria:Artistes pequinesos",
+   "Categoria:Defensors dels drets humans xinesos",
+   "Categoria:Membres de l'Acadèmia de les Arts de Berlín",
+   "Categoria:Nascuts el 1957",
+   "Categoria:Persones vives",
+   "Categoria:Premi Václav Havel",
+   "Categoria:Time 100"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Ai_Weiwei",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": "en:Ai Weiwei"
+ },
+ "ca:Drets d'autor": {
+  "lang": "ca",
+  "title": "Drets d'autor",
+  "pageid": 25334,
+  "revid": 38302439,
+  "qid": "Q1297822",
+  "categories": [
+   "Categoria:Drets d'autor"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Drets_d%27autor",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": "en:Copyright"
+ },
+ "ca:Pintura xinesa": {
+  "lang": "ca",
+  "title": "Pintura xinesa",
+  "pageid": 1900398,
+  "revid": 35979755,
+  "qid": "Q919348",
+  "categories": [
+   "Categoria:Art de la Xina",
+   "Categoria:Història de la pintura"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Pintura_xinesa",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": "en:Chinese painting"
+ },
+ "ca:Tian": {
+  "lang": "ca",
+  "title": "Tian",
+  "pageid": 1095819,
+  "revid": 34514031,
+  "qid": "Q1364799",
+  "categories": [
+   "Categoria:Mitologia xinesa",
+   "Categoria:Taoisme"
+  ],
+  "url": "https://ca.wikipedia.org/wiki/Tian",
+  "concepts": [
+   "novetat"
+  ],
+  "kind": "article",
+  "derived_from": "en:Tian"
+ }
+}
