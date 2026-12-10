@@ -4,45 +4,11 @@
 
   const THUMBS = "../data/thumbs/";
 
-  const CONCEPTS = [
-    { id: "art", name: "Art" },
-    { id: "bellesa", name: "Bellesa" },
-    { id: "estil", name: "Estil" },
-    { id: "geni", name: "Geni" },
-    { id: "gust", name: "Gust" },
-    { id: "novetat", name: "Novetat" },
-  ];
-
-  const NOW = new Date().getFullYear();
-  const ERAS = [
-    { id: "antiguitat", name: "Antiguitat Clàssica", from: -800, to: 476, yr: "s. VIII aC – 476" },
-    { id: "medieval", name: "Època Medieval", from: 476, to: 1400, yr: "476 – 1400" },
-    { id: "renaixement", name: "Renaixement", from: 1400, to: 1600, yr: "1400 – 1600" },
-    { id: "barroc", name: "Revolució Científica i Barroc", from: 1600, to: 1720, yr: "1600 – 1720" },
-    { id: "illustracio", name: "Il·lustració i Neoclassicisme", from: 1720, to: 1800, yr: "1720 – 1800" },
-    { id: "romanticisme", name: "Romanticisme i Realisme", from: 1800, to: 1860, yr: "1800 – 1860" },
-    { id: "modernitat", name: "Modernitat", from: 1860, to: 1905, yr: "1860 – 1905" },
-    { id: "avantguardes", name: "Avantguardes", from: 1905, to: 1945, yr: "1905 – 1945" },
-    { id: "contemporani", name: "Art Contemporani", from: 1945, to: 2010, yr: "1945 – 2010" },
-    { id: "present", name: "Present", from: 2010, to: NOW + 1, yr: "2010 – actualitat" },
-  ];
-
-  /* ---- text provisional (el contingut definitiu el redacta el grup) ---- */
-  const LOREM = [
-    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus, posuere velit aliquet. Donec ullamcorper nulla non metus auctor fringilla. Vestibulum id ligula porta felis euismod semper, et sollicitudin lacus convallis.",
-    "Cras mattis consectetur purus sit amet fermentum. Aenean lacinia bibendum nulla sed consectetur. Maecenas faucibus mollis interdum. Nullam quis risus eget urna mollis ornare vel eu leo, cum sociis natoque penatibus et magnis dis parturient montes.",
-    "Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Etiam porta sem malesuada magna mollis euismod. Curabitur blandit tempus porttitor. Sed posuere consectetur est at lobortis, donec sed odio dui, nulla vitae elit libero.",
-    "Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus. Duis mollis, est non commodo luctus, nisi erat porttitor ligula.",
-    "Nulla vitae elit libero, a pharetra augue. Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor auctor. Aenean eu leo quam, pellentesque ornare sem lacinia quam venenatis vestibulum. Etiam porta sem malesuada magna mollis.",
-  ];
-  const SECTIONS = ["Concepció en el període", "Transformacions", "Tensions teòriques"];
-
-  function hash(s) {
-    let h = 0;
-    for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0;
-    return Math.abs(h);
-  }
-  function lorem(key, i) { return LOREM[(hash(key) + i * 2) % LOREM.length]; }
+  const { UI, CONCEPTS, ERAS, SECTIONS, TEXTS } = window.P1;
+  const fill = (tpl, vars) => tpl.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
+  // data-edit="path": lets the editor's preview find the field behind a text (see editor/hook.js)
+  const ed = (p) => ` data-edit="${p}"`;
+  const ci = (id) => CONCEPTS.findIndex((c) => c.id === id);
 
   /* ---- dades ---- */
   const WORKS = (window.ARTWORKS || []).slice().sort((a, b) => a.y - b.y);
@@ -60,10 +26,12 @@
 
   const conceptName = (id) => CONCEPTS.find((c) => c.id === id).name;
   // Imatge a resolució adequada des de Wikimedia Commons; la miniatura local (128 px) només com a reserva
-  const commons = (w, px) => w.f
+  // w.url: image replaced (or added) with the editor
+  const commons = (w, px) => w.url ? w.url : w.f
     ? "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(w.f) + "?width=" + px
     : THUMBS + w.id + ".jpg";
-  const fallback = (w) => `onerror="this.onerror=null;this.src='${THUMBS}${w.id}.jpg'"`;
+  const thumb = (w) => (w.url ? w.url : THUMBS + w.id + ".jpg");
+  const fallback = (w) => (w.url ? "" : `onerror="this.onerror=null;this.src='${THUMBS}${w.id}.jpg'"`);
   const fmtYear = (y) => (y < 0 ? `${-y} aC` : String(y));
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
@@ -81,7 +49,7 @@
     conceptsEl.innerHTML = CONCEPTS.map((c) => {
       const n = worksFor(c.id).length;
       return `<button class="concept" data-c="${c.id}" aria-pressed="${c.id === state.concept}">
-        <span class="name">${c.name}</span><span class="count">${n} obres</span></button>`;
+        <span class="name"${ed("P1/CONCEPTS/[" + c.id + "]/name")}>${esc(c.name)}</span><span class="count">${n} ${n === 1 ? esc(UI.work) : esc(UI.works)}</span></button>`;
     }).join("");
   }
   conceptsEl.addEventListener("click", (e) => {
@@ -139,8 +107,8 @@
       const n = list.filter((w) => w.era === e).length;
       return `<button class="era" data-e="${e.id}" aria-pressed="${state.era === e}">
         <span class="plot"></span>
-        <span class="label"><span class="nm">${e.name}</span><span class="yr">${e.yr}</span>
-        <span class="n">${n} ${n === 1 ? "obra" : "obres"}</span></span></button>`;
+        <span class="label"><span class="nm"${ed("P1/ERAS/[" + e.id + "]/name")}>${esc(e.name)}</span><span class="yr"${ed("P1/ERAS/[" + e.id + "]/yr")}>${esc(e.yr)}</span>
+        <span class="n">${n} ${n === 1 ? esc(UI.work) : esc(UI.works)}</span></span></button>`;
     }).join("");
 
     const colW = erasEl.firstElementChild.getBoundingClientRect().width;
@@ -155,15 +123,14 @@
       d.className = "thumb";
       d.dataset.id = w.id;
       d.style.cssText = `width:${s}px;height:${s}px;left:${offX + col * step}px;bottom:${4 * U + row * step}px`;
-      d.innerHTML = `<img src="${THUMBS}${w.id}.jpg" alt="" loading="lazy" decoding="async">`;
+      d.innerHTML = `<img src="${thumb(w)}" alt="" loading="lazy" decoding="async">`;
       plots[w.era.id].appendChild(d);
       const delay = animate ? Math.min(700, i * 4) : 0;
       setTimeout(() => d.classList.add("in"), 20 + delay);
     });
 
-    note.textContent =
-      `Cada quadre representa una obra pictòrica citada a les pàgines de Wikipedia vinculades al concepte «${conceptName(state.concept)}» ` +
-      `(${list.length} obres). L’amplada de cada època és constant; dins de cada època la posició és proporcional a la data.`;
+    note.textContent = fill(UI.note, { concepte: conceptName(state.concept), n: list.length });
+    note.dataset.edit = "P1/UI/note";
 
     drawL(animate);
   }
@@ -241,30 +208,38 @@
   /* ---------- finestra de l'època ---------- */
   function figureHTML(w, cid) {
     if (!w) {
-      return `<figure><div class="frame"><span class="none">Sense obra pictòrica d’aquest període al corpus</span></div>
-        <figcaption>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</figcaption></figure>`;
+      return `<figure><div class="frame"><span class="none"${ed("P1/UI/noWork")}>${esc(UI.noWork)}</span></div>
+        <figcaption${ed("P1/UI/noWorkCaption")}>${esc(UI.noWorkCaption)}</figcaption></figure>`;
     }
     const meta = [w.a, w.d || fmtYear(w.y)].filter(Boolean).map(esc).join(" · ");
     return `<figure>
       <div class="frame"><img src="${commons(w, 800)}" alt="${esc(w.t)}" ${fallback(w)}></div>
-      <figcaption><span class="ttl">${esc(w.t)}</span>${meta ? "<br>" + meta : ""}<br>
-      <a href="${esc(w.w)}" target="_blank" rel="noopener">Font: Wikipedia</a></figcaption></figure>`;
+      <figcaption><span class="ttl"${ed("ARTWORKS/[" + w.id + "]/t")}>${esc(w.t)}</span>${meta ? "<br>" + meta : ""}<br>
+      ${w.w ? `<a href="${esc(w.w)}" target="_blank" rel="noopener"${ed("P1/UI/source")}>${esc(UI.source)}</a>` : ""}</figcaption></figure>`;
+  }
+
+  // keep the view in the URL (#c=…&e=…&r=1): links to a view, and the editor's preview stays put when it refreshes
+  function syncHash() {
+    const h = `#c=${state.concept}` + (state.era ? `&e=${state.era.id}` : "") + (state.era && state.relOpen ? "&r=1" : "");
+    if (location.hash !== h) history.replaceState(null, "", location.pathname + location.search + h);
   }
 
   function renderWindow() {
+    syncHash();
     const era = state.era;
     if (!era) {
-      win.innerHTML = `<div class="empty"><p class="kicker">Instruccions</p>
-        <p>Seleccioneu una època de la línia del temps per consultar com s’ha concebut el concepte en aquell període.</p></div>`;
+      win.innerHTML = `<div class="empty"><p class="kicker"${ed("P1/UI/instrKicker")}>${esc(UI.instrKicker)}</p>
+        <p${ed("P1/UI/instr")}>${esc(UI.instr)}</p></div>`;
       tab.hidden = true;
       return;
     }
-    const cid = state.concept, key = cid + era.id;
-    const text = SECTIONS.map((h, i) => `<h3>${h}</h3><p>${lorem(key, i)}</p>`).join("");
+    const cid = state.concept;
+    const paras = (TEXTS[cid] && TEXTS[cid][era.id]) || [];
+    const text = SECTIONS.map((h, i) => `<h3${ed("P1/SECTIONS/" + i)}>${esc(h)}</h3><p${ed(`P1/TEXTS/${cid}/${era.id}/${i}`)}>${esc(paras[i] || "")}</p>`).join("");
     win.innerHTML = `
       <header class="win-head">
-        <div><p class="kicker">${conceptName(cid)} · ${era.yr}</p><h2>${era.name}</h2></div>
-        <button class="close" id="win-close">Tancar ×</button>
+        <div><p class="kicker">${esc(conceptName(cid))} · ${esc(era.yr)}</p><h2${ed("P1/ERAS/[" + era.id + "]/name")}>${esc(era.name)}</h2></div>
+        <button class="close" id="win-close">${esc(UI.close)}</button>
       </header>
       <div class="win-body"><div class="text">${text}</div>${figureHTML(representative(cid, era), cid)}</div>`;
     tab.hidden = false;
@@ -279,6 +254,7 @@
   /* ---------- desplegable de relacions ---------- */
   function setRel(open) {
     state.relOpen = open;
+    setTimeout(syncHash);
     lower.dataset.open = open;
     tab.setAttribute("aria-expanded", open);
     rel.hidden = !open;
@@ -298,12 +274,12 @@
         ? `<div class="gallery">${shared.map((w) =>
             `<a href="${esc(w.w)}" target="_blank" rel="noopener" title="${esc(w.t + (w.a ? " · " + w.a : "") + " · " + (w.d || fmtYear(w.y)))}">
               <img src="${commons(w, 200)}" alt="${esc(w.t)}" loading="lazy" ${fallback(w)}></a>`).join("")}</div>`
-        : `<p class="gallery-empty">Cap obra compartida en aquest període.</p>`;
+        : `<p class="gallery-empty"${ed("P1/UI/noShared")}>${esc(UI.noShared)}</p>`;
       return `<section class="pair"><div class="pair-head"><h3>${conceptName(cid)} + ${c.name}</h3>
-        <span class="n">${shared.length} ${shared.length === 1 ? "obra" : "obres"}</span></div>${gallery}</section>`;
+        <span class="n">${shared.length} ${shared.length === 1 ? esc(UI.work) : esc(UI.works)}</span></div>${gallery}</section>`;
     }).join("");
-    rel.innerHTML = `<header class="rel-head"><p class="kicker">Relacions · ${era.name} · ${era.yr}</p>
-      <h2>${conceptName(cid)} en relació amb altres conceptes</h2></header>${pairs}`;
+    rel.innerHTML = `<header class="rel-head"><p class="kicker">${esc(UI.relKicker)} · ${esc(era.name)} · ${esc(era.yr)}</p>
+      <h2${ed("P1/UI/relTitle")}>${esc(fill(UI.relTitle, { concepte: conceptName(cid) }))}</h2></header>${pairs}`;
   }
 
   /* ---------- inici (admet enllaços directes: #c=bellesa&e=renaixement&r=1) ---------- */

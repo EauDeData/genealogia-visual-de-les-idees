@@ -1,7 +1,7 @@
 /* =====================================================================
    Producte digital 3 · Diccionari crític il·lustrat — CONFIGURACIÓ EDITABLE
-   - `actual`: definició actual, copiada literalment de la documentació.
-   - Les altres èpoques i les cites són Lorem ipsum provisional.
+   - `actual`: definició actual, copiada literalment de la documentació (passa a DEFS[..].present).
+   - Les altres èpoques i les cites són Lorem ipsum provisional (DEFS, CITES).
    - `veg`: «Vegeu també». `rel` són altres entrades del diccionari (enllaçades);
      `autors` i `sub` són text.
    ===================================================================== */
@@ -77,7 +77,57 @@ window.P3 = (function () {
   ];
 
   const SOURCE = "Lipsum (2026)";
+
+  /* DEFS[concepte][època] = definició que es mostra en triar l'època; CITES[concepte][època] = cita sota el selector.
+     L'actualitat és la definició de la documentació; la resta és provisional (Lorem ipsum). */
+  const DEFS = {}, CITES = {};
+  CONCEPTS.forEach((c, ci) => {
+    DEFS[c.id] = {}; CITES[c.id] = {};
+    ERAS.forEach((e, ei) => {
+      DEFS[c.id][e.id] = e.id === "present"
+        ? { text: c.actual, src: "Taula i justificació · " + c.name + " · Significat actual" }
+        : { text: LOREM[(ei + ci) % LOREM.length], src: SOURCE };
+      CITES[c.id][e.id] = { text: LOREM[(ei * 2 + ci + 3) % LOREM.length], src: SOURCE };
+    });
+    delete c.actual;
+  });
+  Object.keys(FRAMES).forEach((e) => { FRAMES[e].img = "frames/" + e + ".png"; });
+
+  /* Textos de la interfície (també editables amb editor.html) */
+  const UI = {
+    kicker: "Producte digital 3 · Diccionari crític il·lustrat",
+    title: "Genealogia visual de les idees artístiques",
+    meta1: "Teoria de l’Art",
+    meta2: "UAB · 2026–2027",
+    endpaper: "Teoria de l’Art · UAB · 2026–2027",
+    coverKicker: "Genealogia visual de les idees artístiques",
+    coverTitle: "Diccionari crític il·lustrat",
+    coverSub: "Sis conceptes i la seva genealogia",
+    members: "Integrants del grup",
+    runhead: "Diccionari crític il·lustrat",
+    index: "Índex",
+    indexIntro: LOREM[0],
+    page: "pàg.",
+    questionKicker: "Pregunta de recerca",
+    question: "Els gran conceptes amb què pensem l’art han significat sempre el mateix?",
+    howKicker: "Com llegir el diccionari",
+    how1: LOREM[1],
+    how2: LOREM[2],
+    defNow: "Definició actual",
+    def: "Definició",
+    source: "Font",
+    hint: "Trieu una època per canviar la definició i el marc de la imatge.",
+    illustration: "Il·lustració",
+    noImage: "Sense imatge per a aquesta època.",
+    fallbackNote: "Obra de l’època · el corpus no en té cap per a aquest concepte",
+    seeAlso: "Vegeu també",
+    rowConcepts: "Conceptes",
+    rowSub: "Subconceptes",
+    rowAuthors: "Autors",
+    tabStart: "Inici",
+    tabIndex: "Índex",
+  };
   const MEMBERS = ["Lorem Ipsum", "Dolor Sit", "Amet Consectetur", "Adipiscing Elit", "Sed Posuere", "Integer Erat"];
 
-  return { ERAS, FRAMES, CONCEPTS, LOREM, SOURCE, MEMBERS };
+  return { UI, ERAS, FRAMES, CONCEPTS, DEFS, CITES, LOREM, SOURCE, MEMBERS };
 })();

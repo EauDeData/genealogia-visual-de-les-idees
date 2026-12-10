@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editor · Línia del temps interactiva</title>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../editor/editor.css">
+</head>
+<body>
+<script src="data.js"></script>
+<script src="config.js"></script>
+<script src="edits.js"></script>
+<script src="../editor/hook.js"></script>
+<script>
+/* Editor del Producte 1: textos + imatges de la línia del temps, i afegir imatges noves a un concepte i una època. */
+(function () {
+  const P = window.P1;
+  const NAMES = {};
+  P.CONCEPTS.forEach((c) => (NAMES[c.id] = c.name));
+  P.ERAS.forEach((e) => (NAMES[e.id] = e.name));
+  const fmtY = (y) => (y < 0 ? -y + " aC" : String(y));
+  const commons = (f, px) => "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(f) + "?width=" + px;
+  const eraOf = (y) => P.ERAS.find((e) => y >= e.from && y < e.to);
+
+  window.EDITOR_SCHEMA = {
+    product: "p1",
+    title: "Producte 1 · Línia del temps interactiva",
+    page: "index.html",
+    startHash: "#c=bellesa&e=renaixement",
+    roots: [
+      { path: "P1/TEXTS", label: "Textos de cada concepte i època", open: true },
+      { path: "P1/SECTIONS", label: "Títols dels apartats" },
+      { path: "P1/CONCEPTS", label: "Conceptes" },
+      { path: "P1/ERAS", label: "Èpoques" },
+      { path: "P1/UI", label: "Altres textos de la pàgina" },
+      { path: "ARTWORKS", label: "Obres i imatges de la línia del temps" },
+    ],
+    labels: Object.assign({}, NAMES, {
+      kicker: "Subtítol de la capçalera", title: "Títol", meta1: "Capçalera dreta (1)", meta2: "Capçalera dreta (2)",
+      instrKicker: "Instruccions (títol)", instr: "Instruccions", drawer: "Pestanya de relacions",
+      note: "Nota sota la línia del temps ({concepte}, {n} es substitueixen)", close: "Botó tancar", source: "Enllaç a la font",
+      noWork: "Època sense obra", noWorkCaption: "Peu d’imatge quan no hi ha obra", relKicker: "Relacions (títol petit)",
+      relTitle: "Títol de relacions ({concepte} es substitueix)", noShared: "Sense obres compartides", work: "obra (singular)", works: "obres (plural)",
+    }),
+    fieldLabel(p, k) {
+      const m = /^P1\/TEXTS\/[^/]+\/[^/]+\/(\d)$/.exec(p);
+      if (m) return P.SECTIONS[+m[1]];
+      if (/^P1\/SECTIONS\/\d$/.test(p)) return "Apartat " + (+k + 1);
+      return null;
+    },
+    itemLabel(v) {
+      if (v && v.t != null && "y" in v) return `${v.t} · ${v.a ? v.a + " · " : ""}${v.d || fmtY(v.y)}`;
+      return null;
+    },
+    imageOf(v) {
+      if (!v || typeof v !== "object" || !("y" in v) || !(v.f || v.url || v.id)) return null;
+      return v.url || (v.f ? commons(v.f, 300) : "../data/thumbs/" + v.id + ".jpg");
+    },
+    imageFallback: (v) => "../data/thumbs/" + v.id + ".jpg",
+    removeAdded(a) {
+      const i = window.ARTWORKS.findIndex((w) => w.id === a.v.id);
+      if (i >= 0) window.ARTWORKS.splice(i, 1);
+    },
+    addLabel(e) {
+      const c = e.v.c && e.v.c[0], era = eraOf(e.v.y);
+      return `Imatge nova · ${NAMES[c] || c} · ${era ? era.name : "?"}`;
+    },
+
+    /* ---- «Afegir imatges»: a widget asks the basic information; the image is a link, checked by loading it ---- */
+    extras(api, tree) {
+      const sec = document.createElement("div");
+      sec.className = "extra";
+      const opts = (list) => list.map((x) => `<option value="${x.id}">${api.esc(x.name)}</option>`).join("");
+      sec.innerHTML = `<h3>Afegir imatges a la línia del temps</h3>
+        <div class="row"><select id="ac">${opts(P.CONCEPTS)}</select><select id="ae">${opts(P.ERAS)}</select>
+        <button class="primary small" type="button" id="aadd">Afegir imatge…</button></div>
+        <ul class="added" id="alist"></ul>`;
+      tree.appendChild(sec);
+      const list = () => {
+        const ul = sec.querySelector("#alist");
+        ul.innerHTML = api.state.adds.map((a) => {
+          const v = a.v, era = eraOf(v.y);
+          return `<li><img src="${api.esc(v.url)}" alt=""><span>${api.esc(v.t)}<small>${api.esc(NAMES[v.c[0]])} · ${api.esc(era ? era.name : "")} · ${api.esc(v.d || fmtY(v.y))}${v.n[v.c[0]] > 1 ? " · imatge principal" : ""}</small></span>
+            <span><button class="small" data-ed="${v.id}" type="button">Editar</button> <button class="small ghost" data-rm="${v.id}" type="button">Treure</button></span></li>`;
+        }).join("");
+      };
+      list();
+      sec.addEventListener("click", (ev) => {
+        const rm = ev.target.closest("[data-rm]"), edt = ev.target.closest("[data-ed]");
+        if (rm && confirm("Treure aquesta imatge?")) { api.removeItem(rm.dataset.rm); list(); }
+        if (edt) openForm(api.state.adds.find((a) => a.v.id === edt.dataset.ed).v);
+      });
+      sec.querySelector("#aadd").addEventListener("click", () => openForm(null));
+
+      function openForm(v) {
+        const modal = document.getElementById("modal"), box = document.getElementById("mbox");
+        const cid = v ? v.c[0] : sec.querySelector("#ac").value;
+        const era = v ? eraOf(v.y) : P.ERAS.find((e) => e.id === sec.querySelector("#ae").value);
+        const yHint = `entre ${fmtY(era.from)} i ${fmtY(era.to - 1)}; per als anys aC, escriviu-los en negatiu (p. ex. -450)`;
+        box.innerHTML = `<p class="kicker">${api.esc(NAMES[cid])} · ${api.esc(era.name)} · ${api.esc(era.yr)}</p>
+          <h2>${v ? "Editar la imatge" : "Afegir una imatge"}</h2>
+          <div class="grid">
+            <label class="field wide"><span class="lab">Enllaç a la imatge <span class="req">*</span></span><input type="url" id="fu" placeholder="https://upload.wikimedia.org/… o https://commons.wikimedia.org/wiki/File:…"></label>
+            <div class="wide preview"><div class="thumb"><img id="fi" alt=""></div><div class="st" id="fs">Enganxeu l’enllaç directe a la imatge (no a la pàgina que la conté). Els enllaços de Wikimedia Commons («File:…») es converteixen sols.</div></div>
+            <label class="field wide"><span class="lab">Títol de l’obra <span class="req">*</span></span><input type="text" id="ft"></label>
+            <label class="field"><span class="lab">Autor/a</span><input type="text" id="fa"></label>
+            <label class="field"><span class="lab">Any <span class="req">*</span></span><input type="number" id="fy" step="1" placeholder="${era.from < 0 ? "-450" : era.from + 20}"></label>
+            <label class="field"><span class="lab">Data com es mostra</span><input type="text" id="fd" placeholder="p. ex. c. 1505"></label>
+            <label class="field"><span class="lab">Crèdit / llicència</span><input type="text" id="fc" placeholder="p. ex. Wikimedia Commons, domini públic"></label>
+            <label class="field wide"><span class="lab">Enllaç a la font (Wikipedia, museu…)</span><input type="url" id="fw" placeholder="https://…"></label>
+            <label class="field wide" style="display:flex;gap:8px;align-items:center;text-transform:none"><input type="checkbox" id="fp"> Fer-la la imatge principal d’aquesta època (la de la finestra)</label>
+          </div>
+          <p class="st" id="ferr"></p>
+          <div class="foot"><button type="button" id="fx">Cancel·lar</button><button class="primary" type="button" id="fok">${v ? "Desar" : "Afegir"}</button></div>`;
+        modal.hidden = false;
+        const $ = (id) => box.querySelector("#" + id);
+        let checked = null;
+        if (v) {
+          $("fu").value = v.url; $("ft").value = v.t; $("fa").value = v.a || ""; $("fy").value = v.y; $("fd").value = v.d || "";
+          $("fc").value = v.credit || ""; $("fw").value = v.w || ""; $("fp").checked = v.n[cid] > 1;
+          checked = v.url; $("fi").src = v.url; $("fs").textContent = "Imatge correcta."; $("fs").className = "st ok";
+        }
+        let t;
+        $("fu").addEventListener("input", () => {
+          clearTimeout(t); checked = null;
+          const url = $("fu").value.trim();
+          if (!url) return;
+          $("fs").textContent = "Comprovant l’enllaç…"; $("fs").className = "st wait";
+          t = setTimeout(() => api.checkImage(url).then((r) => {
+            if ($("fu").value.trim() !== url) return;
+            $("fu").value = r.url; checked = r.url; $("fi").src = r.url;
+            $("fs").textContent = `Imatge correcta (${r.w} × ${r.h} px).`; $("fs").className = "st ok";
+          }).catch((msg) => { if ($("fu").value.trim() === url) { $("fs").textContent = msg; $("fs").className = "st err"; $("fi").removeAttribute("src"); } }), 500);
+        });
+        const close = () => { modal.hidden = true; box.innerHTML = ""; };
+        $("fx").addEventListener("click", close);
+        modal.onclick = (ev) => { if (ev.target === modal) close(); };
+        $("fok").addEventListener("click", () => {
+          const err = (m) => { $("ferr").textContent = m; $("ferr").className = "st err"; };
+          if (!checked || checked !== $("fu").value.trim()) return err("Falta un enllaç d’imatge vàlid (espereu que es comprovi).");
+          if (!$("ft").value.trim()) return err("Falta el títol de l’obra.");
+          const y = parseInt($("fy").value, 10);
+          if (!Number.isFinite(y)) return err("Falta l’any.");
+          if (y < era.from || y >= era.to) return err(`L’any ha d’estar dins de l’època: ${yHint}.`);
+          const w = $("fw").value.trim();
+          if (w && !/^https?:\/\//i.test(w)) return err("L’enllaç a la font ha de començar per https://.");
+          const item = {
+            id: v ? v.id : "nou-" + Date.now().toString(36), t: $("ft").value.trim(), a: $("fa").value.trim(), y,
+            d: $("fd").value.trim(), url: checked, w, credit: $("fc").value.trim(),
+            c: [cid], n: { [cid]: $("fp").checked ? 1000 : 1 },
+          };
+          if (v) api.updateItem(v.id, item); else api.addItem({ op: "add", p: "ARTWORKS", v: item });
+          close(); list();
+          api.note(v ? "Imatge desada." : "Imatge afegida: la veureu a la vista prèvia.");
+        });
+      }
+    },
+  };
+})();
+</script>
+<script src="../editor/editor.js"></script>
+</body>
+</html>

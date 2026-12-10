@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editor · Genealogia digital</title>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../editor/editor.css">
+</head>
+<body>
+<script src="data.js"></script>
+<script src="config.js"></script>
+<script src="edits.js"></script>
+<script src="../editor/hook.js"></script>
+<script>
+/* Editor del Producte 2: tots els textos del graf, citacions, bibliografia, rellevàncies i les imatges de les galeries. */
+(function () {
+  const P = window.P2;
+  const NAMES = {};
+  Object.entries(P.NODES).forEach(([id, n]) => (NAMES[id] = n.label));
+  P.ERAS.forEach((e) => (NAMES[e.id] = e.name));
+  Object.entries(P.GROUPS).forEach(([id, g]) => (NAMES[id] = NAMES[id] || g.label));
+  // only the works that are actually shown: galleries and the thumbnails orbiting the nodes
+  const SHOWN = new Set();
+  const addSide = (s) => s && s.qids && s.qids.forEach((q) => SHOWN.add(q));
+  Object.values(P.GALLERIES).forEach((g) => (Array.isArray(g) ? g : [g]).forEach((x) => { addSide(x.left); addSide(x.right); }));
+  Object.values(window.CONCEPT_WORKS || {}).forEach((l) => l.forEach((q) => SHOWN.add(q)));
+  const commons = (f, px) => "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(f) + "?width=" + px;
+
+  window.EDITOR_SCHEMA = {
+    product: "p2",
+    title: "Producte 2 · Genealogia digital",
+    page: "index.html",
+    startHash: "",
+    roots: [
+      { path: "P2/NODES", label: "Conceptes (nodes)", open: true },
+      { path: "P2/EDGES", label: "Relacions (arestes) i rellevància per època" },
+      { path: "P2/GROUPS", label: "Conceptes desdoblats (caixes)" },
+      { path: "P2/GALLERIES", label: "Galeries (títols)" },
+      { path: "WORKS", label: "Obres i imatges de les galeries" },
+      { path: "P2/BIB", label: "Bibliografia" },
+      { path: "P2/ERAS", label: "Èpoques" },
+      { path: "P2/LEVELS", label: "Noms dels nivells de rellevància" },
+      { path: "P2/UI", label: "Altres textos de la pàgina" },
+    ],
+    numbers: ["level"],
+    skip: ["qids", "f", "y"],
+    labels: Object.assign({}, NAMES, {
+      period: "Període", artBellesa: "Art → Bellesa (a favor / en contra)", estilArtista: "Estil (artista): parelles d’estils",
+      kicker: "Subtítol de la capçalera", title: "Títol", meta1: "Capçalera dreta (1)", meta2: "Capçalera dreta (2)",
+    }),
+    include(p) {
+      const m = /^WORKS\/([^/]+)$/.exec(p);
+      return m ? SHOWN.has(m[1]) : true;
+    },
+    fieldLabel(p) {
+      if (/^P2\/LEVELS\/\d$/.test(p)) return "Nivell " + p.slice(-1);
+      return null;
+    },
+    itemLabel(v, key) {
+      if (v && v.t != null && "f" in v) return `${v.t}${v.a ? " · " + v.a : ""}`;
+      if (v && v.from && v.to && v.label) return `${NAMES[v.from] || v.from} → ${NAMES[v.to] || v.to}: ${v.label}`;
+      if (v && v.period) return v.period;
+      if (v && "level" in v) return NAMES[key] || key;
+      if (v && v.h && v.text) return v.h;
+      if (v && v.text) return v.text.slice(0, 60) + (v.text.length > 60 ? "…" : "");
+      return null;
+    },
+    imageOf(v) {
+      if (!v || typeof v !== "object" || !("f" in v) || !("t" in v)) return null;
+      return v.url || (v.f ? commons(v.f, 300) : null);
+    },
+  };
+})();
+</script>
+<script src="../editor/editor.js"></script>
+</body>
+</html>

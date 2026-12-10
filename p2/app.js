@@ -2,7 +2,9 @@
 (function () {
   "use strict";
 
-  const { BIB, ERAS, LEVELS, NODES, GROUPS, EDGES, GALLERIES } = window.P2;
+  const { UI, BIB, ERAS, LEVELS, NODES, GROUPS, EDGES, GALLERIES } = window.P2;
+  // data-edit="path": lets the editor's preview find the field behind a text (see editor/hook.js)
+  const ed = (p) => ` data-edit="${p}"`;
   const WORKS = window.WORKS || {};
   const LAYOUT = window.LAYOUT || {};
   const THUMBS = "../data/thumbs/";
@@ -47,11 +49,11 @@
       const b = document.createElement("button");
       b.className = "node";
       b.dataset.id = id;
-      b.title = "Obrir la fitxa · arrossegar per moure";
-      b.innerHTML = `<span class="open" aria-hidden="true">›</span><span class="nm">${esc(n.label)}</span>` +
-        `<ul class="sub">${n.sub.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>` +
-        (n.splits ? `<span class="hint">Clica per desdoblar</span>` : "") +
-        (n.gallery ? `<span class="hint">Galeria d’estils</span>` : "");
+      b.title = UI.nodeTitle;
+      b.innerHTML = `<span class="open" aria-hidden="true">›</span><span class="nm"${ed(`P2/NODES/${id}/label`)}>${esc(n.label)}</span>` +
+        `<ul class="sub">${n.sub.map((s, i) => `<li${ed(`P2/NODES/${id}/sub/${i}`)}>${esc(s)}</li>`).join("")}</ul>` +
+        (n.splits ? `<span class="hint"${ed("P2/UI/splitHint")}>${esc(UI.splitHint)}</span>` : "") +
+        (n.gallery ? `<span class="hint"${ed("P2/UI/galleryHint")}>${esc(UI.galleryHint)}</span>` : "");
       b.addEventListener("pointerdown", (ev) => startDrag(ev, id));
       b.addEventListener("click", (ev) => {
         if (b.dataset.dragged) { delete b.dataset.dragged; ev.preventDefault(); return; }
@@ -65,7 +67,7 @@
   const resetBtn = document.createElement("button");
   resetBtn.className = "reset";
   resetBtn.type = "button";
-  resetBtn.textContent = "Restablir disposició";
+  resetBtn.textContent = UI.reset;
   resetBtn.hidden = true;
   resetBtn.addEventListener("click", () => {
     Object.keys(LAYOUT).forEach((k) => { POS[k] = LAYOUT[k].slice(); });
@@ -124,7 +126,7 @@
     Object.entries(GROUPS).forEach(([gid, g]) => {
       const d = document.createElement("div");
       d.className = "group";
-      d.innerHTML = `<span class="gl">${esc(g.label)}${g.collapsible ? ` <button type="button">Reunir</button>` : ""}</span>`;
+      d.innerHTML = `<span class="gl"><span${ed(`P2/GROUPS/${gid}/label`)}>${esc(g.label)}</span>${g.collapsible ? ` <button type="button">${esc(UI.merge)}</button>` : ""}</span>`;
       if (g.collapsible) d.querySelector("button").addEventListener("click", () => setSplit(gid, false));
       canvas.appendChild(d);
       groupEls[gid] = d;
@@ -146,8 +148,8 @@
       let ends = null;
       if (e.kind === "temporal") {
         ends = [svgEl("text", { class: "bead-end" }), svgEl("text", { class: "bead-end" })];
-        ends[0].textContent = "Antiguitat";
-        ends[1].textContent = "Present";
+        ends[0].textContent = UI.start;
+        ends[1].textContent = UI.end;
         ERAS.forEach((era) => {
           const info = e.eras[era.id] || { level: 0 };
           const b = svgEl("g", { class: `bead lv${info.level}`, tabindex: 0, role: "button", "aria-label": `${era.name}: ${LEVELS[info.level]}` });
@@ -167,8 +169,8 @@
 
       const lab = document.createElement("button");
       lab.className = "elabel";
-      lab.innerHTML = (e.kind === "temporal" ? `<span class="t">Relació temporal</span>` : "") +
-        `<span class="lt">${esc(e.label)}</span><span class="open" aria-hidden="true"> ›</span>`;
+      lab.innerHTML = (e.kind === "temporal" ? `<span class="t">${esc(UI.temporal)}</span>` : "") +
+        `<span class="lt"${ed(`P2/EDGES/[${e.id}]/label`)}>${esc(e.label)}</span><span class="open" aria-hidden="true"> ›</span>`;
       lab.addEventListener("click", () => select({ type: "edge", id: e.id }));
       canvas.appendChild(lab);
       return { e, g, line, hit, beads, ends, lab };
@@ -312,6 +314,7 @@
   let popEl = null;
   function openPop(edgeId, eraId) {
     state.pop = { edge: edgeId, era: eraId };
+    setTimeout(syncHash);
     if (!state.sel || state.sel.id !== edgeId) { state.sel = { type: "edge", id: edgeId }; renderPanel(); }
     const e = EDGES.find((x) => x.id === edgeId);
     const era = ERAS.find((x) => x.id === eraId);
@@ -323,9 +326,9 @@
     }
     popEl.innerHTML = `
       <div class="head"><div><p class="kicker">${endsOf(e).map((n) => esc(NODES[n].label)).join(" → ")} · ${esc(era.yr)}</p>
-      <h3>${esc(era.name)}</h3></div><button class="x" type="button">Tancar ×</button></div>
-      <p class="lv"><span class="sw lv${info.level}"></span>Rellevància: ${LEVELS[info.level]}</p>
-      ${quotesHTML(info.quotes)}`;
+      <h3${ed(`P2/ERAS/[${era.id}]/name`)}>${esc(era.name)}</h3></div><button class="x" type="button">${esc(UI.close)}</button></div>
+      <p class="lv"><span class="sw lv${info.level}"></span>${esc(UI.relevance)}: ${esc(LEVELS[info.level])}</p>
+      ${quotesHTML(info.quotes, `P2/EDGES/[${e.id}]/eras/${eraId}/quotes`)}`;
     popEl.querySelector(".x").addEventListener("click", closePop);
     markSelection();
     positionEdges();
@@ -345,6 +348,7 @@
   }
   function closePop() {
     state.pop = null;
+    setTimeout(syncHash);
     if (popEl) { popEl.remove(); popEl = null; }
     markSelection();
     positionEdges();
@@ -352,57 +356,74 @@
   document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") closePop(); });
 
   /* ---------- fitxa lateral ---------- */
-  function quotesHTML(qs) {
-    if (!qs || !qs.length) return `<p class="empty-note">Sense cita a la documentació per a aquesta època.</p>`;
-    return qs.map((q) => `<blockquote><p>${esc(q.text)}</p><cite>${esc(q.src)}</cite></blockquote>`).join("");
+  function quotesHTML(qs, base, offset) {
+    if (!qs || !qs.length) return `<p class="empty-note"${ed("P2/UI/noQuote")}>${esc(UI.noQuote)}</p>`;
+    return qs.map((q, i) => {
+      const p = base ? `${base}/${(offset || 0) + i}` : null;
+      return `<blockquote><p${p ? ed(p + "/text") : ""}>${esc(q.text)}</p><cite${p ? ed(p + "/src") : ""}>${esc(q.src)}</cite></blockquote>`;
+    }).join("");
   }
   function bibHTML(keys) {
     if (!keys || !keys.length) return "";
-    return `<section><h3>Bibliografia</h3><ol class="bib">${keys.map((k) => `<li>${esc(BIB[k] || k)}</li>`).join("")}</ol></section>`;
+    return `<section><h3${ed("P2/UI/bibliography")}>${esc(UI.bibliography)}</h3><ol class="bib">${keys.map((k) => `<li${ed("P2/BIB/" + k)}>${esc(BIB[k] || k)}</li>`).join("")}</ol></section>`;
   }
   function commons(q, px) {
     const w = WORKS[q];
+    if (w && w.url) return w.url; // replaced with the editor
     return w && w.f ? `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(w.f)}?width=${px}` : THUMBS + q + ".jpg";
   }
   function galleryHTML(side) {
     const items = side.qids.filter((q) => WORKS[q]).map((q) => {
       const w = WORKS[q];
       return `<a href="${esc(w.w)}" target="_blank" rel="noopener">
-        <div class="frame"><img src="${commons(q, 360)}" alt="${esc(w.t)}" loading="lazy" onerror="this.onerror=null;this.src='${THUMBS}${q}.jpg'"></div>
-        <p class="cap"><i>${esc(w.t)}</i><br>${esc([w.a, w.y].filter(Boolean).join(" · "))}</p></a>`;
+        <div class="frame"><img src="${commons(q, 360)}" alt="${esc(w.t)}" loading="lazy"${w.url ? "" : ` onerror="this.onerror=null;this.src='${THUMBS}${q}.jpg'"`}></div>
+        <p class="cap"><i${ed(`WORKS/${q}/t`)}>${esc(w.t)}</i><br>${esc([w.a, w.y].filter(Boolean).join(" · "))}</p></a>`;
     }).join("");
-    return `<div><h4>${esc(side.title)}</h4><div class="grid">${items}</div></div>`;
+    return `<div><h4${side.path ? ed(side.path + "/title") : ""}>${esc(side.title)}</h4><div class="grid">${items}</div></div>`;
   }
-  function duelHTML(g) { return `<div class="duel">${galleryHTML(g.left)}${galleryHTML(g.right)}</div>`; }
+  function duelHTML(g, path) {
+    return `<div class="duel">${galleryHTML(Object.assign({ path: path + "/left" }, g.left))}${galleryHTML(Object.assign({ path: path + "/right" }, g.right))}</div>`;
+  }
 
   function legendHTML() {
     const line = (extra) => `<svg viewBox="0 0 72 16"><line x1="0" y1="8" x2="64" y2="8" ${extra}/><path d="M60,4 L66,8 L60,12" /></svg>`;
     return `
-      <section><h3>Llegenda</h3><ul class="legend">
-        <li>${line('stroke-width="1.25"')}Relació</li>
-        <li>${line('stroke-width="2.6"')}Relació forta</li>
-        <li>${line('stroke-width="1.6" stroke-dasharray="1.5 5" stroke-linecap="round"')}Relació difusa</li>
+      <section><h3${ed("P2/UI/legend")}>${esc(UI.legend)}</h3><ul class="legend">
+        <li>${line('stroke-width="1.25"')}<span${ed("P2/UI/solid")}>${esc(UI.solid)}</span></li>
+        <li>${line('stroke-width="2.6"')}<span${ed("P2/UI/strong")}>${esc(UI.strong)}</span></li>
+        <li>${line('stroke-width="1.6" stroke-dasharray="1.5 5" stroke-linecap="round"')}<span${ed("P2/UI/dotted")}>${esc(UI.dotted)}</span></li>
         <li><svg viewBox="0 0 72 16"><line x1="0" y1="8" x2="64" y2="8" stroke-width="1.25"/>
           <circle cx="16" cy="8" r="4" fill="#F7C8D3" stroke="#2D3A47"/><circle cx="32" cy="8" r="4" fill="#B46A72" stroke="#2D3A47"/>
-          <circle cx="48" cy="8" r="4" fill="#FFF7E6" stroke="#2D3A47"/></svg>Relació temporal: depèn de l’època</li>
-        <li><span class="box"></span>Concepte desdoblat</li>
+          <circle cx="48" cy="8" r="4" fill="#FFF7E6" stroke="#2D3A47"/></svg><span${ed("P2/UI/legendTemporal")}>${esc(UI.legendTemporal)}</span></li>
+        <li><span class="box"></span><span${ed("P2/UI/legendSplit")}>${esc(UI.legendSplit)}</span></li>
       </ul></section>
-      <section><h3>Interacció</h3><ul class="legend">
-        <li><span class="cue">›</span>Obre la fitxa d’un concepte o d’una relació</li>
-        <li><span class="cue"><i class="sw lv2"></i></span>Cada bola obre la relació en aquella època</li>
-        <li><span class="cue"><svg viewBox="0 0 72 16"><rect x="26" y="3" width="20" height="10" fill="none" stroke-width="1"/><path d="M12,8 H22 M18,5 L22,8 L18,11 M60,8 H50 M54,5 L50,8 L54,11" stroke-width="1"/></svg></span>Els conceptes es poden arrossegar</li>
+      <section><h3${ed("P2/UI/interaction")}>${esc(UI.interaction)}</h3><ul class="legend">
+        <li><span class="cue">›</span><span${ed("P2/UI/howOpen")}>${esc(UI.howOpen)}</span></li>
+        <li><span class="cue"><i class="sw lv2"></i></span><span${ed("P2/UI/howBead")}>${esc(UI.howBead)}</span></li>
+        <li><span class="cue"><svg viewBox="0 0 72 16"><rect x="26" y="3" width="20" height="10" fill="none" stroke-width="1"/><path d="M12,8 H22 M18,5 L22,8 L18,11 M60,8 H50 M54,5 L50,8 L54,11" stroke-width="1"/></svg></span><span${ed("P2/UI/howDrag")}>${esc(UI.howDrag)}</span></li>
       </ul></section>
-      <section><h3>Rellevància en cada època</h3><div class="legend"><div class="lvrow">
-        ${LEVELS.map((l, i) => `<span><i class="sw lv${i}"></i>${l}</span>`).join("")}</div></div></section>`;
+      <section><h3${ed("P2/UI/levelsTitle")}>${esc(UI.levelsTitle)}</h3><div class="legend"><div class="lvrow">
+        ${LEVELS.map((l, i) => `<span><i class="sw lv${i}"></i><span${ed("P2/LEVELS/" + i)}>${esc(l)}</span></span>`).join("")}</div></div></section>`;
+  }
+
+  // keep the view in the URL: links to a view, and the editor's preview stays put when it refreshes
+  function syncHash() {
+    const q = [`gust=${state.split.gust ? 1 : 0}`, `estil=${state.split.estil ? 1 : 0}`];
+    if (state.sel) q.push(`sel=${state.sel.type}:${state.sel.id}`);
+    if (state.pop) q.push(`era=${state.pop.era}`);
+    if (state.pair) q.push(`pair=${state.pair}`);
+    const h = "#" + q.join("&");
+    if (location.hash !== h) history.replaceState(null, "", location.pathname + location.search + h);
   }
 
   function renderPanel() {
+    setTimeout(syncHash);
     const s = state.sel;
     let wide = false;
     if (!s) {
       panel.innerHTML = `
-        <div class="head"><div><p class="kicker">Com llegir el graf</p><h2>Sis conceptes i les seves relacions</h2>
-        <p class="lede">Cliqueu un concepte, una relació o una època d’una relació temporal per obrir-ne la fitxa.</p></div></div>
+        <div class="head"><div><p class="kicker"${ed("P2/UI/introKicker")}>${esc(UI.introKicker)}</p><h2${ed("P2/UI/introTitle")}>${esc(UI.introTitle)}</h2>
+        <p class="lede"${ed("P2/UI/introLede")}>${esc(UI.introLede)}</p></div></div>
         ${legendHTML()}`;
     } else if (s.type === "node") {
       const n = NODES[s.id];
@@ -411,35 +432,36 @@
         wide = true;
         const pairs = GALLERIES.estilArtista;
         const p = pairs[state.pair] || pairs[0];
-        gal = `<section><h3>Un mateix període, estils radicalment diferents</h3>
-          <div class="tabs">${pairs.map((x, i) => `<button type="button" data-pair="${i}" aria-pressed="${i === state.pair}">${esc(x.period)}</button>`).join("")}</div>
-          ${duelHTML(p)}</section>`;
+        const pi = pairs.indexOf(p);
+        gal = `<section><h3${ed("P2/UI/styleGallery")}>${esc(UI.styleGallery)}</h3>
+          <div class="tabs">${pairs.map((x, i) => `<button type="button" data-pair="${i}" aria-pressed="${i === state.pair}"${ed(`P2/GALLERIES/estilArtista/${i}/period`)}>${esc(x.period)}</button>`).join("")}</div>
+          ${duelHTML(p, `P2/GALLERIES/estilArtista/${pi}`)}</section>`;
       }
       panel.innerHTML = `
-        <div class="head"><div><p class="kicker">Concepte${n.group ? " · " + esc(GROUPS[n.group].label) : ""}</p><h2>${esc(n.label)}</h2></div>
-        <button class="close" type="button">Tancar ×</button></div>
+        <div class="head"><div><p class="kicker">${esc(UI.concept)}${n.group ? " · " + esc(GROUPS[n.group].label) : ""}</p><h2${ed(`P2/NODES/${s.id}/label`)}>${esc(n.label)}</h2></div>
+        <button class="close" type="button">${esc(UI.close)}</button></div>
         ${gal}
-        <section><h3>Conceptes secundaris</h3><ul class="chips">${n.sub.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></section>
-        ${n.quotes.map((q) => `<section><h3>${esc(q.h)}</h3>${quotesHTML([q])}</section>`).join("")}
+        <section><h3${ed("P2/UI/secondary")}>${esc(UI.secondary)}</h3><ul class="chips">${n.sub.map((x, i) => `<li${ed(`P2/NODES/${s.id}/sub/${i}`)}>${esc(x)}</li>`).join("")}</ul></section>
+        ${n.quotes.map((q, i) => `<section><h3${ed(`P2/NODES/${s.id}/quotes/${i}/h`)}>${esc(q.h)}</h3>${quotesHTML([q], `P2/NODES/${s.id}/quotes`, i)}</section>`).join("")}
         ${bibHTML(n.bib)}`;
       panel.querySelectorAll("[data-pair]").forEach((b) => b.addEventListener("click", () => { state.pair = +b.dataset.pair; renderPanel(); }));
     } else {
       const e = EDGES.find((x) => x.id === s.id);
       let body = "";
-      if (e.gallery) { wide = true; body += `<section>${duelHTML(GALLERIES[e.gallery])}</section>`; }
+      if (e.gallery) { wide = true; body += `<section>${duelHTML(GALLERIES[e.gallery], "P2/GALLERIES/" + e.gallery)}</section>`; }
       if (e.kind === "temporal") {
-        body += `<section><h3>Rellevància per època</h3><ul class="eras">${ERAS.map((era) => {
+        body += `<section><h3${ed("P2/UI/perEra")}>${esc(UI.perEra)}</h3><ul class="eras">${ERAS.map((era) => {
           const lv = (e.eras[era.id] || { level: 0 }).level;
           return `<li><button type="button" data-era="${era.id}"><span class="sw lv${lv}"></span><span class="en">${esc(era.name)}</span>
-            <span class="ey">${esc(era.yr)}</span><span class="el">${LEVELS[lv]}</span></button></li>`;
+            <span class="ey">${esc(era.yr)}</span><span class="el">${esc(LEVELS[lv])}</span></button></li>`;
         }).join("")}</ul></section>`;
       } else {
-        body += `<section><h3>A la documentació</h3>${quotesHTML(e.quotes)}</section>`;
+        body += `<section><h3${ed("P2/UI/inDocs")}>${esc(UI.inDocs)}</h3>${quotesHTML(e.quotes, `P2/EDGES/[${e.id}]/quotes`)}</section>`;
       }
-      const kind = { solid: "Relació", strong: "Relació forta", dotted: "Relació difusa", temporal: "Relació temporal" }[e.kind];
+      const kind = UI[e.kind];
       panel.innerHTML = `
-        <div class="head"><div><p class="kicker">${kind} · ${endsOf(e).map((n) => esc(NODES[n].label)).join(" → ")}</p><h2>${esc(e.label)}</h2></div>
-        <button class="close" type="button">Tancar ×</button></div>
+        <div class="head"><div><p class="kicker">${esc(kind)} · ${endsOf(e).map((n) => esc(NODES[n].label)).join(" → ")}</p><h2${ed(`P2/EDGES/[${e.id}]/label`)}>${esc(e.label)}</h2></div>
+        <button class="close" type="button">${esc(UI.close)}</button></div>
         ${body}${bibHTML(e.bib)}`;
       panel.querySelectorAll("[data-era]").forEach((b) => b.addEventListener("click", () => openPop(e.id, b.dataset.era)));
     }
@@ -470,6 +492,7 @@
   markSelection();
   renderPanel();
   positionEdges();
+  if (h.get("pair")) { state.pair = +h.get("pair") || 0; renderPanel(); }
   if (state.sel && state.sel.type === "edge" && h.get("era")) openPop(state.sel.id, h.get("era"));
 
   animate(800); // els nodes arriben a la seva posició amb una transició CSS

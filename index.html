@@ -41,7 +41,10 @@
   li h2 { font-weight: 300; font-size: 1.5rem; line-height: 1.2; margin: 0.4rem 0 0.25rem; }
   li .go { font-size: 0.6875rem; letter-spacing: .14em; text-transform: uppercase; color: #B46A72; }
   li a:hover .go { color: #F7C8D3; }
-  li.off { border-style: dashed; border-color: #5B6673; color: #5B6673; }
+  li { position: relative; }
+  li .edit { position: absolute; right: 1.75rem; bottom: 1.6rem; font-size: 0.6875rem; letter-spacing: .14em; text-transform: uppercase; color: #5B6673; text-decoration: none; border-bottom: 1px solid transparent; }
+  li .edit:hover { color: #B46A72; border-bottom-color: #B46A72; }
+  li a:hover ~ .edit { color: #A9B7C6; }
 </style>
 </head>
 <body>
@@ -56,9 +59,9 @@
   <p class="kicker">Pregunta de recerca</p>
   <p class="question">Els gran conceptes amb què pensem l’art han significat sempre el mateix?</p>
   <ol>
-    <li><a href="p1/"><p class="kicker">Producte digital 1</p><h2>Línia del temps interactiva</h2><span class="go">Obrir ›</span></a></li>
-    <li><a href="p2/"><p class="kicker">Producte digital 2</p><h2>Genealogia digital</h2><span class="go">Obrir ›</span></a></li>
-    <li><a href="p3/"><p class="kicker">Producte digital 3</p><h2>Diccionari crític il·lustrat</h2><span class="go">Obrir ›</span></a></li>
+    <li><a href="p1/"><p class="kicker">Producte digital 1</p><h2>Línia del temps interactiva</h2><span class="go">Obrir ›</span></a><a class="edit" href="p1/editor.html">Editar</a></li>
+    <li><a href="p2/"><p class="kicker">Producte digital 2</p><h2>Genealogia digital</h2><span class="go">Obrir ›</span></a><a class="edit" href="p2/editor.html">Editar</a></li>
+    <li><a href="p3/"><p class="kicker">Producte digital 3</p><h2>Diccionari crític il·lustrat</h2><span class="go">Obrir ›</span></a><a class="edit" href="p3/editor.html">Editar</a></li>
   </ol>
 </main>
 </body>

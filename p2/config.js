@@ -329,5 +329,44 @@ window.P2 = (function () {
     ],
   };
 
-  return { BIB, ERAS, LEVELS, NODES, GROUPS, EDGES, GALLERIES };
+  /* Textos de la interfície (també editables amb editor.html) */
+  const UI = {
+    kicker: "Producte digital 2 · Genealogia digital",
+    title: "Genealogia visual de les idees artístiques",
+    meta1: "Teoria de l’Art",
+    meta2: "UAB · 2026–2027",
+    nodeTitle: "Obrir la fitxa · arrossegar per moure",
+    splitHint: "Clica per desdoblar",
+    galleryHint: "Galeria d’estils",
+    reset: "Restablir disposició",
+    merge: "Reunir",
+    start: "Antiguitat",
+    end: "Present",
+    solid: "Relació",
+    strong: "Relació forta",
+    dotted: "Relació difusa",
+    temporal: "Relació temporal",
+    close: "Tancar ×",
+    relevance: "Rellevància",
+    noQuote: "Sense cita a la documentació per a aquesta època.",
+    bibliography: "Bibliografia",
+    introKicker: "Com llegir el graf",
+    introTitle: "Sis conceptes i les seves relacions",
+    introLede: "Cliqueu un concepte, una relació o una època d’una relació temporal per obrir-ne la fitxa.",
+    legend: "Llegenda",
+    legendTemporal: "Relació temporal: depèn de l’època",
+    legendSplit: "Concepte desdoblat",
+    interaction: "Interacció",
+    howOpen: "Obre la fitxa d’un concepte o d’una relació",
+    howBead: "Cada bola obre la relació en aquella època",
+    howDrag: "Els conceptes es poden arrossegar",
+    levelsTitle: "Rellevància en cada època",
+    concept: "Concepte",
+    styleGallery: "Un mateix període, estils radicalment diferents",
+    secondary: "Conceptes secundaris",
+    perEra: "Rellevància per època",
+    inDocs: "A la documentació",
+  };
+
+  return { UI, BIB, ERAS, LEVELS, NODES, GROUPS, EDGES, GALLERIES };
 })();

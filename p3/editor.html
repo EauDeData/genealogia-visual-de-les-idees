@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editor · Diccionari crític il·lustrat</title>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../editor/editor.css">
+</head>
+<body>
+<script src="data.js"></script>
+<script src="config.js"></script>
+<script src="edits.js"></script>
+<script src="../editor/hook.js"></script>
+<script>
+/* Editor del Producte 3: definicions i cites per concepte i època, «Vegeu també», portada, índex,
+   imatges de cada pàgina i marcs de cada època. */
+(function () {
+  const P = window.P3;
+  const NAMES = {};
+  P.CONCEPTS.forEach((c) => (NAMES[c.id] = c.name));
+  P.ERAS.forEach((e) => (NAMES[e.id] = e.name));
+  const commons = (f, px) => "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(f.replace(/ /g, "_")) + "?width=" + px;
+
+  window.EDITOR_SCHEMA = {
+    product: "p3",
+    title: "Producte 3 · Diccionari crític il·lustrat",
+    page: "index.html",
+    startHash: "#c=art&e=present",
+    roots: [
+      { path: "P3/DEFS", label: "Definicions per concepte i època", open: true },
+      { path: "P3/CITES", label: "Cites sota el selector d’època" },
+      { path: "IMAGES", label: "Imatges de cada concepte i època" },
+      { path: "P3/CONCEPTS", label: "Conceptes i «Vegeu també»" },
+      { path: "P3/FRAMES", label: "Marcs de cada època" },
+      { path: "P3/ERAS", label: "Èpoques" },
+      { path: "P3/MEMBERS", label: "Integrants del grup (portada)" },
+      { path: "P3/UI", label: "Altres textos del llibre" },
+    ],
+    unskip: ["slice", "width"],
+    skip: ["rel", "LOREM"],
+    labels: Object.assign({}, NAMES, {
+      veg: "Vegeu també", autors: "Autors", y: "Any", slice: "Talls del marc (px del PNG)", width: "Gruix del marc a la pàgina",
+      kicker: "Subtítol de la capçalera", title: "Títol", meta1: "Capçalera dreta (1)", meta2: "Capçalera dreta (2)",
+      endpaper: "Guarda (interior de la coberta)", coverKicker: "Coberta: subtítol", coverTitle: "Coberta: títol", coverSub: "Coberta: lema",
+      members: "Coberta: títol dels integrants", runhead: "Capçalera de pàgina", index: "Índex", indexIntro: "Índex: introducció",
+      page: "Abreviatura de pàgina", questionKicker: "Pregunta de recerca (títol)", question: "Pregunta de recerca",
+      howKicker: "Com llegir (títol)", how1: "Com llegir (1)", how2: "Com llegir (2)", defNow: "Etiqueta: definició actual",
+      def: "Etiqueta: definició", source: "Etiqueta: font", hint: "Ajuda del selector d’època", illustration: "Capçalera: il·lustració",
+      noImage: "Època sense imatge", fallbackNote: "Nota d’obra de reserva", seeAlso: "Vegeu també (títol)",
+      rowConcepts: "Vegeu també: conceptes", rowSub: "Vegeu també: subconceptes", rowAuthors: "Vegeu també: autors",
+      tabStart: "Post-it: inici", tabIndex: "Post-it: índex",
+    }),
+    include: (p) => !/^IMAGES\/[^/]+\/[^/]+\/(src|id)$/.test(p),  // local image path: replaced through the image field
+    fieldLabel(p) {
+      if (/^P3\/MEMBERS\/\d+$/.test(p)) return "Integrant " + (+p.split("/").pop() + 1);
+      return null;
+    },
+    itemLabel(v, key) {
+      if (v && v.credit != null) return `${NAMES[key] || key}: ${v.t}`;
+      if (v && "slice" in v) return NAMES[key] || key;
+      if (v && "text" in v && "src" in v) return NAMES[key] || key;
+      return null;
+    },
+    imageOf(v) {
+      if (!v || typeof v !== "object") return null;
+      if ("credit" in v) return v.url || v.src || (v.f ? commons(v.f, 300) : null);
+      if ("slice" in v) return v.url || v.img || null;
+      return null;
+    },
+  };
+})();
+</script>
+<script src="../editor/editor.js"></script>
+</body>
+</html>

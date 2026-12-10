@@ -36,7 +36,8 @@
       if (!q) continue;
       const el = document.createElement("span");
       el.className = "orbit";
-      el.innerHTML = `<img src="../data/thumbs/${q}.jpg" alt="">`;
+      const w = (window.WORKS || {})[q];
+      el.innerHTML = `<img src="${w && w.url ? w.url : "../data/thumbs/" + q + ".jpg"}" alt="">`;
       canvas.appendChild(el);
       items.push({ el, node, phase: (i / PER_NODE) * Math.PI * 2 + n * 0.9 });
     }

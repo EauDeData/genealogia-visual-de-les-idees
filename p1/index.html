@@ -13,10 +13,10 @@
 
 <header class="masthead">
   <div>
-    <p class="kicker">Producte digital 1 · Línia del temps interactiva</p>
-    <h1>Genealogia visual de les idees artístiques</h1>
+    <p class="kicker" data-edit="P1/UI/kicker">Producte digital 1 · Línia del temps interactiva</p>
+    <h1 data-edit="P1/UI/title">Genealogia visual de les idees artístiques</h1>
   </div>
-  <p class="meta">Teoria de l’Art<br>UAB · 2026–2027</p>
+  <p class="meta"><span data-edit="P1/UI/meta1">Teoria de l’Art</span><br><span data-edit="P1/UI/meta2">UAB · 2026–2027</span></p>
 </header>
 
 <main>
@@ -33,13 +33,13 @@
   <section class="lower" id="lower" data-open="false">
     <article class="window" id="window" aria-live="polite">
       <div class="empty">
-        <p class="kicker">Instruccions</p>
-        <p>Seleccioneu una època de la línia del temps per consultar com s’ha concebut el concepte en aquell període.</p>
+        <p class="kicker" data-edit="P1/UI/instrKicker">Instruccions</p>
+        <p data-edit="P1/UI/instr">Seleccioneu una època de la línia del temps per consultar com s’ha concebut el concepte en aquell període.</p>
       </div>
     </article>
 
     <button class="drawer-tab" id="drawer-tab" aria-expanded="false" aria-controls="relations" hidden>
-      <span class="drawer-label">Explora la seva relació amb altres conceptes</span>
+      <span class="drawer-label" data-edit="P1/UI/drawer">Explora la seva relació amb altres conceptes</span>
       <span class="drawer-arrow" aria-hidden="true">›</span>
     </button>
 
@@ -50,6 +50,9 @@
 <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
 
 <script src="data.js"></script>
+<script src="config.js"></script>
+<script src="edits.js"></script>
+<script src="../editor/hook.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
