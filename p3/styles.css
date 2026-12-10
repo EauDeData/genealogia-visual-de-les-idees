@@ -1,0 +1,225 @@
+/* Producte digital 3 · Diccionari crític il·lustrat */
+:root {
+  --cream: #FFF7E6;
+  --paper: #FFFBF2;
+  --blush: #F7C8D3;
+  --rose: #B46A72;
+  --sage: #A8B58A;
+  --misty: #A9B7C6;
+  --ink: #2D3A47;
+  --muted: #5B6673;
+  --line: rgba(45, 58, 71, .18);
+  --turn: 900ms;
+}
+html { font-size: clamp(8px, min(calc(100vw / 1910 * 16), calc(100vh / 71)), 24px); background: var(--cream); overflow: hidden; }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; border-radius: 0; }
+body {
+  color: var(--ink);
+  font-family: "Jost", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 300;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+a { color: inherit; }
+.kicker { font-size: 0.6875rem; font-weight: 400; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+
+/* masthead (same as P1 / P2) */
+.masthead {
+  display: flex; justify-content: space-between; align-items: flex-end;
+  padding: 1.625rem 2.5rem 1.125rem; border-bottom: 1px solid var(--ink);
+}
+.masthead h1 { font-weight: 200; font-size: 1.875rem; letter-spacing: .01em; line-height: 1.2; margin-top: 0.25rem; }
+.masthead h1 a { text-decoration: none; }
+.meta { text-align: right; font-size: 0.75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); line-height: 1.5; }
+
+/* ---------- the book ---------- */
+.desk { flex: 1; display: flex; align-items: center; justify-content: center; padding: 2.5rem 9.5rem 3rem; }
+.book {
+  --pw: 40rem;           /* page width */
+  --ph: 54rem;           /* page height */
+  --bd: 0.9rem;          /* how far the hard cover shows around the pages */
+  position: relative;
+  width: calc(var(--pw) * 2);
+  height: var(--ph);
+  transition: transform var(--turn) cubic-bezier(.45, .05, .3, 1);
+}
+/* closed book: only the front cover, centred */
+.book.closed { transform: translateX(calc(var(--pw) * -0.5)); }
+.book.closed .board.left, .book.closed .block.left, .book.closed .page.left, .book.closed .spine { visibility: hidden; }
+
+/* hard cover boards */
+.board { position: absolute; z-index: 0; top: calc(var(--bd) * -1); height: calc(var(--ph) + var(--bd) * 2 + 0.6rem); width: calc(var(--pw) + var(--bd) + 1rem); background: var(--ink); }
+.board.left { left: calc(var(--bd) * -1 - 1rem); box-shadow: -1.2rem 2rem 3rem -1.6rem rgba(45, 58, 71, .55); }
+.board.right { left: var(--pw); box-shadow: 1.2rem 2rem 3rem -1.6rem rgba(45, 58, 71, .55); }
+.board.left::after { content: ""; position: absolute; right: 0; top: 0; bottom: 0; width: 0.5rem; background: #23303B; }
+
+/* page block: stacked sheet edges, thicker on the side that holds more pages (set in app.js) */
+.block { position: absolute; z-index: 1; top: 0; width: var(--pw); height: var(--ph); background: var(--paper); }
+.block.left { left: 0; }
+.block.right { left: var(--pw); }
+
+.page, .leaf {
+  position: absolute; top: 0; width: var(--pw); height: var(--ph);
+  background: var(--paper);
+  overflow: hidden;
+}
+.page { z-index: 2; }
+/* gutter shading and a soft fall-off toward the outer edge: pages curve into the spine */
+.page.left { left: 0; box-shadow: inset -3rem 0 2.6rem -2.6rem rgba(45, 58, 71, .30), inset 0.6rem 0 0.8rem -0.6rem rgba(45, 58, 71, .10); }
+.page.right { left: var(--pw); box-shadow: inset 3rem 0 2.6rem -2.6rem rgba(45, 58, 71, .30), inset -0.6rem 0 0.8rem -0.6rem rgba(45, 58, 71, .10); }
+.page.cover { box-shadow: inset 1.2rem 0 1rem -0.8rem rgba(0, 0, 0, .45); }
+.spine { position: absolute; left: calc(var(--pw) - 1px); top: 0; width: 2px; height: var(--ph); background: rgba(45, 58, 71, .25); z-index: 3; pointer-events: none; }
+
+/* flipping leaves: their own layer ABOVE the pages; plain z-index stacking (no preserve-3d on the
+   container, so the order in which leaves are turned decides which one is on top) */
+.leaves { position: absolute; inset: 0; z-index: 10; pointer-events: none; perspective: 400rem; }
+.leaf {
+  left: var(--pw); background: transparent; overflow: visible;
+  transform-origin: left center; transform-style: preserve-3d;
+  transition: transform var(--turn) cubic-bezier(.45, .05, .3, 1);
+}
+.leaf .face { position: absolute; inset: 0; background: var(--paper); overflow: hidden; backface-visibility: hidden; -webkit-backface-visibility: hidden; border: 1px solid var(--line); }
+.leaf .face.back { transform: rotateY(180deg); }
+.leaf .face.front { box-shadow: inset 3rem 0 2.6rem -2.6rem rgba(45, 58, 71, .30); }
+.leaf .face.back { box-shadow: inset -3rem 0 2.6rem -2.6rem rgba(45, 58, 71, .30); }
+.leaf .face.cover { box-shadow: inset 1.2rem 0 1rem -0.8rem rgba(0, 0, 0, .45); }
+.leaf .face::before { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 5; transition: background var(--turn); }
+.leaf.flying .face.front::before { background: linear-gradient(90deg, rgba(45,58,71,.0), rgba(45,58,71,.10)); }
+.leaf.flying .face.back::before { background: linear-gradient(270deg, rgba(45,58,71,.0), rgba(45,58,71,.10)); }
+.leaf .face.blank { background: var(--paper) repeating-linear-gradient(180deg, transparent 0 2.4rem, rgba(45,58,71,.04) 2.4rem calc(2.4rem + 1px)); }
+
+/* page furniture */
+.pg { position: absolute; inset: 0; padding: 3.25rem 3.5rem 3rem; display: flex; flex-direction: column; }
+.folio { position: absolute; bottom: 1.4rem; font-size: 0.6875rem; letter-spacing: .14em; color: var(--muted); }
+.left .folio, .face.back .folio { left: 3.5rem; }
+.right .folio, .face.front .folio { right: 3.5rem; }
+.runhead { font-size: 0.6875rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--line); padding-bottom: 0.6rem; margin-bottom: 2.25rem; display: flex; justify-content: space-between; }
+
+/* cover */
+.cover { background: var(--ink); color: var(--cream); }
+.cover .pg { padding: 4.5rem 4rem 3.5rem; }
+.cover .kicker { color: var(--misty); }
+.cover h2 { font-weight: 200; font-size: 3.4rem; line-height: 1.08; margin: 1rem 0 0.75rem; letter-spacing: .01em; }
+.cover .sub { font-weight: 200; font-size: 1.35rem; color: var(--blush); }
+.cover hr { border: 0; border-top: 1px solid rgba(255, 247, 230, .35); margin: 2.5rem 0 2rem; }
+.cover ol { list-style: none; columns: 2; column-gap: 2rem; }
+.cover ol li { font-size: 1.25rem; font-weight: 200; letter-spacing: .14em; text-transform: uppercase; line-height: 2.2; }
+.cover ol button { letter-spacing: inherit; text-transform: inherit; font-weight: inherit; border-bottom: 1px solid transparent; }
+.cover ol button:hover { border-bottom-color: var(--blush); }
+.cover .members { margin-top: auto; font-size: 0.875rem; color: var(--misty); line-height: 1.8; }
+.endpaper { background: var(--misty); }
+.endpaper .pg { justify-content: flex-end; }
+.endpaper p { font-size: 0.75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); opacity: .7; }
+
+/* index */
+.toc h2, .entry h2 { font-weight: 200; font-size: 3.2rem; line-height: 1.05; letter-spacing: .02em; }
+.toc .intro { margin: 1rem 0 2.25rem; color: var(--muted); max-width: 30rem; }
+.toc ol { list-style: none; border-top: 1px solid var(--ink); }
+.toc li { border-bottom: 1px solid var(--line); }
+.toc li button { width: 100%; display: grid; grid-template-columns: 2.5rem 1fr auto; align-items: baseline; padding: 1rem 0.25rem; text-align: left; }
+.toc li button:hover { background: rgba(247, 200, 211, .35); }
+.toc .n { font-size: 0.75rem; color: var(--muted); letter-spacing: .1em; }
+.toc .t { font-size: 1.5rem; font-weight: 200; letter-spacing: .12em; text-transform: uppercase; }
+.toc .p { font-size: 0.875rem; color: var(--muted); }
+.toc .p::before { content: "pàg. "; font-size: 0.6875rem; letter-spacing: .1em; }
+.toc .def { font-size: 0.8125rem; color: var(--muted); grid-column: 2 / 4; line-height: 1.5; margin-top: 0.25rem; }
+
+/* concept entry: left page */
+.entry h2 { text-transform: uppercase; letter-spacing: .14em; font-size: 3rem; margin-bottom: 1.75rem; }
+.defbox { border: 1px solid var(--ink); padding: 1.35rem 1.5rem 1.25rem; }
+.defbox .lbl { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.75rem; }
+.defbox .era-name { font-size: 0.75rem; letter-spacing: .12em; color: var(--rose); text-transform: uppercase; }
+.defbox .txt { font-size: 1.125rem; line-height: 1.6; min-height: 9.2rem; }
+.defbox .src { margin-top: 0.75rem; font-size: 0.6875rem; letter-spacing: .08em; color: var(--muted); }
+.eras { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.4rem; margin: 1rem 0 0; }
+.eras button {
+  border: 1px solid var(--line); padding: 0.45rem 0.4rem 0.4rem; text-align: left;
+  font-size: 0.75rem; line-height: 1.25; transition: background .2s, border-color .2s, color .2s;
+}
+.eras button small { display: block; font-size: 0.625rem; letter-spacing: .04em; color: var(--muted); }
+.eras button:hover { border-color: var(--ink); }
+.eras button.on { background: var(--ink); border-color: var(--ink); color: var(--cream); }
+.eras button.on small { color: var(--misty); }
+.hint { font-size: 0.6875rem; color: var(--muted); margin-top: 0.5rem; letter-spacing: .04em; }
+.cite { margin-top: 2rem; padding-left: 1.25rem; border-left: 2px solid var(--blush); }
+.cite q { font-style: italic; font-size: 1rem; line-height: 1.65; quotes: "«" "»"; }
+.cite .who { display: block; margin-top: 0.6rem; font-size: 0.75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+
+/* concept entry: right page */
+.plate { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.frame {
+  display: inline-block; border-style: solid; line-height: 0; max-width: 100%;
+  transition: border-width .35s;
+  box-shadow: 0 0.6rem 1.6rem -1rem rgba(45, 58, 71, .55);
+}
+.frame img { display: block; max-width: 30rem; max-height: 24rem; width: auto; height: auto; background: var(--line); }
+.frame.feed img { width: 21rem; height: 21rem; max-height: none; object-fit: cover; }
+.frame.swap img { opacity: 0; }
+.frame img { transition: opacity .3s; }
+.caption { margin-top: 1rem; text-align: center; max-width: 30rem; }
+.caption .ti { font-style: italic; font-size: 0.9375rem; }
+.caption .by { font-size: 0.8125rem; color: var(--muted); }
+.caption .cr { font-size: 0.625rem; letter-spacing: .06em; color: var(--muted); margin-top: 0.2rem; }
+.caption .cr a { text-decoration: none; border-bottom: 1px dotted var(--muted); }
+.caption .fb { font-size: 0.625rem; letter-spacing: .1em; text-transform: uppercase; color: var(--rose); margin-top: 0.2rem; }
+.see { border-top: 1px solid var(--ink); padding-top: 0.9rem; margin-top: 1.5rem; }
+.see h3 { font-size: 0.6875rem; font-weight: 400; letter-spacing: .16em; text-transform: uppercase; margin-bottom: 0.6rem; }
+.see .row { display: flex; flex-wrap: wrap; gap: 0.35rem 0.4rem; margin-bottom: 0.45rem; align-items: baseline; }
+.see .row > span:first-child { font-size: 0.625rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); width: 6.5rem; flex: none; }
+.see .tag { font-size: 0.8125rem; border: 1px solid var(--line); padding: 0.05rem 0.5rem; }
+.see button.tag { border-color: var(--rose); color: var(--rose); }
+.see button.tag::after { content: " ›"; }
+.see button.tag:hover { background: var(--rose); color: var(--cream); }
+
+/* post-its: each one is stuck to its own page. Pages still ahead -> it peeks out from between the
+   pages on the right; pages already turned -> on the left; the open page -> on top of the page. */
+.tab {
+  position: absolute; z-index: 1; width: 9rem; height: 2.6rem;
+  padding: 0 0.7rem; display: flex; align-items: center;
+  font-size: 0.75rem; letter-spacing: .12em; text-transform: uppercase;
+  background: var(--c, var(--blush));
+  box-shadow: 0.1rem 0.12rem 0.25rem -0.1rem rgba(45, 58, 71, .4);
+  transition: none;  /* post-its only move with their page; no sliding */
+}
+.tab.R { left: calc(var(--pw) * 2 - 2.2rem); justify-content: flex-end; }
+.tab.L { left: -6.8rem; justify-content: flex-start; }
+.tab.cur { left: calc(var(--pw) * 2 - 3.4rem); width: 10.2rem; z-index: 4; justify-content: flex-end; opacity: .94; font-weight: 400; }
+.tab:hover { filter: brightness(1.04); transition: left .2s ease; }
+.tab.R:hover { left: calc(var(--pw) * 2 - 1.6rem); }
+.tab.L:hover { left: -7.4rem; }
+.tab.hold { visibility: hidden; transition: none; }  /* while its page is turning, a copy rides on the leaf */
+
+/* post-it copies stuck to a turning leaf: visible from both sides, they rotate with the page */
+.ltab { position: absolute; height: 2.6rem; left: var(--pw); width: 6.8rem; transform-style: preserve-3d; transform: translateZ(-0.5px); }
+.ltab.cur { left: calc(var(--pw) - 3.4rem); width: 10.2rem; transform: translateZ(0.5px); }
+.ltab span {
+  position: absolute; inset: 0; display: flex; align-items: center; padding: 0 0.7rem;
+  background: var(--c); font-size: 0.75rem; letter-spacing: .12em; text-transform: uppercase;
+  backface-visibility: hidden; -webkit-backface-visibility: hidden; justify-content: flex-end;
+  box-shadow: 0.1rem 0.12rem 0.25rem -0.1rem rgba(45, 58, 71, .4);
+}
+.ltab span.b { transform: rotateY(180deg); justify-content: flex-start; }
+
+/* page-turn arrows */
+.turn { position: absolute; bottom: 0.9rem; width: 2.2rem; height: 2.2rem; font-size: 1.6rem; line-height: 1; color: var(--muted); z-index: 41; }
+.turn:hover { color: var(--ink); }
+.turn.prev { left: 0.9rem; }
+.turn.next { right: 0.9rem; }
+.turn[disabled] { opacity: 0; pointer-events: none; }
+
+.lorem { color: var(--muted); }
+
+@media (prefers-reduced-motion: reduce) { :root { --turn: 1ms; } }
+.leaf .face.cover { background: var(--ink); color: var(--cream); }
+.leaf .face.endpaper { background: var(--misty); }
+/* the front cover is the hard board itself: same size as the board, also while it turns */
+.page.right.cover, .leaf .face.cover { top: calc(var(--bd) * -1); height: calc(var(--ph) + var(--bd) * 2 + 0.6rem); width: calc(var(--pw) + var(--bd) + 1rem); bottom: auto; right: auto; }
+.page.right.cover .pg, .leaf .face.cover .pg { padding: calc(4.5rem + var(--bd)) calc(4rem + var(--bd)) calc(3.5rem + var(--bd)) 4rem; }
+.leaf .face.endpaper { box-shadow: inset 1.2rem 0 1rem -0.8rem rgba(45, 58, 71, .25); }
+.book.closed .page.right.cover { box-shadow: inset 1.2rem 0 1rem -0.8rem rgba(0, 0, 0, .45), 0.25rem 0.3rem 0 #23303B; }

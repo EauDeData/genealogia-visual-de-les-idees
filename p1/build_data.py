@@ -27,6 +27,8 @@ PICTORIAL = (
     "sostre pintat", "grup de pintures", "sèrie de pintures", "vitrall",
 )
 MIN_YEAR = -800  # earlier works fall outside the first era (Antiguitat Clàssica)
+# known date errors in data/artworks.csv
+DATE_FIXES = {"Q212616": 1819}  # The Raft of the Medusa (Géricault), not year 1000
 
 
 def is_pictorial(types):
@@ -43,7 +45,7 @@ def main():
                 continue
             if not is_pictorial(r["types"]):
                 continue
-            year = float(r["sort_year"])
+            year = float(DATE_FIXES.get(r["qid"], r["sort_year"]))
             if year < MIN_YEAR:
                 continue
             qid = r["qid"]

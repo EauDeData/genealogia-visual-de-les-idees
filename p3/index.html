@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diccionari crític il·lustrat · Genealogia visual de les idees artístiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,200;0,300;0,400;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="masthead">
+  <div>
+    <p class="kicker">Producte digital 3 · Diccionari crític il·lustrat</p>
+    <h1><a href="../">Genealogia visual de les idees artístiques</a></h1>
+  </div>
+  <p class="meta">Teoria de l’Art<br>UAB · 2026–2027</p>
+</header>
+
+<main class="desk">
+  <div class="book" id="book">
+    <div class="board left"></div>
+    <div class="board right"></div>
+    <div class="block left" id="blockL"></div>
+    <div class="block right" id="blockR"></div>
+    <section class="page left" id="pageL"></section>
+    <section class="page right" id="pageR"></section>
+    <div class="leaves" id="leaves"></div>
+    <div class="spine"></div>
+    <nav id="tabs" aria-label="Índex del diccionari"></nav>
+    <button class="turn prev" id="prev" aria-label="Pàgina anterior">‹</button>
+    <button class="turn next" id="next" aria-label="Pàgina següent">›</button>
+  </div>
+</main>
+
+<script src="data.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
