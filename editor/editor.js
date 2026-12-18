@@ -158,7 +158,7 @@
     const num = typeof v === "number";
     const long = !num && String(v).length > 60;
     f.innerHTML = `<span class="lab"><span>${esc(lab)}</span><button type="button" class="reset">desfer</button></span>` +
-      (num ? `<input type="number" min="0" max="3" step="1">` : long ? `<textarea rows="3"></textarea>` : `<input type="text">`) +
+      (num ? `<input type="number" min="0" max="3" step="1">` : long ? `<textarea rows="${Math.min(16, Math.max(3, Math.ceil(String(v).length / 70) + String(v).split("\n").length - 1))}"></textarea>` : `<input type="text">`) +
       `<span class="orig"></span>`;
     const inp = f.querySelector("input, textarea");
     inp.value = v;

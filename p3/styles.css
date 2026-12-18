@@ -147,7 +147,10 @@ a { color: inherit; }
 .eras button.on { background: var(--ink); border-color: var(--ink); color: var(--cream); }
 .eras button.on small { color: var(--misty); }
 .hint { font-size: 0.6875rem; color: var(--muted); margin-top: 0.5rem; letter-spacing: .04em; }
-.cite { margin-top: 2rem; padding-left: 1.25rem; border-left: 2px solid var(--blush); }
+.defbox .txt.long { font-size: 0.97rem; line-height: 1.55; }
+.cite { margin-top: 2rem; padding-left: 1.25rem; border-left: 2px solid var(--blush); min-height: 0; overflow-y: auto; scrollbar-width: thin; margin-bottom: 1.25rem; }
+.cite.long { margin-top: 1.4rem; }
+.cite.long q { font-size: 0.84rem; line-height: 1.55; }
 .cite q { font-style: italic; font-size: 1rem; line-height: 1.65; quotes: "«" "»"; }
 .cite .who { display: block; margin-top: 0.6rem; font-size: 0.75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 

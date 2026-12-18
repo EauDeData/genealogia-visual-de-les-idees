@@ -37,6 +37,21 @@ OVERRIDES = {
         "credit": "Foto: Loz Pycock · CC BY-SA 2.0 · Wikimedia Commons",
         "page": "https://commons.wikimedia.org/wiki/File:%27Sunflower_Seeds%27_by_Ai_Weiwei,_Tate_Modern_Turbine_Hall.jpg",
     },
+    # document «Textos de la web» (desembre 2026)
+    ("novetat", "contemporani"): {
+        "id": "Q691491", "t": "Paris Las Vegas", "a": "", "y": "1999",
+        "src": "img/paris-las-vegas.jpg",
+        "w": "https://en.wikipedia.org/wiki/Paris_Las_Vegas",
+        "credit": "Foto: Jürgen Matern · CC BY-SA 3.0 · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:The_hotel_Paris_Las_Vegas_as_seen_from_the_hotel_The_Bellagio.jpg",
+    },
+    ("novetat", "present"): {
+        "id": "", "t": "Controller of the Universe", "a": "Damián Ortega", "y": "2007",
+        "src": "img/damian-ortega-controller-of-the-universe.jpg",
+        "w": "https://togetherwetap.art/project/controller-of-the-universe/",
+        "credit": "Foto: @kulturescope · Together We TAP",
+        "page": "https://togetherwetap.art/project/controller-of-the-universe/",
+    },
 }
 
 

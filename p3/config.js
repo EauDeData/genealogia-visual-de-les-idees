@@ -91,6 +91,43 @@ window.P3 = (function () {
     });
     delete c.actual;
   });
+
+  /* Textos de la documentació (document «Textos de la web», desembre 2026).
+     Una cita buida ("") no es mostra: és pendent. */
+  DEFS.art.antiguitat.text = "El terme grec technē i el llatí ars feien referència a un saber pràctic que requeria coneixements, habilitats i procediments específics, incloent tant les activitats que avui considerem artístiques (pintura, escultura, arquitectura…), com altres oficis i disciplines. Una de les idees fonamentals per entendre la creació artística era el concepte de mímesis, que consistía en la imitació o representació de la realitat.";
+  DEFS.art.antiguitat.src = "Antiguitat clàssica- Viquipèdia";
+  DEFS.art.medieval.text = "La concepció artística estava estrictament condicionada pel cristianisme i per una visió teocèntrica del món, en què la creació humana s’entenia com una activitat subordinada a l’ordre diví. Les produccions artístiques tenien principalment una funció didàctica i litúrgica, transmeten així els ensenyaments cristians. El concepte art estava dividit en dos grans blocs: les arts liberals, relacionades amb el coneixement intel·lectual i les arts mecàniques, vinculades a les activitats manuals i productives.";
+  DEFS.art.medieval.src = "L’art medieval- Enciclopedia.cat";
+  DEFS.art.renaixement.text = "Es produeix una transformació fonamental en la concepció de l’art i en la consideració social de l’artista. Recuperant els models de l’Antiguitat clàssica i sota la influència del pensament humanista, l’art comença a adquirir una dimensió intel·lectual que el diferencia progressivament dels oficis manuals. La pintura, l’escultura i l’arquitectura, principalment, passen a ser valorada com a disciplines que requereixen coneixements de matemàtiques, geometria, perspectiva i anatomia. L’artista deixa de ser considerat únicament com artesà i comença a ser reconegut com un productor amb coneixements teòrics i una capacitat creadora.";
+  DEFS.art.renaixement.src = "L’art del Renaixement- Eciclopedia.cat";
+  DEFS.art.barroc.text = "Es consolida com una activitat especialitzada, vinculada principalment a l’expressivitat i la capacitat de provocar emocions en l’espectador. En aquest període, les produccions artístiques es caracteritzen per la teatralitat, els contrastos de llum i ombra i les composicions dinàmiques. També es converteix en un instrument de persuasió religiosa i política, especialment en el context de la Contrareforma i les monarquies absolutistes. Paral·lelament les acadèmies artístiques afavoreixen el creixement professionals dels creadors i l’establiment de normes de formació i valoració.";
+  DEFS.art.barroc.src = "Revolució científica- Viquipèdia. El Barroc- Enciclopedia.cat";
+  DEFS.art.illustracio.text = "Durant la Il·lustració es produeix una transformació decisiva en el concepte d’art amb l’aparició i consolidació de la categoria de belles arts. Aquesta classificació reuneix disciplines com la pintura, l’escultura, l’arquitectura la música i la poesia, diferenciant-les definitivament de les activitats amb una finalitat utilitària. L’art comença a ser valorat llavors, per les seves qualitats estètiques i per la capacitat de proporcionar una experiència de plaer i reflexió. Paral·lelament, el Neoclassicisme recupera els ideals de l’Antiguitat grecoromana, especialment l’ordre, la proporció i l’harmonia. Les acadèmies, els salons i les institucions culturals contribueixen a establir criteris artístics.";
+  DEFS.art.illustracio.src = "Il·lustració- Viquipèdia · Neoclassicisme- Viquipèdia";
+  DEFS.art.romanticisme.text = "La concepció de l’art experimenta una transformació relacionada als canvis socials, polítics i culturals del segle XIX. El Romanticisme entén l’art com una forma d’expressió relacionada amb la imaginació de l’artista i les emocions. L’artista adquireix una posició destacada com a creador original i lliure. Paral·lelament, el Realisme introdueix una concepció de l’art vinculada a l’observació i la representació de la realitat social de l’època. L’art es converteix així en un mitjà d’expressió individual i, alhora, com una eina d’observació i crítica social.";
+  DEFS.art.romanticisme.src = "Romanticisme i Realisme- Slidershare";
+  DEFS.novetat.contemporani.text = "La còpia, i per tant l’absència de novetat, és impossible. El propi acte de crear introdueix subjectivitat i un context diferent al “original”. La concepció de tota obra implica la participació i lectura subjectiva del creador i de l’espectador, per tant la creació és sinónim de novetat per la seva condició de producció humana.";
+  DEFS.novetat.contemporani.src = "Duro, Paul. «Why Imitation, and Why Global?» Art History 37, núm. 4 (2014): 606-27. https://doi.org/10.1111/1467-8365.12106.";
+  DEFS.novetat.present.text = "Entesa com a una constant recontextualització. No exigeix crear des del buit, sinó agafar estructures o models existents (imitació) i posar-los en un nou marc visual o conceptual (originalitat).";
+  CITES.art.antiguitat.text = "";
+  CITES.art.antiguitat.src = "";
+  CITES.art.medieval.text = "";
+  CITES.art.medieval.src = "";
+  CITES.art.renaixement.text = "";
+  CITES.art.renaixement.src = "";
+  CITES.art.barroc.text = "";
+  CITES.art.barroc.src = "";
+  CITES.art.illustracio.text = "";
+  CITES.art.illustracio.src = "";
+  CITES.art.romanticisme.text = "";
+  CITES.art.romanticisme.src = "";
+  CITES.bellesa.contemporani.text = "The most important factor for the purpose of everyday aesthetics, however, is not so much an inventory of objects and activities but rather the typical attitude we take toward them. We tend to experience these objects and activities mostly with practical considerations that eclipse their aesthetic potentials (Bullough 1912–13; Stolnitz 1969; Ziff 1997).";
+  CITES.bellesa.contemporani.src = "Saito, Yuriko. \"Aesthetics of the Everyday.\" Stanford Encyclopedia of Philosophy (2021).";
+  CITES.novetat.contemporani.text = "Let’s suppose that one wanted to copy The Ladies in Waiting purely and simply. There would come a moment, if it were me who had undertaken this task, when I would say to myself, ‘What would happen if I moved that figure there a little to the right or the left? Then it would no longer be the Ladies in Waiting as they appear in Velasquez’s painting... they would be my Ladies in Waiting’";
+  CITES.novetat.contemporani.src = "Pablo Picasso in conversation with Jaime Sabartès, in Bernard Ceysson, ‘La copie destructive’, La Revue de l’art, 21, 1973, 19–24 (20).";
+  CITES.novetat.present.text = "From our perspective, scientists are very much like artists. They actively select experiments in search for simple but new laws compressing the resulting observation history. In particular, the creativity of painters, dancers, musicians, pure mathematicians, physicists, can be viewed as a mere by-product of our curiosity framework based on the compression progress drive. All of them try to create new but non-random, non-arbitrary data with surprising, previously unknown regularities. For example, many physicists invent experiments to create data governed by previously unknown laws allowing to further compress the data. On the other hand, many artists combine well-known objects in a subjectively novel way such that the observer’s subjective description of the result is shorter than the sum of the lengths of the descriptions of the parts, due to some previously unnoticed regularity shared by the parts";
+  CITES.novetat.present.src = "Schmidhuber, Jürgen. «Driven by Compression Progress: A Simple Principle Explains Essential Aspects of Subjective Beauty, Novelty, Surprise, Interestingness, Attention, Curiosity, Creativity, Art, Science, Music, Jokes».";
+
   Object.keys(FRAMES).forEach((e) => { FRAMES[e].img = "frames/" + e + ".png"; });
 
   /* Textos de la interfície (també editables amb editor.html) */
@@ -127,7 +164,7 @@ window.P3 = (function () {
     tabStart: "Inici",
     tabIndex: "Índex",
   };
-  const MEMBERS = ["Lorem Ipsum", "Dolor Sit", "Amet Consectetur", "Adipiscing Elit", "Sed Posuere", "Integer Erat"];
+  const MEMBERS = ["Lorem Ipsum", "Dolor Sit", "Amet Consectetur", "Adipiscing Elit", "Adrià Molina Rodríguez", "Integer Erat"];
 
   return { UI, ERAS, FRAMES, CONCEPTS, DEFS, CITES, LOREM, SOURCE, MEMBERS };
 })();

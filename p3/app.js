@@ -83,12 +83,12 @@
       <h2${ed(`P3/CONCEPTS/[${c.id}]/name`)}>${esc(c.name)}</h2>
       <div class="defbox">
         <div class="lbl">${era === "present" ? T("defNow", "span", "kicker") : T("def", "span", "kicker")}<span class="era-name">${esc(e.name)} · ${esc(e.yr)}</span></div>
-        <p class="txt${lorem(d.text)}"${ed(`P3/DEFS/${base}/text`)}>${esc(d.text)}</p>
+        <p class="txt${lorem(d.text)}${d.text.length > 380 ? " long" : ""}"${ed(`P3/DEFS/${base}/text`)}>${esc(d.text)}</p>
         <p class="src">${esc(UI.source)}: <span${ed(`P3/DEFS/${base}/src`)}>${esc(d.src)}</span></p>
       </div>
       <div class="eras" role="tablist" aria-label="Època">${ERAS.map((x) => `<button role="tab" aria-selected="${x.id === era}" class="${x.id === era ? "on" : ""}" data-era="${x.id}" data-c="${c.id}">${esc(x.short)}<small>${esc(x.yr)}</small></button>`).join("")}</div>
       ${T("hint", "p", "hint")}
-      <blockquote class="cite"><q class="${lorem(q.text)}"${ed(`P3/CITES/${base}/text`)}>${esc(q.text)}</q><span class="who"${ed(`P3/CITES/${base}/src`)}>${esc(q.src)}</span></blockquote>
+      ${q.text ? `<blockquote class="cite${q.text.length > 300 ? " long" : ""}"><q class="${lorem(q.text)}"${ed(`P3/CITES/${base}/text`)}>${esc(q.text)}</q><span class="who"${ed(`P3/CITES/${base}/src`)}>${esc(q.src)}</span></blockquote>` : ""}
       ${folio(pageNo(s, "L"))}
     </div>`;
   }

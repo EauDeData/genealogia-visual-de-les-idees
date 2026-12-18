@@ -224,6 +224,18 @@
     if (location.hash !== h) history.replaceState(null, "", location.pathname + location.search + h);
   }
 
+  /* Un apartat pot tenir diversos paràgrafs (separats per salts de línia). Els paràgrafs
+     «Títol: text» que segueixen una introducció acabada en «:» (o un altre d'aquests) són una llista. */
+  function parasHTML(t) {
+    const ps = String(t || "").split(/\n+/).map((x) => x.trim()).filter(Boolean);
+    let list = false;
+    return ps.map((p, k) => {
+      const m = /^([^:]{3,150}):\s+(\S[\s\S]*)$/.exec(p);
+      list = !!m && (k === 0 || list || /:$/.test(ps[k - 1]));
+      return list ? `<p class="item"><span class="lead">${esc(m[1])}:</span> ${esc(m[2])}</p>` : `<p>${esc(p)}</p>`;
+    }).join("");
+  }
+
   function renderWindow() {
     syncHash();
     const era = state.era;
@@ -235,7 +247,7 @@
     }
     const cid = state.concept;
     const paras = (TEXTS[cid] && TEXTS[cid][era.id]) || [];
-    const text = SECTIONS.map((h, i) => `<h3${ed("P1/SECTIONS/" + i)}>${esc(h)}</h3><p${ed(`P1/TEXTS/${cid}/${era.id}/${i}`)}>${esc(paras[i] || "")}</p>`).join("");
+    const text = SECTIONS.map((h, i) => `<h3${ed("P1/SECTIONS/" + i)}>${esc(h)}</h3><div class="sec"${ed(`P1/TEXTS/${cid}/${era.id}/${i}`)}>${parasHTML(paras[i])}</div>`).join("");
     win.innerHTML = `
       <header class="win-head">
         <div><p class="kicker">${esc(conceptName(cid))} · ${esc(era.yr)}</p><h2${ed("P1/ERAS/[" + era.id + "]/name")}>${esc(era.name)}</h2></div>

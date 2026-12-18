@@ -649,26 +649,24 @@ window.IMAGES = {
 "fallback": false
 },
 "contemporani": {
-"id": "Q2697937",
-"t": "Llaunes de sopa Campell",
-"a": "Andy Warhol",
-"y": "1962",
-"f": "Campbell's Soup Cans by Andy Warhol.jpg",
-"w": "https://ca.wikipedia.org/wiki/Llaunes_de_sopa_Campbell%27s",
-"credit": "Imatge: Brandon Fick · Public domain · Wikimedia Commons",
-"page": "https://commons.wikimedia.org/wiki/File:Campbell's_Soup_Cans_by_Andy_Warhol.jpg",
-"fallback": false
+"id": "Q691491",
+"t": "Paris Las Vegas",
+"a": "",
+"y": "1999",
+"src": "img/paris-las-vegas.jpg",
+"w": "https://en.wikipedia.org/wiki/Paris_Las_Vegas",
+"credit": "Foto: Jürgen Matern · CC BY-SA 3.0 · Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:The_hotel_Paris_Las_Vegas_as_seen_from_the_hotel_The_Bellagio.jpg"
 },
 "present": {
-"id": "Q10683893",
-"t": "Sunflower Seeds",
-"a": "Ai Weiwei",
-"y": "2010",
-"f": "'Sunflower Seeds' by Ai Weiwei, Tate Modern Turbine Hall.jpg",
-"w": "https://en.wikipedia.org/wiki/Sunflower_Seeds_(artwork)",
-"credit": "Imatge: Loz Pycock from London, UK · CC BY-SA 2.0 · Wikimedia Commons",
-"page": "https://commons.wikimedia.org/wiki/File:'Sunflower_Seeds'_by_Ai_Weiwei,_Tate_Modern_Turbine_Hall.jpg",
-"fallback": false
+"id": "",
+"t": "Controller of the Universe",
+"a": "Damián Ortega",
+"y": "2007",
+"src": "img/damian-ortega-controller-of-the-universe.jpg",
+"w": "https://togetherwetap.art/project/controller-of-the-universe/",
+"credit": "Foto: @kulturescope · Together We TAP",
+"page": "https://togetherwetap.art/project/controller-of-the-universe/"
 }
 }
 };
