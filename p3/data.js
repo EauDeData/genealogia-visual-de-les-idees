@@ -13,15 +13,14 @@ window.IMAGES = {
 "fallback": false
 },
 "medieval": {
-"id": "Q80935",
-"t": "Evangelis de Lindisfarne",
-"a": "Eadfrith of Lindisfarne",
-"y": "c. 700",
-"f": "LindisfarneFol27rIncipitMatt.jpg",
-"w": "https://ca.wikipedia.org/wiki/Evangelis_de_Lindisfarne",
-"credit": "Imatge: Eadfrith of Lindisfarne (presumed) · Public domain · Wikimedia Commons",
-"page": "https://commons.wikimedia.org/wiki/File:LindisfarneFol27rIncipitMatt.jpg",
-"fallback": false
+"id": "",
+"t": "Il·luminacions d’Hildegarta von Bingen",
+"a": "",
+"y": "",
+"src": "img/hildegarta-von-bingen.jpg",
+"w": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg",
+"credit": "Imatge: miniatura del Còdex de Rupertsberg (Liber Scivias) · Public domain · Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg"
 },
 "renaixement": {
 "id": "Q12418",

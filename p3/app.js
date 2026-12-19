@@ -131,7 +131,17 @@
   }
 
   /* ---------- drawing ---------- */
-  function paint(el, p) { el.className = "page " + (el.id === "pageL" ? "left" : "right") + (p.cls ? " " + p.cls : ""); el.innerHTML = p.html; }
+  function paint(el, p) { el.className = "page " + (el.id === "pageL" ? "left" : "right") + (p.cls ? " " + p.cls : ""); el.innerHTML = p.html; fit(el); }
+  /* A long quote must end on its page: tighten the entry step by step (styles.css, data-fit) until it does. */
+  function fit(root) {
+    root.querySelectorAll(".pg.entry").forEach((pg) => {
+      delete pg.dataset.fit;
+      const q = pg.querySelector(".cite");
+      for (let i = 1; q && i <= 5 && q.scrollHeight > q.clientHeight + 1; i++) pg.dataset.fit = i;
+    });
+  }
+  // measured again once Jost has loaded: the fallback font is wider
+  if (document.fonts) document.fonts.ready.then(() => fit($("#book")));
   function render() {
     paint($("#pageL"), leftPage(state.spread));
     paint($("#pageR"), rightPage(state.spread));
@@ -227,6 +237,7 @@
       el.style.transform = fwd ? "rotateY(0deg)" : "rotateY(-180deg)";
       el.style.zIndex = 20 + (k - n);
       L.appendChild(el);
+      fit(el);
       leaves.push(el);
     }
     // the page underneath the moving leaves already shows the target

@@ -5,6 +5,9 @@ belonging to the six concepts of the project, merges duplicated rows
 (one row per source citation) into a single record per artwork and
 writes a plain JS file so the page also works when opened from file://.
 
+Works chosen by hand in ../data/extra_artworks.json (any kind of art) are then
+added; the ones already in the corpus only gain the concepts listed there.
+
 Usage:  python3 p1/build_data.py
 """
 import csv
@@ -17,6 +20,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 SRC = os.path.join(ROOT, "data", "artworks.csv")
 THUMBS = os.path.join(ROOT, "data", "thumbs")
+EXTRA = os.path.join(ROOT, "data", "extra_artworks.json")
 OUT = os.path.join(HERE, "data.js")
 
 CONCEPTS = ["art", "bellesa", "estil", "geni", "gust", "novetat"]
@@ -29,6 +33,8 @@ PICTORIAL = (
 MIN_YEAR = -800  # earlier works fall outside the first era (Antiguitat Clàssica)
 # known date errors in data/artworks.csv
 DATE_FIXES = {"Q212616": 1819}  # The Raft of the Medusa (Géricault), not year 1000
+
+EXTRA_DATES = {"Q1167907"}  # Luncheon of the Boating Party: 1880-1881 (the corpus says 1885)
 
 
 def is_pictorial(types):
@@ -65,6 +71,19 @@ def main():
             if r["concept"] not in w["c"]:
                 w["c"].append(r["concept"])
             cites[(qid, r["concept"])].add(r["source"])
+
+    # chosen by hand: n stays 0 for their concepts, so they never displace the most cited work of a period
+    for x in json.load(open(EXTRA, encoding="utf-8")):
+        w = works.get(x["id"])
+        if w is None:
+            w = works[x["id"]] = {**x, "c": []}
+            w["y"] = max(x["y"], MIN_YEAR)  # older works sit at the start of the first period; "d" keeps the real date
+        elif x["id"] in EXTRA_DATES:
+            w["y"], w["d"] = x["y"], x["d"]
+        w["a"] = w["a"] or x["a"]
+        if x.get("url"):  # no file on Commons: the image is kept in p1/img
+            w["url"] = x["url"]
+        w["c"] += [c for c in x["c"] if c not in w["c"]]
 
     out = []
     for w in sorted(works.values(), key=lambda w: w["y"]):

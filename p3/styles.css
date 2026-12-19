@@ -151,8 +151,20 @@ a { color: inherit; }
 .cite { margin-top: 2rem; padding-left: 1.25rem; border-left: 2px solid var(--blush); min-height: 0; overflow-y: auto; scrollbar-width: thin; margin-bottom: 1.25rem; }
 .cite.long { margin-top: 1.4rem; }
 .cite.long q { font-size: 0.84rem; line-height: 1.55; }
-.cite q { font-style: italic; font-size: 1rem; line-height: 1.65; quotes: "«" "»"; }
+.cite q { display: block; font-style: italic; font-size: 1rem; line-height: 1.65; quotes: "«" "»"; }
 .cite .who { display: block; margin-top: 0.6rem; font-size: 0.75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+/* tighter settings for long quotes, see fit() in app.js */
+.entry[data-fit] .defbox .txt { min-height: 0; }
+.entry[data-fit] .cite { margin-top: 1.1rem; }
+.entry[data-fit="2"] .cite q, .entry[data-fit="3"] .cite q { font-size: 0.8rem; line-height: 1.5; }
+.entry[data-fit="3"] h2, .entry[data-fit="4"] h2, .entry[data-fit="5"] h2 { font-size: 2.4rem; margin-bottom: 1rem; }
+.entry[data-fit="3"] .defbox, .entry[data-fit="4"] .defbox, .entry[data-fit="5"] .defbox { padding: 0.95rem 1.25rem 0.85rem; }
+.entry[data-fit="4"] .defbox .txt, .entry[data-fit="5"] .defbox .txt { font-size: 0.92rem; line-height: 1.5; }
+.entry[data-fit="4"] .cite q { font-size: 0.76rem; line-height: 1.42; }
+.entry[data-fit="5"] .cite { margin-top: 0.75rem; margin-bottom: 0.5rem; }
+.entry[data-fit="5"] h2 { margin-bottom: 0.7rem; }
+.entry[data-fit="5"] .cite q { font-size: 0.74rem; line-height: 1.38; }
+.entry[data-fit="4"] .cite .who, .entry[data-fit="5"] .cite .who { font-size: 0.6875rem; letter-spacing: .06em; margin-top: 0.4rem; }
 
 /* concept entry: right page */
 .plate { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }

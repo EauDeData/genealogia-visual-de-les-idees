@@ -38,6 +38,13 @@ OVERRIDES = {
         "page": "https://commons.wikimedia.org/wiki/File:%27Sunflower_Seeds%27_by_Ai_Weiwei,_Tate_Modern_Turbine_Hall.jpg",
     },
     # document «Textos de la web» (desembre 2026)
+    ("art", "medieval"): {
+        "id": "", "t": "Il·luminacions d’Hildegarta von Bingen", "a": "", "y": "",
+        "src": "img/hildegarta-von-bingen.jpg",
+        "w": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg",
+        "credit": "Imatge: miniatura del Còdex de Rupertsberg (Liber Scivias) · Public domain · Wikimedia Commons",
+        "page": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg",
+    },
     ("novetat", "contemporani"): {
         "id": "Q691491", "t": "Paris Las Vegas", "a": "", "y": "1999",
         "src": "img/paris-las-vegas.jpg",
