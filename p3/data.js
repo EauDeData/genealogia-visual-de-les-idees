@@ -99,14 +99,14 @@ window.IMAGES = {
 "fallback": false
 },
 "present": {
-"id": "Q10683893",
-"t": "Pipes de gira-sol (Sunflower Seeds)",
-"a": "Ai Weiwei",
+"id": "Q51103299",
+"t": "L’artista és present (The Artist Is Present)",
+"a": "Marina Abramović",
 "y": "2010",
-"src": "img/ai-weiwei-sunflower-seeds.jpg",
-"w": "https://en.wikipedia.org/wiki/Sunflower_Seeds_(artwork)",
-"credit": "Foto: Loz Pycock · CC BY-SA 2.0 · Wikimedia Commons",
-"page": "https://commons.wikimedia.org/wiki/File:%27Sunflower_Seeds%27_by_Ai_Weiwei,_Tate_Modern_Turbine_Hall.jpg"
+"src": "img/abramovic-the-artist-is-present.jpg",
+"w": "https://en.wikipedia.org/wiki/The_Artist_Is_Present",
+"credit": "Imatge: El Mundo",
+"page": "https://phantom-elmundo.unidadeditorial.es/de38fc6537085b862a0ded732ab1b948/crop/0x0/1000x666/assets/multimedia/imagenes/2021/05/13/16209211995980.jpg"
 }
 },
 "bellesa": {
@@ -210,15 +210,14 @@ window.IMAGES = {
 "fallback": true
 },
 "present": {
-"id": "Q10683893",
-"t": "Pipes de gira-sol (Sunflower Seeds)",
-"a": "Ai Weiwei",
-"y": "2010",
-"f": "'Sunflower Seeds' by Ai Weiwei, Tate Modern Turbine Hall.jpg",
-"w": "https://en.wikipedia.org/wiki/Sunflower_Seeds_(artwork)",
-"credit": "Imatge: Loz Pycock · CC BY-SA 2.0 · Wikimedia Commons",
-"page": "https://commons.wikimedia.org/wiki/File:'Sunflower_Seeds'_by_Ai_Weiwei,_Tate_Modern_Turbine_Hall.jpg",
-"fallback": true
+"id": "",
+"t": "Sala de miralls infinits: les ànimes a milions d’anys llum",
+"a": "Yayoi Kusama",
+"y": "2013",
+"src": "img/kusama-infinity-mirrored-room.jpg",
+"w": "https://www.thebroad.org/art/yayoi-kusama/infinity-mirrored-room-souls-millions-light-years-away",
+"credit": "Imatge: © Yayoi Kusama · The Broad",
+"page": "https://www.thebroad.org/art/yayoi-kusama/infinity-mirrored-room-souls-millions-light-years-away"
 }
 },
 "estil": {
@@ -322,15 +321,14 @@ window.IMAGES = {
 "fallback": false
 },
 "present": {
-"id": "Q10683893",
-"t": "Pipes de gira-sol (Sunflower Seeds)",
-"a": "Ai Weiwei",
-"y": "2010",
-"f": "'Sunflower Seeds' by Ai Weiwei, Tate Modern Turbine Hall.jpg",
-"w": "https://en.wikipedia.org/wiki/Sunflower_Seeds_(artwork)",
-"credit": "Imatge: Loz Pycock · CC BY-SA 2.0 · Wikimedia Commons",
-"page": "https://commons.wikimedia.org/wiki/File:'Sunflower_Seeds'_by_Ai_Weiwei,_Tate_Modern_Turbine_Hall.jpg",
-"fallback": true
+"id": "Q25339777",
+"t": "Els visitants (The Visitors)",
+"a": "Ragnar Kjartansson",
+"y": "2012",
+"src": "img/kjartansson-the-visitors.jpg",
+"w": "https://en.wikipedia.org/wiki/The_Visitors_(installation)",
+"credit": "Imatge: Art in Words",
+"page": "https://artinwords.de/wp-content/uploads/ragnar-kjartansson/visitors6.jpg"
 }
 },
 "geni": {
@@ -434,15 +432,14 @@ window.IMAGES = {
 "fallback": false
 },
 "present": {
-"id": "Q10683893",
-"t": "Pipes de gira-sol (Sunflower Seeds)",
-"a": "Ai Weiwei",
-"y": "2010",
-"f": "'Sunflower Seeds' by Ai Weiwei, Tate Modern Turbine Hall.jpg",
-"w": "https://en.wikipedia.org/wiki/Sunflower_Seeds_(artwork)",
-"credit": "Imatge: Loz Pycock · CC BY-SA 2.0 · Wikimedia Commons",
-"page": "https://commons.wikimedia.org/wiki/File:'Sunflower_Seeds'_by_Ai_Weiwei,_Tate_Modern_Turbine_Hall.jpg",
-"fallback": true
+"id": "",
+"t": "Sense supervisió (Unsupervised)",
+"a": "Refik Anadol",
+"y": "2022",
+"src": "img/anadol-unsupervised.jpg",
+"w": "https://en.wikipedia.org/wiki/Refik_Anadol",
+"credit": "Imatge: ARTnews",
+"page": "https://www.artnews.com/wp-content/uploads/2023/09/IN2509_003_CCCR-Press-Site-2000x1600-1.jpeg"
 }
 },
 "gust": {
@@ -546,15 +543,14 @@ window.IMAGES = {
 "fallback": false
 },
 "present": {
-"id": "Q10683893",
-"t": "Pipes de gira-sol (Sunflower Seeds)",
-"a": "Ai Weiwei",
-"y": "2010",
-"f": "'Sunflower Seeds' by Ai Weiwei, Tate Modern Turbine Hall.jpg",
-"w": "https://en.wikipedia.org/wiki/Sunflower_Seeds_(artwork)",
-"credit": "Imatge: Loz Pycock · CC BY-SA 2.0 · Wikimedia Commons",
-"page": "https://commons.wikimedia.org/wiki/File:'Sunflower_Seeds'_by_Ai_Weiwei,_Tate_Modern_Turbine_Hall.jpg",
-"fallback": true
+"id": "Q77715187",
+"t": "Comediant (Comedian)",
+"a": "Maurizio Cattelan",
+"y": "2019",
+"src": "img/cattelan-comedian.jpg",
+"w": "https://en.wikipedia.org/wiki/Comedian_(artwork)",
+"credit": "Imatge: Wikipedia · ús legítim",
+"page": "https://en.wikipedia.org/wiki/File:COMEDIAN_banana_artwork.jpg"
 }
 },
 "novetat": {

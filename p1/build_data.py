@@ -6,7 +6,7 @@ belonging to the six concepts of the project, merges duplicated rows
 writes a plain JS file so the page also works when opened from file://.
 
 Works chosen by hand in ../data/extra_artworks.json (any kind of art) are then
-added; the ones already in the corpus gain the concepts listed there and take the date given there.
+added; the ones already in the corpus gain the concepts listed there and take the title and date given there.
 
 Usage:  python3 p1/build_data.py
 """
@@ -80,7 +80,7 @@ def main():
             print("sense concepte:", x["t"])
             continue
         w = works.setdefault(x["id"], {**x, "c": []})
-        w["y"], w["d"] = max(x["y"], MIN_YEAR), x["d"]  # older works sit at the start of the first period; "d" keeps the real date
+        w["y"], w["d"], w["t"] = max(x["y"], MIN_YEAR), x["d"], x["t"]  # older works sit at the start of the first period; "d" keeps the real date
         w["a"] = w["a"] or x["a"]
         if x.get("url"):  # no file on Commons: the image is kept in p1/img
             w["url"] = x["url"]

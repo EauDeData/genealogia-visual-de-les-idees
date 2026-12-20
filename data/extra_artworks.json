@@ -1,1016 +1,121 @@
 [
- {
-  "id": "Q582172",
-  "t": "Bust de Nefertiti",
-  "a": "Desconegut",
-  "y": -1345,
-  "d": "1345 aC",
-  "c": [
-   "art",
-   "estil"
-  ],
-  "f": "Nofretete Neues Museum.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Bust_de_Nefertiti"
- },
- {
-  "id": "Q47672",
-  "t": "Exèrcit de guerrers de terracota",
-  "a": "Desconegut",
-  "y": -210,
-  "d": "210 aC (Dinastia Qin)",
-  "c": [
-   "art",
-   "estil",
-   "gust"
-  ],
-  "f": "51714-Terracota-Army.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Exèrcit_de_guerrers_de_terracota"
- },
- {
-  "id": "Q184427",
-  "t": "Pintures murals d’Ajanta",
-  "a": "Desconegut",
-  "y": -150,
-  "d": "II aC – VI dC",
-  "c": [
-   "art",
-   "estil",
-   "gust"
-  ],
-  "f": "Bodhisattva Padmapani, cave 1, Ajanta, India.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Coves_d'Ajanta"
- },
- {
-  "id": "Q205259",
-  "t": "Els Guerrers de Riace",
-  "a": "Desconegut",
-  "y": -460,
-  "d": "460 – 450 aC",
-  "c": [
-   "art",
-   "gust",
-   "bellesa"
-  ],
-  "f": "Reggio Calabria - Museo archeologico nazionale - Bronzi di Riace - 11.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Guerrers_de_Riace"
- },
- {
-  "id": "Q775405",
-  "t": "Kuros de Creso",
-  "a": "Desconegut",
-  "y": -530,
-  "d": "530 aC",
-  "c": [
-   "art",
-   "gust",
-   "estil"
-  ],
-  "f": "Kouros dalla tomba di kroisos, da anavyssos in attica, 530 ac ca. 01, n. 3851.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Koúros_d'Anàvissos"
- },
- {
-  "id": "Q133732",
-  "t": "Discòbol",
-  "a": "Miró",
-  "y": -450,
-  "d": "450 aC",
-  "c": [
-   "art",
-   "gust",
-   "bellesa",
-   "estil"
-  ],
-  "f": "Discobolus in National Roman Museum Palazzo Massimo alle Terme.JPG",
-  "w": "https://ca.wikipedia.org/wiki/Discòbol"
- },
- {
-  "id": "Q10288",
-  "t": "Partenó",
-  "a": "Ictinos i Cal·lícrates",
-  "y": -447,
-  "d": "447 – 432 aC",
-  "c": [
-   "art",
-   "gust"
-  ],
-  "f": "The Parthenon in Athens.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Partenó"
- },
- {
-  "id": "Q43286",
-  "t": "Coves de Mogao",
-  "a": "Desconegut",
-  "y": 350,
-  "d": "Segles IV – XIV",
-  "c": [
-   "art"
-  ],
-  "f": "Dunhuang Mogao Ku 2013.12.31 12-30-18.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Coves_de_Mogao"
- },
- {
-  "id": "Q187483",
-  "t": "Tapís de Bayeux",
-  "a": "Desconegut",
-  "y": 1070,
-  "d": "1070 – 1080",
-  "c": [
-   "art",
-   "estil"
-  ],
-  "f": "Bayeux Tapestry scene1 EDWARD REX.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Tapís_de_Bayeux"
- },
- {
-  "id": "Q42798",
-  "t": "Borobudur",
-  "a": "Desconegut",
-  "y": 780,
-  "d": "780 – 850",
-  "c": [
-   "art",
-   "novetat"
-  ],
-  "f": "Borobudur-Nothwest-view.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Borobudur"
- },
- {
-  "id": "Q204221",
-  "t": "Llibre de Kells",
-  "a": "Desconegut, però es sospita que van ser uns monjos irlandesos",
-  "y": 800,
-  "d": "800",
-  "c": [
-   "art",
-   "estil",
-   "gust"
-  ],
-  "f": "KellsFol292rIncipJohn.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Llibre_de_Kells"
- },
- {
-  "id": "Q672056",
-  "t": "Gran Buda de Kamakura",
-  "a": "Desconegut",
-  "y": 1252,
-  "d": "1252",
-  "c": [
-   "art",
-   "novetat"
-  ],
-  "f": "230128 Kamakura Daibutsu Japan01s3.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Kōtoku-in"
- },
- {
-  "id": "Q963954",
-  "t": "Pintures de la capella Scrovegni",
-  "a": "Giotto",
-  "y": 1303,
-  "d": "1303 – 1305",
-  "c": [
-   "art",
-   "geni"
-  ],
-  "f": "Giotto - Scrovegni - -31- - Kiss of Judas.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Capella_dels_Scrovegni"
- },
- {
-  "id": "Q5797140",
-  "t": "Miniatures del Shahnameh",
-  "a": "Desconegut",
-  "y": 1300,
-  "d": "Segles XIII – XIV",
-  "c": [
-   "art",
-   "estil"
-  ],
-  "f": "Demotte Shahname 003.jpg",
-  "w": "https://en.wikipedia.org/wiki/Great_Mongol_Shahnameh"
- },
- {
-  "id": "Q9141",
-  "t": "Taj Mahal",
-  "a": "Ustad Ahmad Lahori",
-  "y": 1632,
-  "d": "1632 – 1653",
-  "c": [
-   "art",
-   "estil",
-   "bellesa"
-  ],
-  "f": "Taj Mahal, Agra, India edit3.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Taj_Mahal"
- },
- {
-  "id": "Q1333433",
-  "t": "Èxtasi de Santa Teresa",
-  "a": "Bernini",
-  "y": 1647,
-  "d": "1647 – 1652",
-  "c": [
-   "art",
-   "geni"
-  ],
-  "f": "Ecstasy of Saint Teresa September 2015-2a.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Èxtasi_de_Santa_Teresa"
- },
- {
-  "id": "Q208758",
-  "t": "Las Meninas",
-  "a": "Velázquez",
-  "y": 1656,
-  "d": "1656",
-  "c": [
-   "art",
-   "geni",
-   "estil",
-   "novetat",
-   "bellesa",
-   "gust"
-  ],
-  "f": "Las Meninas, by Diego Velázquez, from Prado in Google Earth.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Las_Meninas"
- },
- {
-  "id": "Q219831",
-  "t": "La Ronda de Nit",
-  "a": "Rembrandt",
-  "y": 1642,
-  "d": "1642",
-  "c": [
-   "art",
-   "estil",
-   "geni",
-   "gust"
-  ],
-  "f": "La ronda de noche, por Rembrandt van Rijn.jpg",
-  "w": "https://ca.wikipedia.org/wiki/La_ronda_de_nit"
- },
- {
-  "id": "Q18683416",
-  "t": "Jahangir prefereix un xeic sufí als reis",
-  "a": "Bichitr",
-  "y": 1620,
-  "d": "1620",
-  "c": [
-   "art",
-   "estil"
-  ],
-  "f": "Bichitr - Jahangir Preferring a Sufi Shaikh to Kings, from the St. Petersburg album - Google Art Project.jpg",
-  "w": "https://en.wikipedia.org/wiki/Jahangir_Preferring_a_Sufi_Shaikh_to_Kings"
- },
- {
-  "id": "fujin-raijin",
-  "t": "Déu del vent i Déu del tro (Fujin Raijin-zu)",
-  "a": "Tawaraya Sotatsu",
-  "y": 1625,
-  "d": "1625",
-  "c": [
-   "art",
-   "estil",
-   "gust"
-  ],
-  "f": "Wind-God-Fujin-and-Thunder-God-Raijin-by-Tawaraya-Sotatsu.png",
-  "w": "https://en.wikipedia.org/wiki/Tawaraya_Sōtatsu"
- },
- {
-  "id": "Q28154824",
-  "t": "Flors de prunera vermelles i blanques",
-  "a": "Ogata Korin",
-  "y": 1710,
-  "d": "1710 – 1716",
-  "c": [
-   "art",
-   "estil"
-  ],
-  "f": "Ogata Kōrin - Red and White Plum Blossoms.jpg",
-  "w": "https://en.wikipedia.org/wiki/Red_and_White_Plum_Blossoms"
- },
- {
-  "id": "Q476458",
-  "t": "El jurament dels Horacis",
-  "a": "Jacques-Louis David",
-  "y": 1784,
-  "d": "1784",
-  "c": [
-   "art",
-   "estil",
-   "geni",
-   "novetat",
-   "bellesa",
-   "gust"
-  ],
-  "f": "Le Serment des Horaces - Jacques-Louis David - Musée du Louvre Peintures INV 3692 ; MR 1432.jpg",
-  "w": "https://ca.wikipedia.org/wiki/El_jurament_dels_Horacis"
- },
- {
-  "id": "Q2629559",
-  "t": "El gronxador",
-  "a": "Jean-Honoré Fragonard",
-  "y": 1767,
-  "d": "1767",
-  "c": [
-   "art",
-   "estil",
-   "novetat"
-  ],
-  "f": "Fragonard, The Swing.jpg",
-  "w": "https://ca.wikipedia.org/wiki/El_gronxador_(Fragonard)"
- },
- {
-  "id": "Q1752990",
-  "t": "La mort de Sòcrates",
-  "a": "Jacques-Louis David",
-  "y": 1787,
-  "d": "1787",
-  "c": [
-   "art",
-   "estil",
-   "gust"
-  ],
-  "f": "The Death of Socrates MET DP-13139-001.jpg",
-  "w": "https://ca.wikipedia.org/wiki/La_mort_de_Sòcrates"
- },
- {
-  "id": "Q18210019",
-  "t": "Tres belleses del nostre temps",
-  "a": "Kitagawa Utamaro",
-  "y": 1793,
-  "d": "1793",
-  "c": [
-   "art",
-   "estil",
-   "bellesa",
-   "gust"
-  ],
-  "f": "Kitagawa Utamaro - Toji san bijin (Three Beauties of the Present Day)From Bijin-ga (Pictures of Beautiful Women), published by Tsutaya Juzaburo - Google Art Project.jpg",
-  "w": "https://en.wikipedia.org/wiki/Three_Beauties_of_the_Present_Day"
- },
- {
-  "id": "Q540488",
-  "t": "Un enterrament a Ornans",
-  "a": "Gustave Courbet",
-  "y": 1849,
-  "d": "1849 – 1850",
-  "c": [
-   "art",
-   "novetat",
-   "gust"
-  ],
-  "f": "Gustave Courbet - A Burial at Ornans - Google Art Project.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Enterrament_a_Ornans"
- },
- {
-  "id": "Q212616",
-  "t": "El rai de la Medusa",
-  "a": "Théodore Géricault",
-  "y": 1818,
-  "d": "1818 – 1819",
-  "c": [
-   "art",
-   "novetat",
-   "gust"
-  ],
-  "f": "JEAN LOUIS THÉODORE GÉRICAULT - La Balsa de la Medusa (Museo del Louvre, 1818-19).jpg",
-  "w": "https://ca.wikipedia.org/wiki/El_rai_de_la_Medusa"
- },
- {
-  "id": "Q29530",
-  "t": "La llibertat guiant el poble",
-  "a": "Eugène Delacroix",
-  "y": 1830,
-  "d": "1830",
-  "c": [
-   "art",
-   "geni",
-   "estil"
-  ],
-  "f": "La Liberté guidant le peuple - Eugène Delacroix - Musée du Louvre Peintures RF 129 - après restauration 2024.jpg",
-  "w": "https://ca.wikipedia.org/wiki/La_llibertat_guiant_el_poble"
- },
- {
-  "id": "Q5826309",
-  "t": "El pont Ōhashi a Atake sota una pluja sobtada",
-  "a": "Utagawa Hiroshige",
-  "y": 1857,
-  "d": "1857",
-  "c": [
-   "art",
-   "estil"
-  ],
-  "f": "Hiroshige, Sudden shower over Shin-Ōhashi bridge and Atake, 1857.jpg",
-  "w": "https://en.wikipedia.org/wiki/Sudden_Shower_over_Shin-Ōhashi_Bridge_and_Atake"
- },
- {
-  "id": "Q328523",
-  "t": "Impressió, sol ixent",
-  "a": "Claude Monet",
-  "y": 1872,
-  "d": "1872",
-  "c": [
-   "art",
-   "novetat",
-   "gust"
-  ],
-  "f": "Monet - Impression, Sunrise.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Impressió,_sol_naixent"
- },
- {
-  "id": "Q243248",
-  "t": "Les cinquanta-tres estacions de Tōkaidō",
-  "a": "Utagawa Hiroshige",
-  "y": 1833,
-  "d": "1833 – 1834",
-  "c": [
-   "art",
-   "estil"
-  ],
-  "f": "Tokaido53 Hara.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Les_cinquanta-tres_estacions_de_Tōkaidō"
- },
- {
-  "id": "Q1167907",
-  "t": "El dinar dels remers",
-  "a": "Pierre-Auguste Renoir",
-  "y": 1880,
-  "d": "1880 – 1881",
-  "c": [
-   "art",
-   "gust"
-  ],
-  "f": "Pierre-Auguste Renoir - Luncheon of the Boating Party - Google Art Project.jpg",
-  "w": "https://ca.wikipedia.org/wiki/El_dinar_dels_remers"
- },
- {
-  "id": "Q45585",
-  "t": "La nit estelada",
-  "a": "Vincent van Gogh",
-  "y": 1889,
-  "d": "1889",
-  "c": [
-   "art",
-   "geni"
-  ],
-  "f": "Van Gogh - Starry Night - Google Art Project.jpg",
-  "w": "https://ca.wikipedia.org/wiki/La_nit_estelada"
- },
- {
-  "id": "Q7487097",
-  "t": "Shakuntala",
-  "a": "Raja Ravi Varma",
-  "y": 1870,
-  "d": "1870",
-  "c": [
-   "art",
-   "bellesa"
-  ],
-  "f": "Raja Ravi Varma - Mahabharata - Shakuntala.jpg",
-  "w": "https://en.wikipedia.org/wiki/Shakuntala_(Raja_Ravi_Varma)"
- },
- {
-  "id": "Q140467993",
-  "t": "Radha a la llum de la lluna",
-  "a": "Raja Ravi Varma",
-  "y": 1890,
-  "d": "1890",
-  "c": [
-   "art",
-   "bellesa"
-  ],
-  "f": "Radha in the Moonlight.jpg",
-  "w": "https://en.wikipedia.org/wiki/Radha_in_the_Moonlight"
- },
- {
-  "id": "Q910199",
-  "t": "Les senyoretes del carrer Avinyó",
-  "a": "Pablo Picasso",
-  "y": 1907,
-  "d": "1907",
-  "c": [
-   "art",
-   "estil",
-   "gust",
-   "novetat"
-  ],
-  "f": "",
-  "w": "https://ca.wikipedia.org/wiki/Les_senyoretes_del_carrer_d'Avinyó",
-  "url": "img/les-demoiselles-d-avignon.jpg"
- },
- {
-  "id": "Q1170315",
-  "t": "Quadrat negre",
-  "a": "Kazimir Malèvitx",
-  "y": 1915,
-  "d": "1915",
-  "c": [
-   "art",
-   "novetat",
-   "gust"
-  ],
-  "f": "Чёрный супрематический квадрат. 1915. ГТГ.png",
-  "w": "https://ca.wikipedia.org/wiki/Quadrat_negre_sobre_fons_blanc"
- },
- {
-  "id": "Q1206847",
-  "t": "Font",
-  "a": "Marcel Duchamp",
-  "y": 1917,
-  "d": "1917",
-  "c": [
-   "art",
-   "novetat",
-   "geni",
-   "gust"
-  ],
-  "f": "Duchamp Fountaine.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Font_(Duchamp)"
- },
- {
-  "id": "Q3232010",
-  "t": "Les dues Frides",
-  "a": "Frida Kahlo",
-  "y": 1939,
-  "d": "1939",
-  "c": [
-   "art",
-   "geni"
-  ],
-  "f": "",
-  "w": "https://en.wikipedia.org/wiki/The_Two_Fridas",
-  "url": "img/frida-kahlo-les-dues-frides.jpg"
- },
- {
-  "id": "Q4663455",
-  "t": "Abaporu",
-  "a": "Tarsila do Amaral",
-  "y": 1928,
-  "d": "1928",
-  "c": [
-   "art",
-   "novetat",
-   "estil"
-  ],
-  "f": "",
-  "w": "https://ca.wikipedia.org/wiki/Abaporu",
-  "url": "img/tarsila-do-amaral-abaporu.jpg"
- },
- {
-  "id": "la-jungla-lam",
-  "t": "La jungla",
-  "a": "Wifredo Lam",
-  "y": 1943,
-  "d": "1943",
-  "c": [
-   "art",
-   "estil",
-   "novetat"
-  ],
-  "f": "",
-  "w": "https://en.wikipedia.org/wiki/Wifredo_Lam",
-  "url": "img/wifredo-lam-la-jungla.jpg"
- },
- {
-  "id": "Q21056477",
-  "t": "La columna trencada",
-  "a": "Frida Kahlo",
-  "y": 1944,
-  "d": "1944",
-  "c": [
-   "art",
-   "estil",
-   "novetat"
-  ],
-  "f": "",
-  "w": "https://ca.wikipedia.org/wiki/La_columna_trencada",
-  "url": "img/frida-kahlo-la-columna-trencada.jpg"
- },
- {
-  "id": "Q1512163",
-  "t": "Una i tres cadires (One and Three Chairs)",
-  "a": "Joseph Kosuth",
-  "y": 1965,
-  "d": "1965",
-  "c": [
-   "art",
-   "novetat"
-  ],
-  "f": "One and Three Chair.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Una_i_tres_cadires"
- },
- {
-  "id": "Q917210",
-  "t": "Caixes Brillo (Brillo Boxes)",
-  "a": "Andy Warhol",
-  "y": 1964,
-  "d": "1964",
-  "c": [
-   "art",
-   "gust",
-   "novetat"
-  ],
-  "f": "Andy-Warhol-Stockholm-1968.jpg",
-  "w": "https://en.wikipedia.org/wiki/Brillo_Boxes"
- },
- {
-  "id": "Q10683893",
-  "t": "Pipes de gira-sol (Sunflower Seeds)",
-  "a": "Ai Weiwei",
-  "y": 2010,
-  "d": "2010",
-  "c": [
-   "art",
-   "novetat",
-   "gust",
-   "geni",
-   "estil"
-  ],
-  "f": "'Sunflower Seeds' by Ai Weiwei, Tate Modern Turbine Hall.jpg",
-  "w": "https://en.wikipedia.org/wiki/Sunflower_Seeds_(artwork)"
- },
- {
-  "id": "Q25339777",
-  "t": "Els visitants (The Visitors)",
-  "a": "Ragnar Kjartansson",
-  "y": 2012,
-  "d": "2012",
-  "c": [
-   "art",
-   "estil",
-   "novetat",
-   "gust"
-  ],
-  "f": "Visitors SFMOMA.jpg",
-  "w": "https://en.wikipedia.org/wiki/The_Visitors_(installation)"
- },
- {
-  "id": "unsupervised-anadol",
-  "t": "Sense supervisió (Unsupervised)",
-  "a": "Refik Anadol",
-  "y": 2022,
-  "d": "2022",
-  "c": [
-   "art",
-   "geni",
-   "estil",
-   "bellesa",
-   "novetat",
-   "gust"
-  ],
-  "f": "Unsupervised by Refik Anadol.jpg",
-  "w": "https://en.wikipedia.org/wiki/Refik_Anadol"
- },
- {
-  "id": "balkan-baroque",
-  "t": "Barroc balcànic (Balkan Baroque)",
-  "a": "Marina Abramović",
-  "y": 1997,
-  "d": "1997",
-  "c": [
-   "art",
-   "novetat",
-   "geni"
-  ],
-  "f": "",
-  "w": "https://en.wikipedia.org/wiki/Marina_Abramović",
-  "url": "img/marina-abramovic-balkan-baroque.jpg"
- },
- {
-  "id": "Q51103299",
-  "t": "L’artista és present (The Artist Is Present)",
-  "a": "Marina Abramović",
-  "y": 2010,
-  "d": "2010",
-  "c": [
-   "art",
-   "novetat"
-  ],
-  "f": "Marina Abramović, The Artist Is Present, 2010 (4422516852).jpg",
-  "w": "https://en.wikipedia.org/wiki/The_Artist_Is_Present"
- },
- {
-  "id": "infinity-kusama",
-  "t": "Sala de miralls infinits: les ànimes a milions d’anys llum",
-  "a": "Yayoi Kusama",
-  "y": 2013,
-  "d": "2013",
-  "c": [
-   "art",
-   "novetat"
-  ],
-  "f": "",
-  "w": "https://en.wikipedia.org/wiki/Yayoi_Kusama",
-  "url": "img/yayoi-kusama-infinity-mirrored-room.jpg"
- },
- {
-  "id": "Q2070605",
-  "t": "Atena Pàrtenos",
-  "a": "Fídies",
-  "y": -447,
-  "d": "447 – 438 aC",
-  "c": [
-   "geni"
-  ],
-  "f": "NashvilleParthenon9.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Atena_Pàrtenos"
- },
- {
-  "id": "Q618535",
-  "t": "Afrodita de Cnidos",
-  "a": "Praxíteles",
-  "y": -350,
-  "d": "350 – 340 aC",
-  "c": [
-   "geni",
-   "bellesa",
-   "estil",
-   "gust"
-  ],
-  "f": "Cnidus Aphrodite Altemps Inv8619.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Afrodita_de_Cnidos"
- },
- {
-  "id": "porta-san-zeno",
-  "t": "Porta de la basílica de San Zeno",
-  "a": "Desconegut",
-  "y": 1150,
-  "d": "Segle XII",
-  "c": [
-   "geni",
-   "estil"
-  ],
-  "f": "Verona, basilica di San Zeno - Portale bronzeo 01.jpg",
-  "w": "https://en.wikipedia.org/wiki/Basilica_of_San_Zeno,_Verona"
- },
- {
-  "id": "Q979440",
-  "t": "L’Anunciació amb sant Ansà i santa Margarida",
-  "a": "Simone Martini",
-  "y": 1333,
-  "d": "1333",
-  "c": [
-   "geni",
-   "estil",
-   "gust",
-   "bellesa"
-  ],
-  "f": "Simone Martini — Annunciation with St. Margaret and St. Ansanus.jpg",
-  "w": "https://en.wikipedia.org/wiki/Annunciation_with_Saint_Margaret_and_Saint_Ansanus"
- },
- {
-  "id": "Q179900",
-  "t": "David",
-  "a": "Miquel Àngel",
-  "y": 1501,
-  "d": "1501 – 1504",
-  "c": [
-   "geni",
-   "bellesa"
-  ],
-  "f": "'David' by Michelangelo Fir JBU004.jpg",
-  "w": "https://ca.wikipedia.org/wiki/David_(Miquel_Àngel)"
- },
- {
-  "id": "Q151047",
-  "t": "El naixement de Venus",
-  "a": "Sandro Botticelli",
-  "y": 1485,
-  "d": "1485",
-  "c": [
-   "geni",
-   "estil",
-   "bellesa",
-   "gust",
-   "art"
-  ],
-  "f": "Sandro Botticelli - La nascita di Venere - Google Art Project - edited.jpg",
-  "w": "https://ca.wikipedia.org/wiki/El_naixement_de_Venus"
- },
- {
-  "id": "Q186953",
-  "t": "L’escola d’Atenes",
-  "a": "Rafael",
-  "y": 1509,
-  "d": "1509 – 1511",
-  "c": [
-   "geni",
-   "gust",
-   "estil",
-   "art"
-  ],
-  "f": "\"The School of Athens\" by Raffaello Sanzio da Urbino.jpg",
-  "w": "https://ca.wikipedia.org/wiki/L'escola_d'Atenes"
- },
- {
-  "id": "Q500242",
-  "t": "La creació d’Adam",
-  "a": "Miquel Àngel",
-  "y": 1511,
-  "d": "1511",
-  "c": [
-   "geni",
-   "gust",
-   "estil"
-  ],
-  "f": "The Creation of Adam perspective fix.jpg",
-  "w": "https://ca.wikipedia.org/wiki/La_creació_d'Adam"
- },
- {
-  "id": "Q270983",
-  "t": "Pavelló d’or (Kinkaku-ji)",
-  "a": "Desconegut",
-  "y": 1450,
-  "d": "Segle XV",
-  "c": [
-   "geni",
-   "estil"
-  ],
-  "f": "Water reflection of Kinkaku-ji Temple a sunny day, Kyoto, Japan.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Kinkaku-ji"
- },
- {
-  "id": "geni-llibertat",
-  "t": "El geni de la llibertat (La Llibertat o la Mort)",
-  "a": "Jean-Baptiste Regnault",
-  "y": 1794,
-  "d": "1794",
-  "c": [
-   "geni"
-  ],
-  "f": "La Liberté ou la Mort 1795.jpg",
-  "w": "https://en.wikipedia.org/wiki/Jean-Baptiste_Regnault"
- },
- {
-  "id": "geni-mort",
-  "t": "El geni de la mort",
-  "a": "Antonio Canova",
-  "y": 1798,
-  "d": "1798 – 1805",
-  "c": [
-   "geni",
-   "estil",
-   "bellesa"
-  ],
-  "f": "Antonio Canova. Grafmonument van Maria Christina van Oostenrijk Detail Engel met leeuw, GD013186.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Antonio_Canova"
- },
- {
-  "id": "Q1091086",
-  "t": "El tres de maig de 1808",
-  "a": "Francisco de Goya",
-  "y": 1814,
-  "d": "1814",
-  "c": [
-   "geni",
-   "estil"
-  ],
-  "f": "Francisco de Goya y Lucientes - Los fusilamientos del tres de mayo - 1814.jpg",
-  "w": "https://ca.wikipedia.org/wiki/El_tres_de_maig_a_Madrid"
- },
- {
-  "id": "Q311243",
-  "t": "El caminant sobre el mar de boira",
-  "a": "Caspar David Friedrich",
-  "y": 1818,
-  "d": "1818",
-  "c": [
-   "geni",
-   "estil",
-   "bellesa"
-  ],
-  "f": "Friedrich, Caspar David - Wanderer über dem Nebelmeer.jpg",
-  "w": "https://ca.wikipedia.org/wiki/El_caminant_sobre_el_mar_de_boira"
- },
- {
-  "id": "Q471379",
-  "t": "El crit",
-  "a": "Edvard Munch",
-  "y": 1893,
-  "d": "1893",
-  "c": [
-   "geni",
-   "novetat"
-  ],
-  "f": "Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg",
-  "w": "https://ca.wikipedia.org/wiki/El_crit"
- },
- {
-  "id": "Q17277950",
-  "t": "Els jugadors de cartes",
-  "a": "Paul Cézanne",
-  "y": 1890,
-  "d": "1890 – 1895",
-  "c": [
-   "geni",
-   "estil"
-  ],
-  "f": "Paul Cézanne, Les joueurs de carte (1892-95).jpg",
-  "w": "https://ca.wikipedia.org/wiki/Els_jugadors_de_cartes"
- },
- {
-  "id": "composicio-viii",
-  "t": "Composició VIII",
-  "a": "Vasili Kandinski",
-  "y": 1923,
-  "d": "1923",
-  "c": [
-   "geni",
-   "estil"
-  ],
-  "f": "Kandinsky - Composition 8, July 1923.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Vassili_Kandinski"
- },
- {
-  "id": "Q2990634",
-  "t": "Composició VII",
-  "a": "Vasili Kandinski",
-  "y": 1913,
-  "d": "1913",
-  "c": [
-   "geni",
-   "estil"
-  ],
-  "f": "Composition VII - Wassily Kandinsky, GAC.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Composició_VII"
- },
- {
-  "id": "weather-project",
-  "t": "El projecte del temps (The Weather Project)",
-  "a": "Olafur Eliasson",
-  "y": 2003,
-  "d": "2003",
-  "c": [
-   "geni",
-   "bellesa",
-   "estil"
-  ],
-  "f": "The Weather Project.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Olafur_Eliasson"
- },
- {
-  "id": "Q6944995",
-  "t": "El meu llit (My Bed)",
-  "a": "Tracey Emin",
-  "y": 1998,
-  "d": "1998",
-  "c": [
-   "geni",
-   "estil",
-   "novetat"
-  ],
-  "f": "",
-  "w": "https://en.wikipedia.org/wiki/My_Bed",
-  "url": "img/tracey-emin-my-bed.jpg"
- },
- {
-  "id": "Q1136305",
-  "t": "Dorífor",
-  "a": "Policlet",
-  "y": -450,
-  "d": "450 – 440 aC",
-  "c": [
-   "estil",
-   "bellesa",
-   "gust"
-  ],
-  "f": "02 10 2024 Photo Paolo Villa-Napoli-mann-Museo Archeologico-FO232526tris-Arte Greca copia romana-Policleto Doriforo Polykleitos Doryphoros from Pompeii-marmo marble carrara.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Dorífor"
- },
- {
-  "id": "Q465762",
-  "t": "Laocoont i els seus fills",
-  "a": "Agesandre, Atenodor i Polidor",
-  "y": -50,
-  "d": "Segle I aC – I dC",
-  "c": [
-   "estil",
-   "novetat"
-  ],
-  "f": "Laocoön and his sons group.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Laocoont_i_els_seus_fills"
- },
- {
-  "id": "Q3397898",
-  "t": "Pòrtic de la Glòria",
-  "a": "Mestre Mateu",
-  "y": 1168,
-  "d": "1168 – 1188",
-  "c": [
-   "estil"
-  ],
-  "f": "Pantocrator del pórtico de la Gloria en Santiago de Compostela.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Pòrtic_de_la_Glòria"
- },
- {
-  "id": "portal-chartres",
-  "t": "Portal reial de la catedral de Chartres",
-  "a": "Desconegut",
-  "y": 1145,
-  "d": "c. 1145 – 1155",
-  "c": [
-   "art",
-   "estil"
-  ],
-  "f": "Chartres, Königsportal.jpg",
-  "w": "https://ca.wikipedia.org/wiki/Catedral_de_Chartres"
- }
+ {"id": "Q582172", "t": "Bust de Nefertiti", "a": "Desconegut", "y": -1345, "d": "1345 aC", "c": ["art", "estil", "geni", "gust", "bellesa"], "f": "Nofretete Neues Museum.jpg", "w": "https://ca.wikipedia.org/wiki/Bust_de_Nefertiti"},
+ {"id": "Q47672", "t": "Exèrcit de guerrers de terracota", "a": "Desconegut", "y": -210, "d": "210 aC (Dinastia Qin)", "c": ["art", "estil", "gust", "geni", "novetat"], "f": "51714-Terracota-Army.jpg", "w": "https://ca.wikipedia.org/wiki/Exèrcit_de_guerrers_de_terracota"},
+ {"id": "Q184427", "t": "Pintures murals d’Ajanta", "a": "Desconegut", "y": -150, "d": "II aC – VI dC", "c": ["art", "estil", "gust"], "f": "Bodhisattva Padmapani, cave 1, Ajanta, India.jpg", "w": "https://ca.wikipedia.org/wiki/Coves_d'Ajanta"},
+ {"id": "Q205259", "t": "Els Guerrers de Riace", "a": "Desconegut", "y": -460, "d": "460 – 450 aC", "c": ["art", "gust", "bellesa"], "f": "Reggio Calabria - Museo archeologico nazionale - Bronzi di Riace - 11.jpg", "w": "https://ca.wikipedia.org/wiki/Guerrers_de_Riace"},
+ {"id": "Q775405", "t": "Kuros de Creso", "a": "Desconegut", "y": -530, "d": "530 aC", "c": ["art", "gust", "estil"], "f": "Kouros dalla tomba di kroisos, da anavyssos in attica, 530 ac ca. 01, n. 3851.jpg", "w": "https://ca.wikipedia.org/wiki/Koúros_d'Anàvissos"},
+ {"id": "Q133732", "t": "Discòbol", "a": "Miró", "y": -450, "d": "450 aC", "c": ["art", "gust", "bellesa", "estil"], "f": "Discobolus in National Roman Museum Palazzo Massimo alle Terme.JPG", "w": "https://ca.wikipedia.org/wiki/Discòbol"},
+ {"id": "Q10288", "t": "Partenó", "a": "Ictinos i Cal·lícrates", "y": -447, "d": "447 – 432 aC", "c": ["art", "gust"], "f": "The Parthenon in Athens.jpg", "w": "https://ca.wikipedia.org/wiki/Partenó"},
+ {"id": "Q43286", "t": "Coves de Mogao", "a": "Desconegut", "y": 350, "d": "Segles IV – XIV", "c": ["art", "geni", "estil", "novetat", "gust"], "f": "Dunhuang Mogao Ku 2013.12.31 12-30-18.jpg", "w": "https://ca.wikipedia.org/wiki/Coves_de_Mogao"},
+ {"id": "Q187483", "t": "Tapís de Bayeux", "a": "Desconegut", "y": 1070, "d": "1070 – 1080", "c": ["art", "estil", "novetat"], "f": "Bayeux Tapestry scene1 EDWARD REX.jpg", "w": "https://ca.wikipedia.org/wiki/Tapís_de_Bayeux"},
+ {"id": "Q42798", "t": "Borobudur", "a": "Desconegut", "y": 780, "d": "780 – 850", "c": ["art", "novetat", "geni", "estil", "gust", "bellesa"], "f": "Borobudur-Nothwest-view.jpg", "w": "https://ca.wikipedia.org/wiki/Borobudur"},
+ {"id": "Q204221", "t": "Llibre de Kells", "a": "Desconegut, però es sospita que van ser uns monjos irlandesos", "y": 800, "d": "800", "c": ["art", "estil", "gust"], "f": "KellsFol292rIncipJohn.jpg", "w": "https://ca.wikipedia.org/wiki/Llibre_de_Kells"},
+ {"id": "Q672056", "t": "Gran Buda de Kamakura", "a": "Desconegut", "y": 1252, "d": "1252", "c": ["art", "novetat"], "f": "230128 Kamakura Daibutsu Japan01s3.jpg", "w": "https://ca.wikipedia.org/wiki/Kōtoku-in"},
+ {"id": "Q963954", "t": "Pintures de la capella Scrovegni", "a": "Giotto", "y": 1303, "d": "1303 – 1305", "c": ["art", "geni"], "f": "Giotto - Scrovegni - -31- - Kiss of Judas.jpg", "w": "https://ca.wikipedia.org/wiki/Capella_dels_Scrovegni"},
+ {"id": "Q5797140", "t": "Miniatures del Shahnameh", "a": "Desconegut", "y": 1300, "d": "Segles XIII – XIV", "c": ["art", "estil"], "f": "Demotte Shahname 003.jpg", "w": "https://en.wikipedia.org/wiki/Great_Mongol_Shahnameh"},
+ {"id": "Q9141", "t": "Taj Mahal", "a": "Ustad Ahmad Lahori", "y": 1632, "d": "1632 – 1653", "c": ["art", "estil", "bellesa", "novetat", "gust", "geni"], "f": "Taj Mahal, Agra, India edit3.jpg", "w": "https://ca.wikipedia.org/wiki/Taj_Mahal"},
+ {"id": "Q1333433", "t": "Èxtasi de Santa Teresa", "a": "Bernini", "y": 1647, "d": "1647 – 1652", "c": ["art", "geni"], "f": "Ecstasy of Saint Teresa September 2015-2a.jpg", "w": "https://ca.wikipedia.org/wiki/Èxtasi_de_Santa_Teresa"},
+ {"id": "Q208758", "t": "Las Meninas", "a": "Velázquez", "y": 1656, "d": "1656", "c": ["art", "geni", "estil", "novetat", "bellesa", "gust"], "f": "Las Meninas, by Diego Velázquez, from Prado in Google Earth.jpg", "w": "https://ca.wikipedia.org/wiki/Las_Meninas"},
+ {"id": "Q219831", "t": "La ronda de nit", "a": "Rembrandt", "y": 1642, "d": "1642", "c": ["art", "estil", "geni", "gust"], "f": "La ronda de noche, por Rembrandt van Rijn.jpg", "w": "https://ca.wikipedia.org/wiki/La_ronda_de_nit"},
+ {"id": "Q18683416", "t": "Jahangir prefereix un xeic sufí als reis", "a": "Bichitr", "y": 1620, "d": "1620", "c": ["art", "estil"], "f": "Bichitr - Jahangir Preferring a Sufi Shaikh to Kings, from the St. Petersburg album - Google Art Project.jpg", "w": "https://en.wikipedia.org/wiki/Jahangir_Preferring_a_Sufi_Shaikh_to_Kings"},
+ {"id": "fujin-raijin", "t": "Déu del vent i Déu del tro (Fujin Raijin-zu)", "a": "Tawaraya Sotatsu", "y": 1625, "d": "1625", "c": ["art", "estil", "gust"], "f": "Wind-God-Fujin-and-Thunder-God-Raijin-by-Tawaraya-Sotatsu.png", "w": "https://en.wikipedia.org/wiki/Tawaraya_Sōtatsu"},
+ {"id": "Q28154824", "t": "Flors de prunera vermelles i blanques", "a": "Ogata Korin", "y": 1710, "d": "1710 – 1716", "c": ["art", "estil"], "f": "Ogata Kōrin - Red and White Plum Blossoms.jpg", "w": "https://en.wikipedia.org/wiki/Red_and_White_Plum_Blossoms"},
+ {"id": "Q476458", "t": "El jurament dels Horacis", "a": "Jacques-Louis David", "y": 1784, "d": "1784", "c": ["art", "estil", "geni", "novetat", "bellesa", "gust"], "f": "Le Serment des Horaces - Jacques-Louis David - Musée du Louvre Peintures INV 3692 ; MR 1432.jpg", "w": "https://ca.wikipedia.org/wiki/El_jurament_dels_Horacis"},
+ {"id": "Q2629559", "t": "El gronxador", "a": "Jean-Honoré Fragonard", "y": 1767, "d": "1767", "c": ["art", "estil", "novetat", "bellesa"], "f": "Fragonard, The Swing.jpg", "w": "https://ca.wikipedia.org/wiki/El_gronxador_(Fragonard)"},
+ {"id": "Q1752990", "t": "La mort de Sòcrates", "a": "Jacques-Louis David", "y": 1787, "d": "1787", "c": ["art", "estil", "gust"], "f": "The Death of Socrates MET DP-13139-001.jpg", "w": "https://ca.wikipedia.org/wiki/La_mort_de_Sòcrates"},
+ {"id": "Q18210019", "t": "Tres belleses del nostre temps", "a": "Kitagawa Utamaro", "y": 1793, "d": "1793", "c": ["art", "estil", "bellesa", "gust"], "f": "Kitagawa Utamaro - Toji san bijin (Three Beauties of the Present Day)From Bijin-ga (Pictures of Beautiful Women), published by Tsutaya Juzaburo - Google Art Project.jpg", "w": "https://en.wikipedia.org/wiki/Three_Beauties_of_the_Present_Day"},
+ {"id": "Q540488", "t": "Un enterrament a Ornans", "a": "Gustave Courbet", "y": 1849, "d": "1849 – 1850", "c": ["art", "novetat", "gust"], "f": "Gustave Courbet - A Burial at Ornans - Google Art Project.jpg", "w": "https://ca.wikipedia.org/wiki/Enterrament_a_Ornans"},
+ {"id": "Q212616", "t": "El rai de la Medusa", "a": "Théodore Géricault", "y": 1818, "d": "1818 – 1819", "c": ["art", "novetat", "gust"], "f": "JEAN LOUIS THÉODORE GÉRICAULT - La Balsa de la Medusa (Museo del Louvre, 1818-19).jpg", "w": "https://ca.wikipedia.org/wiki/El_rai_de_la_Medusa"},
+ {"id": "Q29530", "t": "La llibertat guiant el poble", "a": "Eugène Delacroix", "y": 1830, "d": "1830", "c": ["art", "geni", "estil"], "f": "La Liberté guidant le peuple - Eugène Delacroix - Musée du Louvre Peintures RF 129 - après restauration 2024.jpg", "w": "https://ca.wikipedia.org/wiki/La_llibertat_guiant_el_poble"},
+ {"id": "Q5826309", "t": "El pont Ōhashi a Atake sota una pluja sobtada", "a": "Utagawa Hiroshige", "y": 1857, "d": "1857", "c": ["art", "estil"], "f": "Hiroshige, Sudden shower over Shin-Ōhashi bridge and Atake, 1857.jpg", "w": "https://en.wikipedia.org/wiki/Sudden_Shower_over_Shin-Ōhashi_Bridge_and_Atake"},
+ {"id": "Q328523", "t": "Impressió, sol ixent", "a": "Claude Monet", "y": 1872, "d": "1872", "c": ["art", "novetat", "gust"], "f": "Monet - Impression, Sunrise.jpg", "w": "https://ca.wikipedia.org/wiki/Impressió,_sol_naixent"},
+ {"id": "Q243248", "t": "Les cinquanta-tres estacions de Tōkaidō", "a": "Utagawa Hiroshige", "y": 1833, "d": "1833 – 1834", "c": ["art", "estil"], "f": "Tokaido53 Hara.jpg", "w": "https://ca.wikipedia.org/wiki/Les_cinquanta-tres_estacions_de_Tōkaidō"},
+ {"id": "Q1167907", "t": "El dinar dels remers", "a": "Pierre-Auguste Renoir", "y": 1880, "d": "1880 – 1881", "c": ["art", "gust"], "f": "Pierre-Auguste Renoir - Luncheon of the Boating Party - Google Art Project.jpg", "w": "https://ca.wikipedia.org/wiki/El_dinar_dels_remers"},
+ {"id": "Q45585", "t": "La nit estelada", "a": "Vincent van Gogh", "y": 1889, "d": "1889", "c": ["art", "geni"], "f": "Van Gogh - Starry Night - Google Art Project.jpg", "w": "https://ca.wikipedia.org/wiki/La_nit_estelada"},
+ {"id": "Q7487097", "t": "Shakuntala", "a": "Raja Ravi Varma", "y": 1870, "d": "1870", "c": ["art", "bellesa"], "f": "Raja Ravi Varma - Mahabharata - Shakuntala.jpg", "w": "https://en.wikipedia.org/wiki/Shakuntala_(Raja_Ravi_Varma)"},
+ {"id": "Q140467993", "t": "Radha a la llum de la lluna", "a": "Raja Ravi Varma", "y": 1890, "d": "1890", "c": ["art", "bellesa"], "f": "Radha in the Moonlight.jpg", "w": "https://en.wikipedia.org/wiki/Radha_in_the_Moonlight"},
+ {"id": "Q910199", "t": "Les senyoretes del carrer Avinyó", "a": "Pablo Picasso", "y": 1907, "d": "1907", "c": ["art", "estil", "gust", "novetat"], "f": "", "w": "https://ca.wikipedia.org/wiki/Les_senyoretes_del_carrer_d'Avinyó", "url": "img/les-demoiselles-d-avignon.jpg"},
+ {"id": "Q1170315", "t": "Quadrat negre", "a": "Kazimir Malèvitx", "y": 1915, "d": "1915", "c": ["art", "novetat", "gust"], "f": "Чёрный супрематический квадрат. 1915. ГТГ.png", "w": "https://ca.wikipedia.org/wiki/Quadrat_negre_sobre_fons_blanc"},
+ {"id": "Q1206847", "t": "Font", "a": "Marcel Duchamp", "y": 1917, "d": "1917", "c": ["art", "novetat", "geni", "gust"], "f": "Duchamp Fountaine.jpg", "w": "https://ca.wikipedia.org/wiki/Font_(Duchamp)"},
+ {"id": "Q3232010", "t": "Les dues Frides", "a": "Frida Kahlo", "y": 1939, "d": "1939", "c": ["art", "geni", "bellesa"], "f": "", "w": "https://en.wikipedia.org/wiki/The_Two_Fridas", "url": "img/frida-kahlo-les-dues-frides.jpg"},
+ {"id": "Q4663455", "t": "Abaporu", "a": "Tarsila do Amaral", "y": 1928, "d": "1928", "c": ["art", "novetat", "estil", "geni", "bellesa", "gust"], "f": "", "w": "https://ca.wikipedia.org/wiki/Abaporu", "url": "img/tarsila-do-amaral-abaporu.jpg"},
+ {"id": "la-jungla-lam", "t": "La jungla", "a": "Wifredo Lam", "y": 1943, "d": "1943", "c": ["art", "estil", "novetat"], "f": "", "w": "https://en.wikipedia.org/wiki/Wifredo_Lam", "url": "img/wifredo-lam-la-jungla.jpg"},
+ {"id": "Q21056477", "t": "La columna trencada", "a": "Frida Kahlo", "y": 1944, "d": "1944", "c": ["art", "estil", "novetat"], "f": "", "w": "https://ca.wikipedia.org/wiki/La_columna_trencada", "url": "img/frida-kahlo-la-columna-trencada.jpg"},
+ {"id": "Q1512163", "t": "Una i tres cadires (One and Three Chairs)", "a": "Joseph Kosuth", "y": 1965, "d": "1965", "c": ["art", "novetat"], "f": "One and Three Chair.jpg", "w": "https://ca.wikipedia.org/wiki/Una_i_tres_cadires"},
+ {"id": "Q917210", "t": "Caixes Brillo (Brillo Boxes)", "a": "Andy Warhol", "y": 1964, "d": "1964", "c": ["art", "gust", "novetat"], "f": "Andy-Warhol-Stockholm-1968.jpg", "w": "https://en.wikipedia.org/wiki/Brillo_Boxes"},
+ {"id": "Q10683893", "t": "Pipes de gira-sol (Sunflower Seeds)", "a": "Ai Weiwei", "y": 2010, "d": "2010", "c": ["art", "novetat", "gust", "geni", "estil"], "f": "'Sunflower Seeds' by Ai Weiwei, Tate Modern Turbine Hall.jpg", "w": "https://en.wikipedia.org/wiki/Sunflower_Seeds_(artwork)"},
+ {"id": "Q25339777", "t": "Els visitants (The Visitors)", "a": "Ragnar Kjartansson", "y": 2012, "d": "2012", "c": ["art", "estil", "novetat", "gust"], "f": "Visitors SFMOMA.jpg", "w": "https://en.wikipedia.org/wiki/The_Visitors_(installation)"},
+ {"id": "unsupervised-anadol", "t": "Sense supervisió (Unsupervised)", "a": "Refik Anadol", "y": 2022, "d": "2022", "c": ["art", "geni", "estil", "bellesa", "novetat", "gust"], "f": "Unsupervised by Refik Anadol.jpg", "w": "https://en.wikipedia.org/wiki/Refik_Anadol"},
+ {"id": "balkan-baroque", "t": "Barroc balcànic (Balkan Baroque)", "a": "Marina Abramović", "y": 1997, "d": "1997", "c": ["art", "novetat", "geni"], "f": "", "w": "https://en.wikipedia.org/wiki/Marina_Abramović", "url": "img/marina-abramovic-balkan-baroque.jpg"},
+ {"id": "Q51103299", "t": "L’artista és present (The Artist Is Present)", "a": "Marina Abramović", "y": 2010, "d": "2010", "c": ["art", "novetat"], "f": "Marina Abramović, The Artist Is Present, 2010 (4422516852).jpg", "w": "https://en.wikipedia.org/wiki/The_Artist_Is_Present"},
+ {"id": "infinity-kusama", "t": "Sala de miralls infinits: les ànimes a milions d’anys llum", "a": "Yayoi Kusama", "y": 2013, "d": "2013", "c": ["art", "novetat", "estil", "bellesa"], "f": "", "w": "https://en.wikipedia.org/wiki/Yayoi_Kusama", "url": "img/yayoi-kusama-infinity-mirrored-room.jpg"},
+ {"id": "Q2070605", "t": "Atena Pàrtenos", "a": "Fídies", "y": -447, "d": "447 – 438 aC", "c": ["geni"], "f": "NashvilleParthenon9.jpg", "w": "https://ca.wikipedia.org/wiki/Atena_Pàrtenos"},
+ {"id": "Q618535", "t": "Afrodita de Cnidos", "a": "Praxíteles", "y": -350, "d": "350 – 340 aC", "c": ["geni", "bellesa", "estil", "gust"], "f": "Cnidus Aphrodite Altemps Inv8619.jpg", "w": "https://ca.wikipedia.org/wiki/Afrodita_de_Cnidos"},
+ {"id": "porta-san-zeno", "t": "Porta de la basílica de San Zeno", "a": "Desconegut", "y": 1150, "d": "Segle XII", "c": ["geni", "estil"], "f": "Verona, basilica di San Zeno - Portale bronzeo 01.jpg", "w": "https://en.wikipedia.org/wiki/Basilica_of_San_Zeno,_Verona"},
+ {"id": "Q979440", "t": "L’Anunciació amb sant Ansà i santa Margarida", "a": "Simone Martini", "y": 1333, "d": "1333", "c": ["geni", "estil", "gust", "bellesa"], "f": "Simone Martini — Annunciation with St. Margaret and St. Ansanus.jpg", "w": "https://en.wikipedia.org/wiki/Annunciation_with_Saint_Margaret_and_Saint_Ansanus"},
+ {"id": "Q179900", "t": "David", "a": "Miquel Àngel", "y": 1501, "d": "1501 – 1504", "c": ["geni", "bellesa"], "f": "'David' by Michelangelo Fir JBU004.jpg", "w": "https://ca.wikipedia.org/wiki/David_(Miquel_Àngel)"},
+ {"id": "Q151047", "t": "El naixement de Venus", "a": "Sandro Botticelli", "y": 1485, "d": "1485", "c": ["geni", "estil", "bellesa", "gust", "art"], "f": "Sandro Botticelli - La nascita di Venere - Google Art Project - edited.jpg", "w": "https://ca.wikipedia.org/wiki/El_naixement_de_Venus"},
+ {"id": "Q186953", "t": "L’escola d’Atenes", "a": "Rafael", "y": 1509, "d": "1509 – 1511", "c": ["geni", "gust", "estil", "art"], "f": "\"The School of Athens\" by Raffaello Sanzio da Urbino.jpg", "w": "https://ca.wikipedia.org/wiki/L'escola_d'Atenes"},
+ {"id": "Q500242", "t": "La creació d’Adam", "a": "Miquel Àngel", "y": 1511, "d": "1511", "c": ["geni", "gust", "estil"], "f": "The Creation of Adam perspective fix.jpg", "w": "https://ca.wikipedia.org/wiki/La_creació_d'Adam"},
+ {"id": "Q270983", "t": "Pavelló d’or (Kinkaku-ji)", "a": "Desconegut", "y": 1450, "d": "Segle XV", "c": ["geni", "estil"], "f": "Water reflection of Kinkaku-ji Temple a sunny day, Kyoto, Japan.jpg", "w": "https://ca.wikipedia.org/wiki/Kinkaku-ji"},
+ {"id": "geni-llibertat", "t": "El geni de la llibertat (La Llibertat o la Mort)", "a": "Jean-Baptiste Regnault", "y": 1794, "d": "1794", "c": ["geni"], "f": "La Liberté ou la Mort 1795.jpg", "w": "https://en.wikipedia.org/wiki/Jean-Baptiste_Regnault"},
+ {"id": "geni-mort", "t": "El geni de la mort", "a": "Antonio Canova", "y": 1798, "d": "1798 – 1805", "c": ["geni", "estil", "bellesa"], "f": "Antonio Canova. Grafmonument van Maria Christina van Oostenrijk Detail Engel met leeuw, GD013186.jpg", "w": "https://ca.wikipedia.org/wiki/Antonio_Canova"},
+ {"id": "Q1091086", "t": "El tres de maig de 1808", "a": "Francisco de Goya", "y": 1814, "d": "1814", "c": ["geni", "estil"], "f": "Francisco de Goya y Lucientes - Los fusilamientos del tres de mayo - 1814.jpg", "w": "https://ca.wikipedia.org/wiki/El_tres_de_maig_a_Madrid"},
+ {"id": "Q311243", "t": "El caminant sobre el mar de boira", "a": "Caspar David Friedrich", "y": 1818, "d": "1818", "c": ["geni", "estil", "bellesa"], "f": "Friedrich, Caspar David - Wanderer über dem Nebelmeer.jpg", "w": "https://ca.wikipedia.org/wiki/El_caminant_sobre_el_mar_de_boira"},
+ {"id": "Q471379", "t": "El crit", "a": "Edvard Munch", "y": 1893, "d": "1893", "c": ["geni", "novetat"], "f": "Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg", "w": "https://ca.wikipedia.org/wiki/El_crit"},
+ {"id": "Q17277950", "t": "Els jugadors de cartes", "a": "Paul Cézanne", "y": 1890, "d": "1890 – 1895", "c": ["geni", "estil"], "f": "Paul Cézanne, Les joueurs de carte (1892-95).jpg", "w": "https://ca.wikipedia.org/wiki/Els_jugadors_de_cartes"},
+ {"id": "composicio-viii", "t": "Composició VIII", "a": "Vasili Kandinski", "y": 1923, "d": "1923", "c": ["geni", "estil"], "f": "Kandinsky - Composition 8, July 1923.jpg", "w": "https://ca.wikipedia.org/wiki/Vassili_Kandinski"},
+ {"id": "Q2990634", "t": "Composició VII", "a": "Vasili Kandinski", "y": 1913, "d": "1913", "c": ["geni", "estil"], "f": "Composition VII - Wassily Kandinsky, GAC.jpg", "w": "https://ca.wikipedia.org/wiki/Composició_VII"},
+ {"id": "weather-project", "t": "El projecte del temps (The Weather Project)", "a": "Olafur Eliasson", "y": 2003, "d": "2003", "c": ["geni", "bellesa", "estil"], "f": "The Weather Project.jpg", "w": "https://ca.wikipedia.org/wiki/Olafur_Eliasson"},
+ {"id": "Q6944995", "t": "El meu llit (My Bed)", "a": "Tracey Emin", "y": 1998, "d": "1998", "c": ["geni", "estil", "novetat"], "f": "", "w": "https://en.wikipedia.org/wiki/My_Bed", "url": "img/tracey-emin-my-bed.jpg"},
+ {"id": "Q1136305", "t": "Dorífor", "a": "Policlet", "y": -450, "d": "450 – 440 aC", "c": ["estil", "bellesa", "gust"], "f": "02 10 2024 Photo Paolo Villa-Napoli-mann-Museo Archeologico-FO232526tris-Arte Greca copia romana-Policleto Doriforo Polykleitos Doryphoros from Pompeii-marmo marble carrara.jpg", "w": "https://ca.wikipedia.org/wiki/Dorífor"},
+ {"id": "Q465762", "t": "Laocoont i els seus fills", "a": "Agesandre, Atenodor i Polidor", "y": -50, "d": "Segle I aC – I dC", "c": ["estil", "novetat"], "f": "Laocoön and his sons group.jpg", "w": "https://ca.wikipedia.org/wiki/Laocoont_i_els_seus_fills"},
+ {"id": "Q3397898", "t": "Pòrtic de la Glòria", "a": "Mestre Mateu", "y": 1168, "d": "1168 – 1188", "c": ["estil"], "f": "Pantocrator del pórtico de la Gloria en Santiago de Compostela.jpg", "w": "https://ca.wikipedia.org/wiki/Pòrtic_de_la_Glòria"},
+ {"id": "portal-chartres", "t": "Portal reial de la catedral de Chartres", "a": "Desconegut", "y": 1145, "d": "1145 – 1155", "c": ["estil", "novetat"], "f": "Chartres, Königsportal.jpg", "w": "https://ca.wikipedia.org/wiki/Catedral_de_Chartres"},
+ {"id": "Q2669375", "t": "Porta del Sol de Tiwanaku", "a": "Desconegut", "y": 500, "d": "500 – 900", "c": ["art"], "f": "Bol-tihuanaco-sonnentor.jpg", "w": "https://ca.wikipedia.org/wiki/Porta_del_Sol_(Tiwanaku)"},
+ {"id": "Q301779", "t": "Mare de Déu de Montserrat", "a": "Desconegut", "y": 1150, "d": "Segle XII", "c": ["estil"], "f": "A Virgem de Mont Serrat.jpg", "w": "https://ca.wikipedia.org/wiki/Mare_de_Déu_de_Montserrat"},
+ {"id": "Q945850", "t": "Apol·lo i Dafne", "a": "Gian Lorenzo Bernini", "y": 1622, "d": "1622 – 1625", "c": ["estil", "novetat", "bellesa"], "f": "Apollo and Daphne (Bernini) (cropped).jpg", "w": "https://ca.wikipedia.org/wiki/Apol·lo_i_Dafne_(Bernini)"},
+ {"id": "Q185372", "t": "La noia de la perla", "a": "Johannes Vermeer", "y": 1665, "d": "1665", "c": ["estil", "bellesa", "gust"], "f": "1665 Girl with a Pearl Earring.jpg", "w": "https://ca.wikipedia.org/wiki/La_noia_de_la_perla"},
+ {"id": "Q1368055", "t": "Les espigoladores", "a": "Jean-François Millet", "y": 1857, "d": "1857", "c": ["estil", "novetat", "gust"], "f": "Jean-François Millet - Des glaneuses.jpg", "w": "https://ca.wikipedia.org/wiki/Les_espigoleres"},
+ {"id": "Q724377", "t": "El dormitori a Arle", "a": "Vincent van Gogh", "y": 1888, "d": "1888", "c": ["estil"], "f": "Vincent van Gogh - De slaapkamer - Google Art Project.jpg", "w": "https://ca.wikipedia.org/wiki/El_dormitori_de_Van_Gogh_a_Arle"},
+ {"id": "Q1044742", "t": "Una tarda de diumenge a l’illa de la Grande Jatte", "a": "Georges Seurat", "y": 1884, "d": "1884 – 1886", "c": ["estil", "gust"], "f": "A Sunday on La Grande Jatte, Georges Seurat, 1884.jpg", "w": "https://ca.wikipedia.org/wiki/Tarda_de_diumenge_a_l'illa_de_la_Grande_Jatte"},
+ {"id": "Q2418237", "t": "El petó", "a": "Auguste Rodin", "y": 1882, "d": "1882", "c": ["estil", "bellesa", "novetat"], "f": "Rodin - Le Baiser 06.jpg", "w": "https://en.wikipedia.org/wiki/The_Kiss_(Rodin_sculpture)"},
+ {"id": "Q25729", "t": "La persistència de la memòria", "a": "Salvador Dalí", "y": 1931, "d": "1931", "c": ["estil", "novetat", "bellesa"], "f": "", "w": "https://ca.wikipedia.org/wiki/La_persistència_de_la_memòria", "url": "img/salvador-dali-la-persistencia-de-la-memoria.jpg"},
+ {"id": "Q167536", "t": "El gran masturbador", "a": "Salvador Dalí", "y": 1929, "d": "1929", "c": ["estil", "novetat"], "f": "", "w": "https://ca.wikipedia.org/wiki/El_gran_masturbador", "url": "img/salvador-dali-el-gran-masturbador.jpg"},
+ {"id": "gala-lincoln", "t": "Gala nua mirant el mar que a 18 metres apareix el president Lincoln", "a": "Salvador Dalí", "y": 1975, "d": "1975", "c": ["estil", "novetat", "gust", "bellesa"], "f": "", "w": "https://en.wikipedia.org/wiki/Salvador_Dalí", "url": "img/salvador-dali-gala-lincoln.jpg"},
+ {"id": "Q2583260", "t": "Crucifixió (Corpus Hypercubus)", "a": "Salvador Dalí", "y": 1954, "d": "1954", "c": ["estil", "novetat"], "f": "", "w": "https://ca.wikipedia.org/wiki/Crucifixió_(Dalí)", "url": "img/salvador-dali-corpus-hypercubus.jpg"},
+ {"id": "rothko-no-14", "t": "Núm. 14", "a": "Mark Rothko", "y": 1960, "d": "1960", "c": ["estil", "novetat", "bellesa"], "f": "", "w": "https://en.wikipedia.org/wiki/Mark_Rothko", "url": "img/mark-rothko-no-14.jpg"},
+ {"id": "Q2697937", "t": "Llaunes de sopa Campbell", "a": "Andy Warhol", "y": 1962, "d": "1962", "c": ["estil", "novetat", "gust"], "f": "Campbell's Soup Cans by Andy Warhol.jpg", "w": "https://ca.wikipedia.org/wiki/Llaunes_de_sopa_Campbell's"},
+ {"id": "Q668343", "t": "Moll en espiral (Spiral Jetty)", "a": "Robert Smithson", "y": 1970, "d": "1970", "c": ["estil", "novetat"], "f": "Spiral-jetty-from-rozel-point.png", "w": "https://ca.wikipedia.org/wiki/Spiral_Jetty"},
+ {"id": "Q216402", "t": "Victòria de Samotràcia", "a": "Desconegut", "y": -190, "d": "190 aC", "c": ["novetat", "bellesa", "gust", "estil"], "f": "Victoire de Samothrace - Musee du Louvre - 20190812.jpg", "w": "https://ca.wikipedia.org/wiki/Victòria_de_Samotràcia"},
+ {"id": "Q158058", "t": "Altar de Pèrgam", "a": "Desconegut", "y": -170, "d": "Segle II aC", "c": ["novetat", "gust", "estil", "art"], "f": "Berlin - Pergamonmuseum - Altar 02.jpg", "w": "https://ca.wikipedia.org/wiki/Altar_de_Zeus_a_Pèrgam"},
+ {"id": "Q2067212", "t": "Lamentació sobre Crist mort", "a": "Giotto", "y": 1305, "d": "1305", "c": ["novetat", "estil"], "f": "Compianto sul Cristo morto.jpg", "w": "https://ca.wikipedia.org/wiki/Lamentació_sobre_Crist_mort_(Giotto)"},
+ {"id": "Q128910", "t": "L’últim sopar", "a": "Leonardo da Vinci", "y": 1495, "d": "1495 – 1498", "c": ["novetat", "estil", "gust", "bellesa"], "f": "Leonardo da Vinci (1452-1519) - The Last Supper (1495-1498).jpg", "w": "https://ca.wikipedia.org/wiki/El_Sant_Sopar_(Leonardo_da_Vinci)"},
+ {"id": "Q977200", "t": "La Trinitat", "a": "Masaccio", "y": 1425, "d": "1425 – 1427", "c": ["novetat", "gust", "estil"], "f": "Masaccio - Trinity - Santa Maria Novella.jpg", "w": "https://ca.wikipedia.org/wiki/Santíssima_Trinitat_(Masaccio)"},
+ {"id": "Q3699556", "t": "Cúpula de Santa Maria del Fiore", "a": "Filippo Brunelleschi", "y": 1420, "d": "1420 – 1436", "c": ["novetat", "estil", "bellesa"], "f": "Cupola di santa maria del fiore dal campanile di giotto, 01.JPG", "w": "https://ca.wikipedia.org/wiki/Cúpula_de_Santa_Maria_del_Fiore"},
+ {"id": "Q2247406", "t": "Judit decapitant Holofernes", "a": "Artemisia Gentileschi", "y": 1612, "d": "1612 – 1613", "c": ["novetat", "estil"], "f": "Artemisia Gentileschi - Judith Beheading Holofernes - WGA8563.jpg", "w": "https://ca.wikipedia.org/wiki/Judit_i_Holofernes"},
+ {"id": "Q1163663", "t": "Els capritxos", "a": "Francisco de Goya", "y": 1799, "d": "1799", "c": ["novetat"], "f": "Museo del Prado - Goya - Caprichos - No. 43 - El sueño de la razon produce monstruos.jpg", "w": "https://ca.wikipedia.org/wiki/Capritxos"},
+ {"id": "Q848570", "t": "Boulevard du Temple", "a": "Louis Daguerre", "y": 1838, "d": "1838", "c": ["novetat"], "f": "Boulevard du Temple by Daguerre.jpg", "w": "https://ca.wikipedia.org/wiki/Boulevard_du_Temple_(fotografia)"},
+ {"id": "Q1167178", "t": "L’estudi del pintor", "a": "Gustave Courbet", "y": 1855, "d": "1855", "c": ["novetat"], "f": "Courbet LAtelier du peintre.jpg", "w": "https://ca.wikipedia.org/wiki/El_taller_del_pintor"},
+ {"id": "Q3494409", "t": "La muntanya Sainte-Victoire (sèrie)", "a": "Paul Cézanne", "y": 1880, "d": "1880 – 1906", "c": ["novetat", "estil", "gust", "bellesa"], "f": "1904, Cézanne, Mont Sainte-Victoire.jpg", "w": "https://ca.wikipedia.org/wiki/Muntanya_Sainte-Victoire"},
+ {"id": "Q19609193", "t": "Composició amb vermell, blau i groc", "a": "Piet Mondrian", "y": 1930, "d": "1930", "c": ["novetat", "estil"], "f": "Piet Mondriaan, 1930 - Mondrian Composition II in Red, Blue, and Yellow.jpg", "w": "https://ca.wikipedia.org/wiki/Composició_II,_en_vermell,_blau_i_groc"},
+ {"id": "Q283822", "t": "Las Meninas (sèrie)", "a": "Pablo Picasso", "y": 1957, "d": "1957", "c": ["novetat", "estil"], "f": "", "w": "https://ca.wikipedia.org/wiki/Las_Meninas_(Picasso)", "url": "img/pablo-picasso-las-meninas.jpg"},
+ {"id": "Q77715187", "t": "Comediant (Comedian)", "a": "Maurizio Cattelan", "y": 2019, "d": "2019", "c": ["novetat", "gust"], "f": "", "w": "https://en.wikipedia.org/wiki/Comedian_(artwork)", "url": "img/maurizio-cattelan-comedian.jpg"},
+ {"id": "Q151952", "t": "Venus de Milo", "a": "Desconegut", "y": -150, "d": "150 – 125 aC", "c": ["bellesa", "estil", "gust"], "f": "Vénus de Milo - Musée du Louvre AGER LL 299 ; N 527 ; Ma 399.jpg", "w": "https://ca.wikipedia.org/wiki/Venus_de_Milo"},
+ {"id": "Q27968027", "t": "Mare de Déu de la Belle Verrière", "a": "Desconegut", "y": 1150, "d": "Segle XII", "c": ["bellesa", "estil"], "f": "Vitrail Chartres Notre-Dame 210209 1.jpg", "w": "https://fr.wikipedia.org/wiki/Notre-Dame_de_la_Belle_Verrière"},
+ {"id": "Q3304387", "t": "Pantocràtor de Sant Climent de Taüll", "a": "Mestre de Taüll", "y": 1123, "d": "1123", "c": ["bellesa", "estil", "gust"], "f": "(Barcelona) Frescos of Sant Climent de Taüll.jpg", "w": "https://ca.wikipedia.org/wiki/Crist_en_majestat_de_Taüll"},
+ {"id": "Q517408", "t": "Psique reanimada pel petó de l’Amor", "a": "Antonio Canova", "y": 1787, "d": "1787 – 1793", "c": ["bellesa", "estil", "gust"], "f": "0 Psyché ranimée par le baiser de l'Amour - Canova - Louvre 1.JPG", "w": "https://ca.wikipedia.org/wiki/Psique_reviscolada_pel_petó_de_l'amor"},
+ {"id": "Q1978815", "t": "La gran odalisca", "a": "Jean-Auguste-Dominique Ingres", "y": 1814, "d": "1814", "c": ["bellesa", "gust", "novetat"], "f": "La grande odalisque - Jean-Auguste Dominique Ingres - Musée du Louvre Peintures RF 1158.jpg", "w": "https://ca.wikipedia.org/wiki/La_gran_odalisca"},
+ {"id": "Q1212861", "t": "El naixement de Venus", "a": "Alexandre Cabanel", "y": 1863, "d": "1863", "c": ["bellesa", "gust", "estil"], "f": "Alexandre Cabanel - The Birth of Venus - Google Art Project 2.jpg", "w": "https://en.wikipedia.org/wiki/The_Birth_of_Venus_(Cabanel)"},
+ {"id": "Q698487", "t": "El petó", "a": "Gustav Klimt", "y": 1907, "d": "1907 – 1908", "c": ["bellesa", "estil", "novetat"], "f": "The Kiss - Gustav Klimt - Google Cultural Institute.jpg", "w": "https://ca.wikipedia.org/wiki/El_bes_(Klimt)"},
+ {"id": "Q683274", "t": "Ball al Moulin de la Galette", "a": "Pierre-Auguste Renoir", "y": 1876, "d": "1876", "c": ["bellesa"], "f": "Renoir, Pierre-Auguste - Dance at Le Moulin de la Galette, 1876.jpg", "w": "https://ca.wikipedia.org/wiki/Ball_al_Moulin_de_la_Galette_(Renoir)"},
+ {"id": "Q2270938", "t": "Les banyistes (sèrie)", "a": "Paul Cézanne", "y": 1890, "d": "1890 – 1905", "c": ["bellesa", "art"], "f": "Paul Cézanne, French - The Large Bathers - Google Art Project.jpg", "w": "https://ca.wikipedia.org/wiki/Les_grans_banyistes_(Cézanne,_Filadèlfia)"},
+ {"id": "Q164517", "t": "La dansa", "a": "Henri Matisse", "y": 1910, "d": "1910", "c": ["bellesa"], "f": "Henri Matisse - Dance II (Hermitage Museum).jpg", "w": "https://en.wikipedia.org/wiki/Dance_(Matisse)"},
+ {"id": "Q2915473", "t": "El sopar (The Dinner Party)", "a": "Judy Chicago", "y": 1974, "d": "1974 – 1979", "c": ["bellesa", "gust"], "f": "Judy Chicago The Dinner Party.jpg", "w": "https://ca.wikipedia.org/wiki/The_Dinner_Party"},
+ {"id": "Q667202", "t": "Maestà", "a": "Duccio di Buoninsegna", "y": 1308, "d": "1308 – 1311", "c": ["gust"], "f": "Maest 0 duccio 1308-11 siena duomo.jpg", "w": "https://ca.wikipedia.org/wiki/Maestà_de_la_catedral_de_Siena"},
+ {"id": "Q167605", "t": "La lletera", "a": "Johannes Vermeer", "y": 1658, "d": "1658 – 1660", "c": ["gust", "bellesa", "estil"], "f": "Johannes Vermeer - Het melkmeisje - Google Art Project.jpg", "w": "https://ca.wikipedia.org/wiki/La_lletera"},
+ {"id": "Q134603748", "t": "Cornèlia, mare dels Gracs", "a": "Angelica Kauffmann", "y": 1785, "d": "1785", "c": ["gust"], "f": "Kauffmann Cornelia mater Gracchorum.jpg", "w": "https://en.wikipedia.org/wiki/Angelica_Kauffman"},
+ {"id": "Q737062", "t": "Olympia", "a": "Édouard Manet", "y": 1863, "d": "1863", "c": ["gust", "bellesa"], "f": "Edouard Manet - Olympia - Google Art Project 3.jpg", "w": "https://ca.wikipedia.org/wiki/Olympia_(Manet)"},
+ {"id": "Q115793042", "t": "Retrat de l’emperador Kangxi", "a": "Desconegut", "y": 1690, "d": "Segle XVII", "c": ["art"], "f": "Emperor Kangxi.PNG", "w": "https://ca.wikipedia.org/wiki/Kangxi"},
+ {"id": "tarsila-familia", "t": "La família", "a": "Tarsila do Amaral", "y": 1925, "d": "1925", "c": ["art", "estil", "novetat"], "f": "", "w": "https://en.wikipedia.org/wiki/Tarsila_do_Amaral", "url": "img/tarsila-do-amaral-la-familia.jpg"}
 ]
