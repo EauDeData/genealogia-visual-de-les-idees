@@ -7,6 +7,10 @@
   const IMAGES = window.IMAGES;
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  /* Chicago reference: *…* is italics, "\n" separates two references, URLs become links */
+  const ref = (s) => esc(s).split("\n").map((r) => r
+    .replace(/\*([^*]+)\*/g, "<em>$1</em>")
+    .replace(/https?:\/\/\S+/g, (u) => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`)).join("<br>");
   // data-edit="path": lets the editor's preview find the field behind a text (see editor/hook.js)
   const ed = (p) => ` data-edit="${p}"`;
   const T = (k, tag, cls) => `<${tag || "span"}${cls ? ` class="${cls}"` : ""}${ed("P3/UI/" + k)}>${esc(UI[k])}</${tag || "span"}>`;
@@ -84,11 +88,11 @@
       <div class="defbox">
         <div class="lbl">${era === "present" ? T("defNow", "span", "kicker") : T("def", "span", "kicker")}<span class="era-name">${esc(e.name)} · ${esc(e.yr)}</span></div>
         <p class="txt${lorem(d.text)}${d.text.length > 380 ? " long" : ""}"${ed(`P3/DEFS/${base}/text`)}>${esc(d.text)}</p>
-        <p class="src">${esc(UI.source)}: <span${ed(`P3/DEFS/${base}/src`)}>${esc(d.src)}</span></p>
+        <p class="src">${esc(UI.source)}: <span${ed(`P3/DEFS/${base}/src`)}>${ref(d.src)}</span></p>
       </div>
       <div class="eras" role="tablist" aria-label="Època">${ERAS.map((x) => `<button role="tab" aria-selected="${x.id === era}" class="${x.id === era ? "on" : ""}" data-era="${x.id}" data-c="${c.id}">${esc(x.short)}<small>${esc(x.yr)}</small></button>`).join("")}</div>
       ${T("hint", "p", "hint")}
-      ${q.text ? `<blockquote class="cite${q.text.length > 300 ? " long" : ""}"><q class="${lorem(q.text)}"${ed(`P3/CITES/${base}/text`)}>${esc(q.text)}</q><span class="who"${ed(`P3/CITES/${base}/src`)}>${esc(q.src)}</span></blockquote>` : ""}
+      ${q.text ? `<blockquote class="cite${q.text.length > 300 ? " long" : ""}"><q class="${lorem(q.text)}"${ed(`P3/CITES/${base}/text`)}>${esc(q.text)}</q><span class="who"${ed(`P3/CITES/${base}/src`)}>${ref(q.src)}</span></blockquote>` : ""}
       ${folio(pageNo(s, "L"))}
     </div>`;
   }

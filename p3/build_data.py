@@ -10,10 +10,13 @@ Usage:  python3 p3/build_data.py
 import csv
 import json
 import os
+import sys
 from collections import defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
+sys.path.insert(0, os.path.join(ROOT, "data"))
+import catala  # noqa: E402
 
 CONCEPTS = ["art", "bellesa", "estil", "geni", "gust", "novetat"]
 ERAS = [  # same periods as products 1 and 2
@@ -31,7 +34,7 @@ DATE_FIXES = {"Q212616": 1819}  # The Raft of the Medusa (Géricault), not year 
 
 OVERRIDES = {
     ("art", "present"): {
-        "id": "Q10683893", "t": "Sunflower Seeds", "a": "Ai Weiwei", "y": "2010",
+        "id": "Q10683893", "t": "Pipes de gira-sol (Sunflower Seeds)", "a": "Ai Weiwei", "y": "2010",
         "src": "img/ai-weiwei-sunflower-seeds.jpg",
         "w": "https://en.wikipedia.org/wiki/Sunflower_Seeds_(artwork)",
         "credit": "Foto: Loz Pycock · CC BY-SA 2.0 · Wikimedia Commons",
@@ -39,11 +42,18 @@ OVERRIDES = {
     },
     # document «Textos de la web» (desembre 2026)
     ("art", "medieval"): {
-        "id": "", "t": "Il·luminacions d’Hildegarta von Bingen", "a": "", "y": "",
+        "id": "", "t": "Il·luminacions d’Hildegarda de Bingen", "a": "", "y": "",
         "src": "img/hildegarta-von-bingen.jpg",
         "w": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg",
-        "credit": "Imatge: miniatura del Còdex de Rupertsberg (Liber Scivias) · Public domain · Wikimedia Commons",
+        "credit": "Imatge: miniatura del Còdex de Rupertsberg (Liber Scivias) · domini públic · Wikimedia Commons",
         "page": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg",
+    },
+    ("art", "illustracio"): {
+        "id": "", "t": "El concert (Le Concert)", "a": "Antoine Jean Duclos", "y": "1774",
+        "src": "img/duclos-le-concert.jpg",
+        "w": "https://www.metmuseum.org/art/collection/search/828363",
+        "credit": "Imatge: The Metropolitan Museum of Art · domini públic",
+        "page": "https://www.metmuseum.org/art/collection/search/828363",
     },
     ("novetat", "contemporani"): {
         "id": "Q691491", "t": "Paris Las Vegas", "a": "", "y": "1999",
@@ -53,7 +63,7 @@ OVERRIDES = {
         "page": "https://commons.wikimedia.org/wiki/File:The_hotel_Paris_Las_Vegas_as_seen_from_the_hotel_The_Bellagio.jpg",
     },
     ("novetat", "present"): {
-        "id": "", "t": "Controller of the Universe", "a": "Damián Ortega", "y": "2007",
+        "id": "", "t": "Controlador de l’univers (Controller of the Universe)", "a": "Damián Ortega", "y": "2007",
         "src": "img/damian-ortega-controller-of-the-universe.jpg",
         "w": "https://togetherwetap.art/project/controller-of-the-universe/",
         "credit": "Foto: @kulturescope · Together We TAP",
@@ -97,10 +107,10 @@ def main():
         wp = a.get("wikipedia") or {}
         credit = " · ".join(x for x in [r["artist"] and "Imatge: " + r["artist"], r["license"], "Wikimedia Commons"] if x)
         return {
-            "id": q, "t": a.get("label") or a.get("label_en"), "a": ", ".join(a.get("creators") or []),
-            "y": str(DATE_FIXES[q]) if q in DATE_FIXES else (a.get("date") or {}).get("label", ""), "f": a["wikidata_image"],
+            "id": q, "t": catala.title(q, a.get("label") or a.get("label_en")), "a": catala.names(", ".join(a.get("creators") or [])),
+            "y": str(DATE_FIXES[q]) if q in DATE_FIXES else catala.date((a.get("date") or {}).get("label", "")), "f": a["wikidata_image"],
             "w": wp.get("ca") or wp.get("es") or wp.get("en") or a.get("wikidata_url", ""),
-            "credit": credit, "page": r["image_page"], "fallback": fallback,
+            "credit": catala.credit(credit), "page": r["image_page"], "fallback": fallback,
         }
 
     out = {}

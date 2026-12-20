@@ -9,10 +9,13 @@ Usage:  python3 p2/layout.py && python3 p2/build_data.py
 import csv
 import json
 import os
+import sys
 from collections import defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
+sys.path.insert(0, os.path.join(ROOT, "data"))
+import catala  # noqa: E402
 
 
 def main():
@@ -24,9 +27,9 @@ def main():
         wp = a.get("wikipedia") or {}
         d = a.get("date") or {}
         works[qid] = {
-            "t": a.get("label") or a.get("label_en") or qid,
-            "y": d.get("label") or (str(d["year"]) if d.get("year") is not None else ""),
-            "a": ", ".join(a.get("creators") or []),
+            "t": catala.title(qid, a.get("label") or a.get("label_en") or qid),
+            "y": catala.date(d.get("label") or (str(d["year"]) if d.get("year") is not None else "")),
+            "a": catala.names(", ".join(a.get("creators") or [])),
             "f": a["wikidata_image"],
             "w": wp.get("ca") or wp.get("es") or wp.get("en") or a.get("wikidata_url", ""),
         }

@@ -136,7 +136,7 @@ a { color: inherit; }
 .defbox .lbl { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.75rem; }
 .defbox .era-name { font-size: 0.75rem; letter-spacing: .12em; color: var(--rose); text-transform: uppercase; }
 .defbox .txt { font-size: 1.125rem; line-height: 1.6; min-height: 9.2rem; }
-.defbox .src { margin-top: 0.75rem; font-size: 0.6875rem; letter-spacing: .08em; color: var(--muted); }
+.defbox .src { margin-top: 0.75rem; font-size: 0.6875rem; line-height: 1.45; letter-spacing: .03em; color: var(--muted); }
 .eras { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.4rem; margin: 1rem 0 0; }
 .eras button {
   border: 1px solid var(--line); padding: 0.45rem 0.4rem 0.4rem; text-align: left;
@@ -152,7 +152,10 @@ a { color: inherit; }
 .cite.long { margin-top: 1.4rem; }
 .cite.long q { font-size: 0.84rem; line-height: 1.55; }
 .cite q { display: block; font-style: italic; font-size: 1rem; line-height: 1.65; quotes: "«" "»"; }
-.cite .who { display: block; margin-top: 0.6rem; font-size: 0.75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.cite .who { display: block; margin-top: 0.6rem; font-size: 0.6875rem; line-height: 1.45; letter-spacing: .03em; color: var(--muted); }
+.defbox .src, .cite .who { overflow-wrap: anywhere; }
+.defbox .src a, .cite .who a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--line); }
+.defbox .src a:hover, .cite .who a:hover { color: var(--ink); border-color: currentColor; }
 /* tighter settings for long quotes, see fit() in app.js */
 .entry[data-fit] .defbox .txt { min-height: 0; }
 .entry[data-fit] .cite { margin-top: 1.1rem; }
@@ -164,7 +167,7 @@ a { color: inherit; }
 .entry[data-fit="5"] .cite { margin-top: 0.75rem; margin-bottom: 0.5rem; }
 .entry[data-fit="5"] h2 { margin-bottom: 0.7rem; }
 .entry[data-fit="5"] .cite q { font-size: 0.74rem; line-height: 1.38; }
-.entry[data-fit="4"] .cite .who, .entry[data-fit="5"] .cite .who { font-size: 0.6875rem; letter-spacing: .06em; margin-top: 0.4rem; }
+.entry[data-fit="4"] .cite .who, .entry[data-fit="5"] .cite .who { font-size: 0.625rem; margin-top: 0.4rem; }
 
 /* concept entry: right page */
 .plate { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }

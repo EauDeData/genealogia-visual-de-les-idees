@@ -8,3 +8,6 @@ documentació/
 enunciat/
 wireframes/
 style/
+
+# Python cache
+__pycache__/

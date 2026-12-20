@@ -22,6 +22,10 @@
   const $ = (id) => document.getElementById(id);
   const canvas = $("canvas"), edgeLayer = $("edge-layer"), panel = $("panel"), layout = $("layout"), tip = $("tooltip");
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  /* Chicago reference: *…* is italics, "\n" separates two references, URLs become links */
+  const ref = (s) => esc(s).split("\n").map((r) => r
+    .replace(/\*([^*]+)\*/g, "<em>$1</em>")
+    .replace(/https?:\/\/\S+/g, (u) => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`)).join("<br>");
   const rem = () => parseFloat(getComputedStyle(document.documentElement).fontSize);
   const SVGNS = "http://www.w3.org/2000/svg";
   const svgEl = (tag, attrs) => {
@@ -365,7 +369,7 @@
   }
   function bibHTML(keys) {
     if (!keys || !keys.length) return "";
-    return `<section><h3${ed("P2/UI/bibliography")}>${esc(UI.bibliography)}</h3><ol class="bib">${keys.map((k) => `<li${ed("P2/BIB/" + k)}>${esc(BIB[k] || k)}</li>`).join("")}</ol></section>`;
+    return `<section><h3${ed("P2/UI/bibliography")}>${esc(UI.bibliography)}</h3><ol class="bib">${keys.map((k) => `<li${ed("P2/BIB/" + k)}>${ref(BIB[k] || k)}</li>`).join("")}</ol></section>`;
   }
   function commons(q, px) {
     const w = WORKS[q];

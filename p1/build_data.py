@@ -6,13 +6,14 @@ belonging to the six concepts of the project, merges duplicated rows
 writes a plain JS file so the page also works when opened from file://.
 
 Works chosen by hand in ../data/extra_artworks.json (any kind of art) are then
-added; the ones already in the corpus only gain the concepts listed there.
+added; the ones already in the corpus gain the concepts listed there and take the date given there.
 
 Usage:  python3 p1/build_data.py
 """
 import csv
 import json
 import os
+import sys
 from collections import defaultdict
 from urllib.parse import unquote
 
@@ -20,6 +21,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 SRC = os.path.join(ROOT, "data", "artworks.csv")
 THUMBS = os.path.join(ROOT, "data", "thumbs")
+sys.path.insert(0, os.path.join(ROOT, "data"))
+import catala  # noqa: E402
+
 EXTRA = os.path.join(ROOT, "data", "extra_artworks.json")
 OUT = os.path.join(HERE, "data.js")
 
@@ -33,8 +37,6 @@ PICTORIAL = (
 MIN_YEAR = -800  # earlier works fall outside the first era (Antiguitat Clàssica)
 # known date errors in data/artworks.csv
 DATE_FIXES = {"Q212616": 1819}  # The Raft of the Medusa (Géricault), not year 1000
-
-EXTRA_DATES = {"Q1167907"}  # Luncheon of the Boating Party: 1880-1881 (the corpus says 1885)
 
 
 def is_pictorial(types):
@@ -59,10 +61,10 @@ def main():
                 continue
             w = works.setdefault(qid, {
                 "id": qid,
-                "t": r["label"] or r["label_en"],
+                "t": catala.title(qid, r["label"] or r["label_en"]),
                 "y": round(year),
-                "d": r["date_label"],
-                "a": r["creators"],
+                "d": catala.date(r["date_label"]),
+                "a": catala.names(r["creators"]),
                 "w": r["wikipedia"] or r["wikidata"],
                 # Commons file name: the page loads a larger version from there
                 "f": unquote(r["image_page"].split("/File:", 1)[1]) if "/File:" in r["image_page"] else "",
@@ -74,12 +76,11 @@ def main():
 
     # chosen by hand: n stays 0 for their concepts, so they never displace the most cited work of a period
     for x in json.load(open(EXTRA, encoding="utf-8")):
-        w = works.get(x["id"])
-        if w is None:
-            w = works[x["id"]] = {**x, "c": []}
-            w["y"] = max(x["y"], MIN_YEAR)  # older works sit at the start of the first period; "d" keeps the real date
-        elif x["id"] in EXTRA_DATES:
-            w["y"], w["d"] = x["y"], x["d"]
+        if not x["c"]:  # no concept assigned yet: kept in the json, not shown
+            print("sense concepte:", x["t"])
+            continue
+        w = works.setdefault(x["id"], {**x, "c": []})
+        w["y"], w["d"] = max(x["y"], MIN_YEAR), x["d"]  # older works sit at the start of the first period; "d" keeps the real date
         w["a"] = w["a"] or x["a"]
         if x.get("url"):  # no file on Commons: the image is kept in p1/img
             w["url"] = x["url"]
