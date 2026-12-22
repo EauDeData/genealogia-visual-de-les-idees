@@ -39,8 +39,8 @@ window.P1 = (function () {
     { id: "antiguitat", name: "Antiguitat Clàssica", from: -800, to: 476, yr: "s. VIII aC – 476" },
     { id: "medieval", name: "Època Medieval", from: 476, to: 1400, yr: "476 – 1400" },
     { id: "renaixement", name: "Renaixement", from: 1400, to: 1600, yr: "1400 – 1600" },
-    { id: "barroc", name: "Revolució Científica i Barroc", from: 1600, to: 1720, yr: "1600 – 1720" },
-    { id: "illustracio", name: "Il·lustració i Neoclassicisme", from: 1720, to: 1800, yr: "1720 – 1800" },
+    { id: "barroc", name: "Revolució Científica i Barroc", from: 1600, to: 1750, yr: "1600 – 1750" },
+    { id: "illustracio", name: "Il·lustració i Neoclassicisme", from: 1750, to: 1800, yr: "1750 – 1800" },
     { id: "romanticisme", name: "Romanticisme i Realisme", from: 1800, to: 1860, yr: "1800 – 1860" },
     { id: "modernitat", name: "Modernitat", from: 1860, to: 1905, yr: "1860 – 1905" },
     { id: "avantguardes", name: "Avantguardes", from: 1905, to: 1945, yr: "1905 – 1945" },
@@ -134,11 +134,11 @@ window.P1 = (function () {
       ],
       renaixement: [
         "Amb l'arribada del Renaixement, es produeix un retorn als ideals d'harmonia i proporció de l'antiguitat greco-romana, enriquit pel desenvolupament de la perspectiva matemàtica i l'estudi anatòmic. Teòrics com Leon Battista Alberti redefiniren la bellesa (concinnitas) com l'harmonia de totes les parts ajustades amb tal proporció que res no es podria afegir o alterar sense fer malbé el conjunt. Aquesta visió humanista unia l'estudi empíric de la natura amb una idealització neoplatònica de la figura humana.",
-        "Vincle entre Bellesa i Mímesi espacial: La bellesa s'associa de manera indissociable a la representació convincent de la realitat (mímesi) mitjançant la perspectiva, el volum i la profunditat.\nConsolidació de l'objectivitat estètica: La bellesa es concep com una propietat objectiva de l'obra que reflecteix l'ordre del món físic i la gràcia (maniera) del mestre.",
+        "Vincle entre Bellesa i Mímesi espacial: La bellesa s'associa de manera indissociable a la representació convincent de la realitat (mímesi) mitjançant la perspectiva, el volum i la profunditat.\nConsolidació de l'objectivitat estètica: La bellesa es concep com una propietat objectiva de l'obra que reflecteix l'ordre del món físic i la gràcia (maniera) del mestre, Giorgio Vasari (Vite, 1550).",
         "Harmonia objectiva (concinnitas) vs. Gràcia individual (maniera): La tensió entre l'adhesió a regles matemàtiques d'harmonia i la valoració de la \"mà\" o gest singular de l'artista.\nEmpirisme naturalista vs. Idealització neoplatònica: El debat entre copiar fidelment la natura o depurar-la per assolir una forma ideal i perfecta.",
       ],
       barroc: [
-        "Durant el segle XVII, la visió estàtica i simètrica de la bellesa entra en crisi a favor d'una concepció dinàmica, basada en el moviment, el contrast i l'impacte emocional]. Heinrich Wölfflin analitza com la bellesa d'aquest període es reconfigura a través de noves categories formals: allò pictòric (enfront de allò lineal), la profunditat, la forma oberta i la claredat",
+        "Durant el segle XVII, la visió estàtica i simètrica de la bellesa entra en crisi a favor d'una concepció dinàmica, basada en el moviment, el contrast i l'impacte emocional]. Tot i que el Barroc es va desenvolupar al segle XVII, posteriorment l'historiador formalista Heinrich Wölfflin (1915) el conceptualitzaria a partir de cinc oposicions visives (com allò pictòric enfront de allò lineal). Heinrich Wölfflin analitza com la bellesa d'aquest període es reconfigura a través de noves categories formals: allò pictòric (enfront de allò lineal), la profunditat, la forma oberta i la claredat",
         "De la claredat absoluta al Tenebrisme: La bellesa s'allibera de la claredat línial per articular-se mitjançant grans contrasts de llum i ombra subordinats a una unitat efectista.\nBellesa com a mecanisme de persuasió: La composició dinàmica s'utilitza com una eina d'impacte emocional i devocional al servei de la Contrareforma i de l'espectacle visual.",
         "Bellesa com a claredat lineal/tancada vs. Bellesa com a forma pictòrica/oberta: El debat entre la claredat simètrica del clàssic i la mobilitat dramàtica del barroc.\nObservació empírica de la natura vs. Il·lusionisme i teatralitat: La tensió entre el rigor visual de la nova ciència òptica i l'artifici escenogràfic (trompe-l'œil).",
       ],
@@ -158,7 +158,7 @@ window.P1 = (function () {
         "Bellesa com a reproducció fidel de la natura vs. Bellesa com a autonomia formal i distorsió expressiva: El debat sobre si el valor estètic requereix mestria realista o llibertat de composició.\nBellesa com a resposta fenomenològica lliure vs. Bellesa com a capital cultural i habitus: La tensió entre l'autenticitat de l'experiència personal i el determinisme de classe social.",
       ],
       avantguardes: [
-        "Amb les avantguardes del segle XX (Dadaisme, Surrealisme, Art Conceptual), la bellesa perd el seu paper de requisit indispensable en la definició de l'obra d'art. Com exposa Arthur Danto a The Abuse of Beauty, l'art d'aquest període dissocia expressament el concepte d'art del concepte de bellesa visual, convertint l'obra en un vehicle de reflexió filosòfica, provocació política o expressió existencial. Els ready-mades de Marcel Duchamp demostren que un objecte pot ser art sense posseir valor estètic tradicional ni cerca de bellesa visual",
+        "Amb les avantguardes del segle XX (Dadaisme, Surrealisme, Art Conceptual), la bellesa perd el seu paper de requisit indispensable en la definició de l'obra d'art. Com exposa Arthur Danto a The Abuse of Beauty, l'art d'aquest període dissocia expressament el concepte d'art del concepte de bellesa visual, convertint l'obra en un vehicle de reflexió filosòfica, provocació política o expressió existencial. Els ready-mades de Marcel Duchamp demostren que un objecte pot ser art sense posseir valor estètic tradicional ni cerca de bellesa visual.",
         "Deconstrucció radical del cànon estètic: Es renuncia definitivament a les estètiques normatives que partien d'una definició a priori del Bell.\nDesplaçament cap al concepte i la intenció: El valor de la pràctica artística passa de la factura estètica de l'objecte vers la idea, la intenció i el marc teòric.",
         "Art com a cerca de la bellesa sensible vs. Art com a concepte/provocació independent de la bellesa (The Abuse of Beauty): El conflicte central teòric del segle XX.\nValor estètic de l'objecte vs. Legitimació del marc institucional: La discrepància entre avaluar l'obra per les seves meves propietats formals o pel seu reconeixement en el context de l'art",
       ],

@@ -266,14 +266,14 @@ window.IMAGES = {
 "fallback": false
 },
 "illustracio": {
-"id": "Q44261056",
-"t": "Retaule de Santa Maria de Cadaqués",
-"a": "",
-"y": "c. 1725",
-"f": "Spanien2013 Santa Maria Cadaques 4.JPG",
-"w": "https://ca.wikipedia.org/wiki/Retaule_de_Santa_Maria_de_Cadaqu%C3%A9s",
-"credit": "Imatge: Gordito1869 · CC BY 3.0 · Wikimedia Commons",
-"page": "https://commons.wikimedia.org/wiki/File:Spanien2013_Santa_Maria_Cadaques_4.JPG",
+"id": "Q1131176",
+"t": "Jove recostada",
+"a": "François Boucher",
+"y": "1752",
+"f": "Resting Girl by François Boucher (1753) - Alte Pinakothek - Munich - Germany 2017 (crop).jpg",
+"w": "https://es.wikipedia.org/wiki/Joven_recostada_(Fran%C3%A7ois_Boucher)",
+"credit": "Imatge: François Boucher · domini públic · Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Resting_Girl_by_François_Boucher_(1753)_-_Alte_Pinakothek_-_Munich_-_Germany_2017_(crop).jpg",
 "fallback": false
 },
 "romanticisme": {

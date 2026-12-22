@@ -21,7 +21,7 @@ import catala  # noqa: E402
 CONCEPTS = ["art", "bellesa", "estil", "geni", "gust", "novetat"]
 ERAS = [  # same periods as products 1 and 2
     ("antiguitat", -800, 476), ("medieval", 476, 1400), ("renaixement", 1400, 1600),
-    ("barroc", 1600, 1720), ("illustracio", 1720, 1800), ("romanticisme", 1800, 1860),
+    ("barroc", 1600, 1750), ("illustracio", 1750, 1800), ("romanticisme", 1800, 1860),
     ("modernitat", 1860, 1905), ("avantguardes", 1905, 1945), ("contemporani", 1945, 2010),
     ("present", 2010, 3000),
 ]

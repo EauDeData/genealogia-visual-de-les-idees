@@ -12,8 +12,8 @@ window.P3 = (function () {
     { id: "antiguitat", name: "Antiguitat Clàssica", short: "Antiguitat", yr: "s. VIII aC – 476" },
     { id: "medieval", name: "Època Medieval", short: "Medieval", yr: "476 – 1400" },
     { id: "renaixement", name: "Renaixement", short: "Renaixement", yr: "1400 – 1600" },
-    { id: "barroc", name: "Revolució Científica i Barroc", short: "Barroc", yr: "1600 – 1720" },
-    { id: "illustracio", name: "Il·lustració i Neoclassicisme", short: "Il·lustració", yr: "1720 – 1800" },
+    { id: "barroc", name: "Revolució Científica i Barroc", short: "Barroc", yr: "1600 – 1750" },
+    { id: "illustracio", name: "Il·lustració i Neoclassicisme", short: "Il·lustració", yr: "1750 – 1800" },
     { id: "romanticisme", name: "Romanticisme i Realisme", short: "Romanticisme", yr: "1800 – 1860" },
     { id: "modernitat", name: "Modernitat", short: "Modernitat", yr: "1860 – 1905" },
     { id: "avantguardes", name: "Avantguardes", short: "Avantguardes", yr: "1905 – 1945" },
@@ -366,7 +366,7 @@ window.P3 = (function () {
     tabStart: "Inici",
     tabIndex: "Índex",
   };
-  const MEMBERS = ["Lorem Ipsum", "Noa Romero González", "Ariadna Cometti Marquet", "Lucia Queija Aguilar", "Adrià Molina Rodríguez", "Integer Erat"];
+  const MEMBERS = ["Alba Salvador Basora", "Noa Romero González", "Ariadna Cometti Marquet", "Lucia Queija Aguilar", "Adrià Molina Rodríguez", "Anna Maria Hemaia"];
 
   return { UI, ERAS, FRAMES, CONCEPTS, DEFS, CITES, LOREM, SOURCE, MEMBERS };
 })();
