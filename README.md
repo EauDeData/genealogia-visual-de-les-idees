@@ -23,8 +23,8 @@ Tot és HTML + CSS + JS sense dependències; es pot obrir directament des del di
 
 `python3 pdf/build_pdf.py` (o només `p1`, `p2` o `p3`) genera a `pdf/` un PDF per producte: una pàgina per a cada
 vista del web, amb els clics convertits en enllaços (`pdf/links.js` repeteix el que fa cada clic a l'aplicació).
-La primera pàgina és una guia amb el mapa de totes les vistes; la barra de dalt torna a la guia, porta als altres
-productes i obre la mateixa vista al web («En línia»). Necessita `playwright` (amb el seu Chromium) i `pymupdf`.
+La barra de dalt porta als altres productes i obre la mateixa vista al web («En línia»); els marcadors del PDF
+llisten totes les vistes. Necessita `playwright` (amb el seu Chromium) i `pymupdf`.
 
 ## Editors (per als historiadors)
 
