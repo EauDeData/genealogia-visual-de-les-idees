@@ -12,6 +12,7 @@ import glob
 import html
 import os
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import pymupdf
@@ -21,6 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://amolina.cat/genealogia-visual-de-les-idees/"
 W, H = 1440, 900            # CSS px of the window the views are drawn in
 PT = 0.75                   # PDF points per CSS px
+WORKERS = int(os.environ.get("PDF_WORKERS", 3))     # browsers printing at the same time
 MAX_PAGES = int(os.environ.get("PDF_MAX", 400))   # PDF_MAX=5: a quick trial
 
 PRODUCTS = {
@@ -67,11 +69,13 @@ def chromium(p):
 
 
 def print_page(page):
-    """The current page as a one-page PDF (bytes) and its height in px."""
+    """The current page as a one-page PDF (bytes)."""
+    # on paper 100vh is the whole page: pin the P2 graph to its screen height, or its nodes slide off their arrows
+    page.evaluate("document.querySelectorAll('.canvas').forEach((c) => { c.style.height = c.offsetHeight + 'px'; })")
     h = page.evaluate("Math.ceil(Math.max(document.documentElement.scrollHeight, innerHeight))")
     data = page.pdf(width=f"{W}px", height=f"{h + 1}px", print_background=True,
                     margin={"top": "0", "bottom": "0", "left": "0", "right": "0"})
-    return data, h
+    return data
 
 
 def settle(page, ms):
@@ -92,6 +96,28 @@ def load(page, product, key):
     page.evaluate("""(h) => { const n = document.createElement('nav'); n.className = 'pdfbar'; n.innerHTML = h;
                      document.querySelector('header.masthead').appendChild(n); }""", bar(product, actual))
     return actual
+
+
+def open_page(p):
+    browser = chromium(p)
+    page = browser.new_page(viewport={"width": W, "height": H}, reduced_motion="reduce")  # still frames, no transitions
+    page.on("pageerror", lambda err: print("  page error:", err, file=sys.stderr))
+    return browser, page
+
+
+def print_views(product, keys):
+    """Print some views in a browser of their own -> [(asked key, actual key, links, info, pdf bytes)]."""
+    out = []
+    with sync_playwright() as p:
+        browser, page = open_page(p)
+        for key in keys:
+            actual = load(page, product, key)
+            links = page.evaluate(f"__pdf.links('{product}')")
+            info = page.evaluate("([p, k]) => __pdf.info(p, k)", [product, actual])
+            out.append((key, actual, links, info, print_page(page)))
+            print(f"{product} {actual or '(coberta)'}", flush=True)
+        browser.close()
+    return out
 
 
 def start_keys(page, product):
@@ -130,45 +156,40 @@ def shrink(doc, max_px=600, quality=75):
 def build(product):
     out = ROOT / "pdf" / PRODUCTS[product]["file"]
     tmp = pymupdf.open()
-    views = {}       # key -> {"i": page in tmp, "links": [...], "info": {...}, "h": px}
+    views = {}       # key -> {"i": page in tmp, "links": [...], "info": {...}}
     alias = {}       # asked key -> key the app settled on
     with sync_playwright() as p:
-        browser = chromium(p)
-        page = browser.new_page(viewport={"width": W, "height": H}, reduced_motion="reduce")  # still frames, no transitions
-        page.on("pageerror", lambda err: print("  page error:", err, file=sys.stderr))
+        browser, page = open_page(p)
         load(page, product, FIRST[product])
         kicker = page.evaluate("document.querySelector('.masthead .kicker').textContent")
-        queue = start_keys(page, product)
-        seen = set(queue)
-        while queue:
-            key = queue.pop(0)
-            actual = load(page, product, key)
+        wave = start_keys(page, product)
+        browser.close()
+    seen = set(wave)
+    # wave by wave: print the known views, then the ones their links discover
+    while wave and len(views) < MAX_PAGES:
+        wave = wave[:MAX_PAGES - len(views)]
+        n = min(WORKERS, len(wave))
+        with ThreadPoolExecutor(n) as pool:
+            parts = list(pool.map(lambda i: print_views(product, wave[i::n]), range(n)))
+        wave = []
+        for key, actual, links, info, data in (r for part in parts for r in part):
             alias[key] = actual
             if actual in views:
                 continue
-            links = page.evaluate(f"__pdf.links('{product}')")
-            info = page.evaluate("([p, k]) => __pdf.info(p, k)", [product, actual])
-            data, h = print_page(page)
-            src = pymupdf.open("pdf", data)
-            tmp.insert_pdf(src, from_page=0, to_page=0)
-            views[actual] = {"i": len(tmp) - 1, "links": links, "info": info, "h": h}
-            print(f"{product} {len(views):3d} {actual or '(coberta)'}", flush=True)
-            for l in links:
-                k = l.get("go")
-                if k is not None and k not in seen:
+            tmp.insert_pdf(pymupdf.open("pdf", data), from_page=0, to_page=0)
+            views[actual] = {"i": len(tmp) - 1, "links": links, "info": info}
+            for k in (l["go"] for l in links if "go" in l):
+                if k not in seen:
                     seen.add(k)
-                    queue.append(k)
-            if len(views) >= MAX_PAGES:
-                print("  too many views, stopping", file=sys.stderr)
-                break
+                    wave.append(k)
+    if wave:
+        print("  too many views, stopping", file=sys.stderr)
 
-        # the view the product opens with comes first, then the rest in order
-        start = alias[FIRST[product]]
-        order = [start] + sorted((k for k in views if k != start), key=lambda k: views[k]["info"]["order"])
-        pages = {k: n for n, k in enumerate(order)}
-        pages.update({a: pages[b] for a, b in alias.items() if b in pages and a not in pages})
-
-        browser.close()
+    # the view the product opens with comes first, then the rest in order
+    start = alias[FIRST[product]]
+    order = [start] + sorted((k for k in views if k != start), key=lambda k: views[k]["info"]["order"])
+    pages = {k: n for n, k in enumerate(order)}
+    pages.update({a: pages[b] for a, b in alias.items() if b in pages and a not in pages})
 
     doc = pymupdf.open()
     for k in order:
