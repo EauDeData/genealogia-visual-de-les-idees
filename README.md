@@ -19,6 +19,13 @@ Tot és HTML + CSS + JS sense dependències; es pot obrir directament des del di
 - Producte 3: `python3 p3/frames.py && python3 p3/build_data.py` (`frames.py` necessita `opencv-python`;
   textos a `p3/config.js`, imatges triades a mà a `OVERRIDES` de `build_data.py`).
 
+## PDF interactius
+
+`python3 pdf/build_pdf.py` (o només `p1`, `p2` o `p3`) genera a `pdf/` un PDF per producte: una pàgina per a cada
+vista del web, amb els clics convertits en enllaços (`pdf/links.js` repeteix el que fa cada clic a l'aplicació).
+La primera pàgina és una guia amb el mapa de totes les vistes; la barra de dalt torna a la guia, porta als altres
+productes i obre la mateixa vista al web («En línia»). Necessita `playwright` (amb el seu Chromium) i `pymupdf`.
+
 ## Editors (per als historiadors)
 
 Cada producte té el seu editor: `p1/editor.html`, `p2/editor.html`, `p3/editor.html` (també enllaçats des de la portada).
