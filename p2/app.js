@@ -369,7 +369,7 @@
   }
   function bibHTML(keys) {
     if (!keys || !keys.length) return "";
-    return `<section><h3${ed("P2/UI/bibliography")}>${esc(UI.bibliography)}</h3><ol class="bib">${keys.map((k) => `<li${ed("P2/BIB/" + k)}>${ref(BIB[k] || k)}</li>`).join("")}</ol></section>`;
+    return `<section><h3${ed("P2/UI/bibliography")}>${esc(UI.bibliography)}</h3><ol class="bib">${keys.slice().sort((x, y) => String(BIB[x] || x).localeCompare(String(BIB[y] || y), "ca")).map((k) => `<li${ed("P2/BIB/" + k)}>${ref(BIB[k] || k)}</li>`).join("")}</ol></section>`;
   }
   function commons(q, px) {
     const w = WORKS[q];
